@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Using Glossaries</title>
+<meta charset="utf-8"/>
+<meta content="lms-WebBook" name="generator"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<script async="async" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/mml-chtml.js" type="text/javascript"></script>
+<link href="logo/lms.ico" rel="icon" type="image/x-icon"/>
+<link href="./pagefind/pagefind-component-ui.css" rel="stylesheet"/>
+<script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.css" rel="stylesheet"/>
+<script src="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.js"></script>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
+<script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
+<link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900italic,900" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/latex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/matlab.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/dockerfile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cmake.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/makefile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/markdown.min.js"></script>
+ </head><body>
+<page>
+<nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
+<span class="header-lecture-name">Academic Writing</span>
+<span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">2026.WS</span>
+<span class="header-chapter">Glossaries</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="Introduction.html#x3-20001">Introduction</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-30001.1">A Historical Overview</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-40001.1.1">Inception</a></span></span><span class="subsectionToc"><span class="number">1.1.2</span><span class="title"><a href="AHistoricalOverview.html#x4-50001.1.2">Adding Macros:
+LaTeX</a></span></span><span class="subsectionToc"><span class="number">1.1.3</span><span class="title"><a href="AHistoricalOverview.html#x4-60001.1.3">Reworking Fonts and the LaTeX Project</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="CurrentState.html#x5-70001.2">Current State</a></span></span><span class="subsectionToc"><span class="number">1.2.1</span><span class="title"><a href="CurrentState.html#x5-80001.2.1">Files
+During Compilation</a></span></span><span class="subsectionToc"><span class="number">1.2.2</span><span class="title"><a href="CurrentState.html#x5-90001.2.2">A Hello, World!</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="Installation.html#x6-100001.3">Installation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="LookingattheBasics.html#x7-110002">Looking at the Basics</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-120002.1">The
+Process of LaTeX</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-130002.1.1">A Small Example</a></span></span><span class="subsectionToc"><span class="number">2.1.2</span><span class="title"><a href="TheProcessofLaTeX.html#x8-140002.1.2">What is the Point of LaTeX</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-150002.2">Basics of
+Typesetting</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="BasicsofTypesetting.html#x9-160002.2.1">The Use of Spaces</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-170002.2.2">Quotations</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="BasicsofTypesetting.html#x9-180002.2.3">Dashes</a></span></span><span class="subsectionToc"><span class="number">2.2.4</span><span class="title"><a href="BasicsofTypesetting.html#x9-190002.2.4">Accents</a></span></span><span class="subsectionToc"><span class="number">2.2.5</span><span class="title"><a href="BasicsofTypesetting.html#x9-200002.2.5">Special
+Symbols</a></span></span><span class="subsectionToc"><span class="number">2.2.6</span><span class="title"><a href="BasicsofTypesetting.html#x9-210002.2.6">Position  of  Text</a></span></span><span class="sectionToc"><span class="number">2.3</span><span class="title"><a href="Fonts.html#x10-220002.3">Fonts</a></span></span><span class="subsectionToc"><span class="number">2.3.1</span><span class="title"><a href="Fonts.html#x10-230002.3.1">Type  Style</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="TypeSize.html#x11-240002.4">Type  Size</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="TheDocument.html#x12-250003">The
+Document</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="TheDocumentClass.html#x13-260003.1">The Document Class</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="TheDocumentClass.html#x13-270003.1.1">Font Size</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="TheDocumentClass.html#x13-280003.1.2">Paper Size</a></span></span><span class="subsectionToc"><span class="number">3.1.3</span><span class="title"><a href="TheDocumentClass.html#x13-290003.1.3">Page
+Formats</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="PageStyle.html#x14-300003.2">Page Style</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="PageStyle.html#x14-310003.2.1">Heading Declarations</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="PageNumbering.html#x15-320003.3">Page Numbering</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="FormattingLengths.html#x16-330003.4">Formatting
+Lengths</a></span></span><span class="sectionToc"><span class="number">3.5</span><span class="title"><a href="PartsofaDocument.html#x17-340003.5">Parts of a Document</a></span></span><span class="subsectionToc"><span class="number">3.5.1</span><span class="title"><a href="PartsofaDocument.html#x17-350003.5.1">The Title</a></span></span><span class="subsectionToc"><span class="number">3.5.2</span><span class="title"><a href="PartsofaDocument.html#x17-360003.5.2">Abstract</a></span></span><span class="subsectionToc"><span class="number">3.5.3</span><span class="title"><a href="PartsofaDocument.html#x17-370003.5.3">Dividing the
+Document</a></span></span><span class="subsectionToc"><span class="number">3.5.4</span><span class="title"><a href="PartsofaDocument.html#x17-380003.5.4">Example</a></span></span><span class="subsectionToc"><span class="number">3.5.5</span><span class="title"><a href="PartsofaDocument.html#x17-420003.5.5">Additional Information</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="DisplayingContent.html#x18-430004">Displaying Content</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="BorrowingText.html#x19-440004.1">Borrowing
+Text</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MakingLists.html#x20-450004.2">Making Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MakingLists.html#x20-460004.2.1">Using Bullet Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.2</span><span class="title"><a href="MakingLists.html#x20-470004.2.2">Ordered Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.3</span><span class="title"><a href="MakingLists.html#x20-480004.2.3">Description
+Lists</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="TypesettingMathematics.html#x21-490005">Typesetting Mathematics</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="TruePurposeofTeX.html#x22-500005.1">True Purpose of TeX</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="Fundamentals.html#x23-510005.2">Fundamentals</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="Fundamentals.html#x23-520005.2.1">Superscripts
+and Subscripts</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="Fundamentals.html#x23-530005.2.2">Roots</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="Fundamentals.html#x23-540005.2.3">Symbols in Mathematics</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="CustomCommands.html#x24-550005.3">Custom Commands</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="AdditionalMath.html#x25-560005.4">Additional
+Math</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="AdditionalMath.html#x25-570005.4.1">Single Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="AdditionalMath.html#x25-580005.4.2">Groups of Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.3</span><span class="title"><a href="AdditionalMath.html#x25-590005.4.3">Numbered Equations</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="AdditionalCommands.html#x26-600005.5">Additional
+Commands</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="AdditionalCommands.html#x26-610005.5.1">Matrices</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="AdditionalCommands.html#x26-620005.5.2">Dots</a></span></span><span class="subsectionToc"><span class="number">5.5.3</span><span class="title"><a href="AdditionalCommands.html#x26-630005.5.3">Delimiters</a></span></span><span class="subsectionToc"><span class="number">5.5.4</span><span class="title"><a href="AdditionalCommands.html#x26-640005.5.4">Putting   One   Over
+Another</a></span></span><span class="subsectionToc"><span class="number">5.5.5</span><span class="title"><a href="AdditionalCommands.html#x26-650005.5.5">Putting Symbols Over or Under</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="NewOperators.html#x27-660005.6">New Operators</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="FontsforMathematics.html#x28-670005.7">Fonts for
+Mathematics</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="FloatEnvironments.html#x29-680006">Float Environments</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-690006.1">The figure Environment</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-700006.1.1">Creating
+floating     figures</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="ThefigureEnvironment.html#x30-710006.1.2">Figure     Placement</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="ThefigureEnvironment.html#x30-720006.1.3">Customising     the     float
+placement</a></span></span><span class="subsectionToc"><span class="number">6.1.4</span><span class="title"><a href="ThefigureEnvironment.html#x30-740006.1.4">Using Graphics in LaTeX</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="TheTableEnvironment.html#x31-780006.2">The Table Environment</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="TheTableEnvironment.html#x31-790006.2.1">tabularray
+Package</a></span></span><span class="chapterToc"><span class="number">7</span><span class="title"><a href="Glossaries.html#x32-840007">Glossaries</a></span></span><span class="sectionToc"><span class="number">7.1</span><span class="title"><a href="Introduction1.html#x33-850007.1">Introduction</a></span></span><span class="sectionToc"><span class="number">7.2</span><span class="title"><a href="#x34-860007.2">Using Glossaries</a></span></span><span class="subsectionToc"><span class="number">7.2.1</span><span class="title"><a href="#x34-870007.2.1">Defining a Glossary
+Entry</a></span></span><span class="subsectionToc"><span class="number">7.2.2</span><span class="title"><a href="#x34-900007.2.2">Using in the Text</a></span></span><span class="subsectionToc"><span class="number">7.2.3</span><span class="title"><a href="#x34-930007.2.3">Displaying the Glossary</a></span></span><span class="chapterToc"><span class="number">8</span><span class="title"><a href="AcademicWritingLectureBookch9.html#x35-940008">*</a></span></span><span class="chapterToc"><span class="number"></span><span class="title"><a href="AcademicWritingLectureBookch9.html#Q1-35-112">Index</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+<article class="chapter">
+<div class="crosslinks-wrapper"><div class="color-partial"></div><div class="color-half"></div><div class="color-full"></div><nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><span class="nav-link"></span></span> <span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="Introduction1.html">Introduction</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="Glossaries.html#UsingGlossaries.html">Chapter: Glossaries</a></span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Entry Point">
+<i class="fa-solid fa-table-list"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-solid fa-table-list"></i>
+<a class="nav-link">Visit Entry Point</a>
+</span>
+</span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Material GitHub Repo">
+<i class="fa-brands fa-git-alt"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-brands fa-git-alt"></i>
+<a class="nav-link">Visit GitHub Repo</a>
+</span>
+</span></nav></div>
+<div class="section-header"><h3 id="header-section-7.2"><span class="number">7.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#section.7.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x34-860007.2"></a>Using Glossaries</span></h3></div>
+<p class="noindent">To use the glossaries package, you have to load it explicitly using <code class="verb">usepackage{...}</code> :
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-86002r25"></a><span style="color:#9E0005;">\usepackage</span><span style="color:#B03B03;">{</span>glossaries<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">If you would like to make sure your all the hyperlinks are working with your glossaries, make sure the
+glossaries is loaded <b>before</b> <code class="verb">hyperref</code> . Otherwise the glossary entries within the text will not be clickable.
+</p></div></div>
+<p class="noindent">For the glossary to show up in your <b>Table of Contents</b>, you need to specify the <code class="verb">toc</code>  option when loading
+the packages such as:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-86004r30"></a><span style="color:#9E0005;">\usepackage</span><span style="color:#B57514;">[toc]</span><span style="color:#B03B03;">{</span>glossaries<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">And of course, then we need to tell <code class="verb">glossaries</code>  where to put all the glossary. To make this happen, place the
+following command in your document preamble in order to generate the glossary:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-86006r36"></a><span style="color:#9E0005;">\makeglossaries</span></code></pre></div>
+<p class="noindent">In addition, If you would like to use <code class="verb">makeglossaries</code>  you will need to have <span class="margin-block">Perl <span class="margin-comment"><a class="ellipsis" href="#m-ref-62">[62]</a>
+<span class="sidenote">A general purpose programming
+language known for being the glue of the internet and having powerful text manipulation methods.</span></span></span>
+installed on your computer which is not normally present by default on Microsoft Windows
+platforms.
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">The <code class="verb">makeglossaries</code>  simply provides a convenient interface to <code class="verb">makeindex</code>  and <code class="verb">xindy</code>  and is <b>NOT</b> essential as one could use either of
+those commands/packages instead. </p></div></div>
+<div class="subsection-header"><h4 id="header-subsection-7.2.1"><span class="number">7.2.1</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.7.2.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x34-870007.2.1"></a>Defining a Glossary Entry</span></h4></div>
+<p class="noindent">To use an entry from a glossary we first need to define it. There are few ways to define an entry
+depending on what you define and how it is going to be used.
+</p>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">A defined entry won’t be included in the printed glossary unless it is used in the document.
+</p></div></div>
+<p class="noindent">While this may sounds like an oversight, it is actually a feature as this enables us to create a glossary of
+general terms for multiple documents and the based on what is used in an individual document,
+<span class="alert">only the ones used will be printed</span>.
+</p><p class="noindent">To define a term in glossary we use the <code class="verb">\newglossaryentry </code>  macro:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-87002r42"></a><span style="color:#9E0005;">\newglossaryentry</span><span style="color:#B03B03;">{</span>&lt;label&gt;<span style="color:#B03B03;">}{</span>&lt;settings&gt;<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">where <code class="verb">None</code>  is a <span class="alert">unique label</span> used to identify an entry in glossary, and <code class="verb">None</code>  are comma separated <code class="verb">key=value</code>  pairs used to define an
+entry. For example, to define a entry for the word <code class="verb">computer</code> :
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-87004r48"></a><span style="color:#9E0005;">\newglossaryentry</span><span style="color:#B03B03;">{</span>computer<span style="color:#B03B03;">}</span> 
+<a id="x34-87006r49"></a><span style="color:#B03B03;">{</span> 
+<a id="x34-87008r50"></a>  name=computer, 
+<a id="x34-87010r51"></a>  description=<span style="color:#B03B03;">{</span>is a programmable machine that receives input, 
+<a id="x34-87012r52"></a>               stores and manipulates data, and provides 
+<a id="x34-87014r53"></a>               output in a useful format<span style="color:#B03B03;">}</span> 
+<a id="x34-87016r54"></a><span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">If we look at the example above, we have defined an entry which has the same label and
+entry name. This is not always have to be the case as the next entry will show where it is
+different:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-87018r59"></a><span style="color:#9E0005;">\newglossaryentry</span><span style="color:#B03B03;">{</span>naiive<span style="color:#B03B03;">}</span> 
+<a id="x34-87020r60"></a><span style="color:#B03B03;">{</span> 
+<a id="x34-87022r61"></a>  name=na<span style="color:#9E0005;">\"</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\i</span><span style="color:#B03B03;">}</span>ve, 
+<a id="x34-87024r62"></a>  description=<span style="color:#B03B03;">{</span>is a French loanword (adjective, form of naïf) 
+<a id="x34-87026r63"></a>               indicating having or showing a lack of experience, 
+<a id="x34-87028r64"></a>               understanding or sophistication<span style="color:#B03B03;">}</span> 
+<a id="x34-87030r65"></a><span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">When you define terms, we need to remember these entries will be sorted by <code class="verb">makeindex</code>  or <code class="verb">xindy</code> . </p>
+<ul class="itemize1">
+<li class="itemize">
+<p class="noindent">While <code class="verb">xindy</code>  is a bit more LaTeX aware, it does it by omitting macros (ï) therefore <span class="alert">incorrectly sorting</span> the above
+example as <span class="alert">nave</span>.
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">On the other hand, <code class="verb">makeindex</code>  won’t fare much better either, as it doesn’t understand TeX macros,
+it will interpret the word exactly as it was defined, putting it inside symbol class, before
+words beginning with <code class="verb">naa</code> .</p></li></ul>
+<p class="noindent">Therefore it’s needed to extend our example and specify how to sort the word:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-87032r70"></a><span style="color:#9E0005;">\newglossaryentry</span><span style="color:#B03B03;">{</span>naiive<span style="color:#B03B03;">}</span> 
+<a id="x34-87034r71"></a><span style="color:#B03B03;">{</span> 
+<a id="x34-87036r72"></a>  name=na<span style="color:#9E0005;">\"</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\i</span><span style="color:#B03B03;">}</span>ve, 
+<a id="x34-87038r73"></a>  description=<span style="color:#B03B03;">{</span>is a French loanword (adjective, form of naïf) 
+<a id="x34-87040r74"></a>               indicating having or showing a lack of experience, 
+<a id="x34-87042r75"></a>               understanding or sophistication<span style="color:#B03B03;">}</span>, 
+<a id="x34-87044r76"></a>  sort=naiive 
+<a id="x34-87046r77"></a><span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Here we explicitly state that this entry should be sorted as <code class="verb">naiive</code> . We can also specify plural forms, if they
+are not formed by adding “s”<span class="margin-block">: <span class="margin-comment"><a class="ellipsis" href="#m-ref-63">[63]</a>
+<span class="sidenote">Of course, for most applications it is just better to add a lowercase s to
+the end of glossary (i.e., PDE and PDEs).</span></span></span>
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-87048r82"></a><span style="color:#9E0005;">\newglossaryentry</span><span style="color:#B03B03;">{</span>Linux<span style="color:#B03B03;">}</span> 
+<a id="x34-87050r83"></a><span style="color:#B03B03;">{</span> 
+<a id="x34-87052r84"></a>  name=Linux, 
+<a id="x34-87054r85"></a>  description=<span style="color:#B03B03;">{</span>is a generic term referring to the family of Unix-like 
+<a id="x34-87056r86"></a>               computer operating systems that use the Linux kernel<span style="color:#B03B03;">}</span>, 
+<a id="x34-87058r87"></a>  plural=Linuces 
+<a id="x34-87060r88"></a><span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Or, for acronyms:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-87062r93"></a><span style="color:#9E0005;">\newacronym</span><span style="color:#B57514;">[longplural={Frames per Second}]</span><span style="color:#B03B03;">{</span>fpsLabel<span style="color:#B03B03;">}{</span>FPS<span style="color:#B03B03;">}{</span>Frame per Second<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">This will avoid the wrong long plural: </p><div class="quote">  Frame per Seconds instead of Frames per Second
+</div>
+<p class="noindent">So far, the glossary entries have been defined as <span class="alert">key-value</span> lists. Sometimes, a description is more complex than
+just a paragraph. </p><div class="quote">  For example, you may want to have multiple paragraphs, lists, figures, tables,
+…</div>
+<p class="noindent">For such glossary entries use the command <code class="verb">longnewglossaryentry</code>  in which the description follows the <span class="alert">key-value</span> list. The computer
+entry then looks like this:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-87064r99"></a><span style="color:#9E0005;">\longnewglossaryentry</span><span style="color:#B03B03;">{</span>computer<span style="color:#B03B03;">}</span> 
+<a id="x34-87066r100"></a><span style="color:#B03B03;">{</span> 
+<a id="x34-87068r101"></a>  name=computer 
+<a id="x34-87070r102"></a><span style="color:#B03B03;">}</span> 
+<a id="x34-87072r103"></a>  <span style="color:#B03B03;">{</span>is a programmable machine that receives input, 
+<a id="x34-87074r104"></a>               stores and manipulates data, and provides 
+<a id="x34-87076r105"></a>               output in a useful format<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="subsubsection-header"><h5 id="header-subsubsection-7.2.1.9"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x34-88000"></a>Defining Symbols</span></h5></div>
+<p class="noindent">When you write a long text full of mathematics (such as a thesis) you will have a bunch of letters which
+where used to defined to express a certain quantity. For example you might have used the letter
+<math display="inline"><mi>d</mi></math> as the
+diameter of a circle. It would be a great assistance to the reader if all relevant symbols were to be
+compiled into a list for the reader to reference. These are called <b>nomenclature</b> and for this the <code class="verb">glossary</code>
+package also allows us to define symbols:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-88002r111"></a><span style="color:#9E0005;">\newglossaryentry</span><span style="color:#B03B03;">{</span>pi<span style="color:#B03B03;">}</span> 
+<a id="x34-88004r112"></a><span style="color:#B03B03;">{</span> 
+<a id="x34-88006r113"></a>  name=<span style="color:#B03B03;">{</span><span style="color:#9E0005;">\ensuremath</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\pi</span><span style="color:#B03B03;">}}</span>, 
+<a id="x34-88008r114"></a>  description=<span style="color:#B03B03;">{</span>ratio of circumference of circle to its 
+<a id="x34-88010r115"></a>               diameter<span style="color:#B03B03;">}</span>, 
+<a id="x34-88012r116"></a>  sort=pi 
+<a id="x34-88014r117"></a><span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">We can also define both a name and a symbol:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-88016r122"></a><span style="color:#9E0005;">\newglossaryentry</span><span style="color:#B03B03;">{</span>real number<span style="color:#B03B03;">}</span> 
+<a id="x34-88018r123"></a><span style="color:#B03B03;">{</span> 
+<a id="x34-88020r124"></a>  name=<span style="color:#B03B03;">{</span>real number<span style="color:#B03B03;">}</span>, 
+<a id="x34-88022r125"></a>  description=<span style="color:#B03B03;">{</span>include both rational numbers, such as <span style="color:#78730D;">$</span><span style="color:#8F4070;">42</span><span style="color:#78730D;">$</span> and 
+<a id="x34-88024r126"></a>               <span style="color:#78730D;">$</span><span style="color:#086678;">\frac</span><span style="color:#B03B03;">{</span>-<span style="color:#8F4070;">23</span><span style="color:#B03B03;">}{</span><span style="color:#8F4070;">129</span><span style="color:#B03B03;">}</span><span style="color:#78730D;">$</span>, and irrational numbers, 
+<a id="x34-88026r127"></a>               such as <span style="color:#78730D;">$</span><span style="color:#086678;">\pi</span><span style="color:#78730D;">$</span> and the square root of two; or, 
+<a id="x34-88028r128"></a>               a real number can be given by an infinite decimal 
+<a id="x34-88030r129"></a>               representation, such as <span style="color:#78730D;">$</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">.</span><span style="color:#8F4070;">4871773339</span><span style="color:#086678;">\ldots</span><span style="color:#78730D;">$</span> where 
+<a id="x34-88032r130"></a>               the digits continue in some way; or, the real 
+<a id="x34-88034r131"></a>               numbers may be thought of as points on an infinitely 
+<a id="x34-88036r132"></a>               long number line<span style="color:#B03B03;">}</span>, 
+<a id="x34-88038r133"></a>  symbol=<span style="color:#B03B03;">{</span><span style="color:#9E0005;">\ensuremath</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\mathbb</span><span style="color:#B03B03;">{</span>R<span style="color:#B03B03;">}}}</span> 
+<a id="x34-88040r134"></a><span style="color:#B03B03;">}</span></code></pre></div>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">Note that not all glossary styles show defined symbols. </p></div></div>
+<div class="subsubsection-header"><h5 id="header-subsubsection-7.2.1.10"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x34-89000"></a>Defining Acronyms</span></h5></div>
+<p class="noindent">To define a new acronym you use the <code class="verb">\newacronym </code>  macro:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-89002r155"></a><span style="color:#9E0005;">\newacronym</span><span style="color:#B03B03;">{</span>&lt;label&gt;<span style="color:#B03B03;">}{</span>&lt;abbreviation&gt;<span style="color:#B03B03;">}{</span>&lt;full text&gt;<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">where <code class="verb">None</code>  is the unique label identifying the acronym, <code class="verb">None</code>  is the abbreviated form of the acronym and
+&lt;full&gt; is the expanded text. For example:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-89004r160"></a><span style="color:#9E0005;">\newacronym</span><span style="color:#B03B03;">{</span>lvm<span style="color:#B03B03;">}{</span>LVM<span style="color:#B03B03;">}{</span>Logical Volume Manager<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">Defined acronyms can be put in separate list if you use acronym package option:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-89006r165"></a><span style="color:#9E0005;">\usepackage</span><span style="color:#B57514;">[acronym]</span><span style="color:#B03B03;">{</span>glossaries<span style="color:#B03B03;">}</span></code></pre></div>
+</div></div>
+<div class="subsection-header"><h4 id="header-subsection-7.2.2"><span class="number">7.2.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.7.2.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x34-900007.2.2"></a>Using in the Text</span></h4></div>
+<p class="noindent">When we have defined a term, we can use it in a document. There are many different commands used
+to refer to glossary terms.
+</p>
+<div class="subsubsection-header"><h5 id="header-subsubsection-7.2.2.11"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x34-91000"></a>General References</span></h5></div>
+<p class="noindent">A general reference is used with <code class="verb">\gls </code>  command. If, for example, you have glossary entries defined as those
+above, you might use it in this way:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-91002r172"></a><span style="color:#9E0005;">\documentclass</span><span style="color:#B57514;">[]</span><span style="color:#B03B03;">{</span>article<span style="color:#B03B03;">}</span> 
+<a id="x34-91004r173"></a> 
+<a id="x34-91006r174"></a><span style="color:#9E0005;">\usepackage</span><span style="color:#B03B03;">{</span>glossaries<span style="color:#B03B03;">}</span> 
+<a id="x34-91008r175"></a> 
+<a id="x34-91010r176"></a><span style="color:#9E0005;">\newglossaryentry</span><span style="color:#B03B03;">{</span>Linux<span style="color:#B03B03;">}</span> 
+<a id="x34-91012r177"></a><span style="color:#B03B03;">{</span>name=Linux, 
+<a id="x34-91014r178"></a>  description=<span style="color:#B03B03;">{</span>is a generic term referring to the family of Unix-like computer operating systems 
+<a id="x34-91016r179"></a>    that use the Linux kernel<span style="color:#B03B03;">}</span>, 
+<a id="x34-91018r180"></a>  plural=Linuces 
+<a id="x34-91020r181"></a><span style="color:#B03B03;">}</span> 
+<a id="x34-91022r182"></a> 
+<a id="x34-91024r183"></a><span style="color:#9E0005;">\makeglossaries</span> 
+<a id="x34-91026r184"></a> 
+<a id="x34-91028r185"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>document<span style="color:#B03B03;">}</span> 
+<a id="x34-91030r186"></a> 
+<a id="x34-91032r187"></a><span style="color:#9E0005;">\Gls</span><span style="color:#B03B03;">{</span>Linux<span style="color:#B03B03;">}</span> is a great operating system as one of the great thing about <span style="color:#9E0005;">\gls</span><span style="color:#B03B03;">{</span>Linux<span style="color:#B03B03;">}</span> is that it is open 
+<a id="x34-91034r188"></a>source and which allows numerous <span style="color:#9E0005;">\glspl</span><span style="color:#B03B03;">{</span>Linux<span style="color:#B03B03;">}</span> to flourish. 
+<a id="x34-91036r189"></a> 
+<a id="x34-91038r190"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>document<span style="color:#B03B03;">}</span> 
+<a id="x34-91040r191"></a></code></pre></div>
+<p class="noindent"></p><figure class="float">
+<div class="colorbox" id="colorbox1"> <img alt="PIC" src="codes/images/Glossaries/glossary-general-terms-.png" style=""/></div>
+<a id="x34-91041r1"></a>
+<figcaption class="caption"><span class="id">Figure 7.1: </span><span class="content"> </span></figcaption>
+</figure>
+<table class="tabularray tblr" id="tbl-31"> <tr id="row-31-1-"><td id="1-1" style=""> <b>Command</b> </td><td colspan="6" id="1-2" style=""> <b>Description</b> </td></tr>
+<tr id="row-31-2-"><td id="2-1" style=""> <code class="verb">None</code> </td><td colspan="6" id="2-2" style="">  prints the term associated with <code class="verb">None</code>  passed as its argument. If the hyperref package 
+was loaded before glossaries it will also be hyperlinked to the entry in glossary.  </td></tr>
+<tr id="row-31-3-"><td id="3-1" style=""> <code class="verb">None</code> </td><td colspan="6" id="3-2" style="">  prints the <span class="alert">plural</span> of the defined term, other than that it behaves in the same way as <code class="verb">gls</code> 
+.                                                                                                        </td></tr>
+<tr id="row-31-4-"><td id="4-1" style=""> <code class="verb">None</code> </td><td colspan="6" id="4-2" style="">  prints the singular form of the term with the <span class="alert">first character converted to upper case</span>.                                            </td></tr>
+<tr id="row-31-5-"><td id="5-1" style=""> <code class="verb">None</code> </td><td colspan="6" id="5-2" style="">  prints the plural form with first letter of the term converted to upper case.      </td></tr>
+<tr id="row-31-6-"><td id="6-1" style=""> <code class="verb">None</code> </td><td colspan="6" id="6-2" style="">  creates the link as usual, but typesets the alternate text instead. It can also take 
+several options which changes its default behavior (see the documentation).     </td></tr>
+<tr id="row-31-7-"><td id="7-1" style=""> <code class="verb">None</code> </td><td colspan="6" id="7-2" style="">  This command prints what ever is defined in <code class="verb">None</code> </td></tr>
+<tr id="row-31-8-"><td id="8-1" style=""> <code class="verb">None</code> </td><td colspan="6" id="8-2" style="">  prints what ever is defined in <code class="verb">None</code> </td></tr></table>
+<div class="subsubsection-header"><h5 id="header-subsubsection-7.2.2.12"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x34-92000"></a>Referring Acronyms</span></h5></div>
+<div class="subsection-header"><h4 id="header-subsection-7.2.3"><span class="number">7.2.3</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.7.2.3"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x34-930007.2.3"></a>Displaying the Glossary</span></h4></div>
+<p class="noindent">To display the sorted list of terms you need to add the following cod
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-93002r142"></a><span style="color:#9E0005;">\printglossaries</span></code></pre></div>
+<p class="noindent">at the place you want the glossary and the list of acronyms to appear. If all entries are to be printed
+the command
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x34-93004r147"></a><span style="color:#9E0005;">\glsaddall</span></code></pre></div>
+<p class="noindent">can be inserted before <code class="verb">\printglossaries </code> . You may also want to use <code class="verb">\usepackage [nonumberlist]{glossaries}</code>  to suppress the location list within the
+glossary.
+</p><p class="noindent">
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-regular fa-note-sticky"></i>
+</span>
+<span class="title">
+<a id="page-margin"></a>
+                    Page Footnotes</span>
+</h3>
+</div>
+<div class="footnote-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-62"><span class="acr-short">[62].</span></dt>
+<dd class="enumerate-enumitem"><span class="">A general purpose programming
+language known for being the glue of the internet and having powerful text manipulation methods.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-63"><span class="acr-short">[63].</span></dt>
+<dd class="enumerate-enumitem"><span class="">Of course, for most applications it is just better to add a lowercase s to
+the end of glossary (i.e., PDE and PDEs).</span></dd>
+</dl></div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><span class="nav-inactive"><i class="fa-solid fa-caret-right"></i></span></span> <span class="nav-button"><a href="Introduction1.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="Glossaries.html#UsingGlossaries.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+<a href="index.html" rel="index" title="Index">
+<i class="fa-solid fa-table-list">
+</i>
+</a></span><span class="nav-button">
+<a href="Index.html" rel="index" title="Index">
+<i class="fa-brands fa-git-alt"></i>
+</a></span></div></nav> </p><div class="footer-wrapper"> <div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
+<span class="footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><div class="author-notes">
+<span class="note">Authors Note </span>
+<span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
+</div>
+</div>
+</article>
+<div class="mode-line">
+<div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
+<div class="current-header">
+<span class="header-pretext">Viewing | </span>
+<span class="header-text">7.2: Using Glossaries</span>
+</div>
+<div class="button-group">
+</div>
+</div>
+<div class="supp-line"></div>
+</div>
+</page>
+</body>
+</html>

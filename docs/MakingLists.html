@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Making Lists</title>
+<meta charset="utf-8"/>
+<meta content="lms-WebBook" name="generator"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<script async="async" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/mml-chtml.js" type="text/javascript"></script>
+<link href="logo/lms.ico" rel="icon" type="image/x-icon"/>
+<link href="./pagefind/pagefind-component-ui.css" rel="stylesheet"/>
+<script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.css" rel="stylesheet"/>
+<script src="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.js"></script>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
+<script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
+<link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900italic,900" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/latex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/matlab.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/dockerfile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cmake.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/makefile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/markdown.min.js"></script>
+ </head><body>
+<page>
+<nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
+<span class="header-lecture-name">Academic Writing</span>
+<span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">2026.WS</span>
+<span class="header-chapter">Displaying Content</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="Introduction.html#x3-20001">Introduction</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-30001.1">A Historical Overview</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-40001.1.1">Inception</a></span></span><span class="subsectionToc"><span class="number">1.1.2</span><span class="title"><a href="AHistoricalOverview.html#x4-50001.1.2">Adding Macros:
+LaTeX</a></span></span><span class="subsectionToc"><span class="number">1.1.3</span><span class="title"><a href="AHistoricalOverview.html#x4-60001.1.3">Reworking Fonts and the LaTeX Project</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="CurrentState.html#x5-70001.2">Current State</a></span></span><span class="subsectionToc"><span class="number">1.2.1</span><span class="title"><a href="CurrentState.html#x5-80001.2.1">Files
+During Compilation</a></span></span><span class="subsectionToc"><span class="number">1.2.2</span><span class="title"><a href="CurrentState.html#x5-90001.2.2">A Hello, World!</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="Installation.html#x6-100001.3">Installation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="LookingattheBasics.html#x7-110002">Looking at the Basics</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-120002.1">The
+Process of LaTeX</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-130002.1.1">A Small Example</a></span></span><span class="subsectionToc"><span class="number">2.1.2</span><span class="title"><a href="TheProcessofLaTeX.html#x8-140002.1.2">What is the Point of LaTeX</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-150002.2">Basics of
+Typesetting</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="BasicsofTypesetting.html#x9-160002.2.1">The Use of Spaces</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-170002.2.2">Quotations</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="BasicsofTypesetting.html#x9-180002.2.3">Dashes</a></span></span><span class="subsectionToc"><span class="number">2.2.4</span><span class="title"><a href="BasicsofTypesetting.html#x9-190002.2.4">Accents</a></span></span><span class="subsectionToc"><span class="number">2.2.5</span><span class="title"><a href="BasicsofTypesetting.html#x9-200002.2.5">Special
+Symbols</a></span></span><span class="subsectionToc"><span class="number">2.2.6</span><span class="title"><a href="BasicsofTypesetting.html#x9-210002.2.6">Position  of  Text</a></span></span><span class="sectionToc"><span class="number">2.3</span><span class="title"><a href="Fonts.html#x10-220002.3">Fonts</a></span></span><span class="subsectionToc"><span class="number">2.3.1</span><span class="title"><a href="Fonts.html#x10-230002.3.1">Type  Style</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="TypeSize.html#x11-240002.4">Type  Size</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="TheDocument.html#x12-250003">The
+Document</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="TheDocumentClass.html#x13-260003.1">The Document Class</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="TheDocumentClass.html#x13-270003.1.1">Font Size</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="TheDocumentClass.html#x13-280003.1.2">Paper Size</a></span></span><span class="subsectionToc"><span class="number">3.1.3</span><span class="title"><a href="TheDocumentClass.html#x13-290003.1.3">Page
+Formats</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="PageStyle.html#x14-300003.2">Page Style</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="PageStyle.html#x14-310003.2.1">Heading Declarations</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="PageNumbering.html#x15-320003.3">Page Numbering</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="FormattingLengths.html#x16-330003.4">Formatting
+Lengths</a></span></span><span class="sectionToc"><span class="number">3.5</span><span class="title"><a href="PartsofaDocument.html#x17-340003.5">Parts of a Document</a></span></span><span class="subsectionToc"><span class="number">3.5.1</span><span class="title"><a href="PartsofaDocument.html#x17-350003.5.1">The Title</a></span></span><span class="subsectionToc"><span class="number">3.5.2</span><span class="title"><a href="PartsofaDocument.html#x17-360003.5.2">Abstract</a></span></span><span class="subsectionToc"><span class="number">3.5.3</span><span class="title"><a href="PartsofaDocument.html#x17-370003.5.3">Dividing the
+Document</a></span></span><span class="subsectionToc"><span class="number">3.5.4</span><span class="title"><a href="PartsofaDocument.html#x17-380003.5.4">Example</a></span></span><span class="subsectionToc"><span class="number">3.5.5</span><span class="title"><a href="PartsofaDocument.html#x17-420003.5.5">Additional Information</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="DisplayingContent.html#x18-430004">Displaying Content</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="BorrowingText.html#x19-440004.1">Borrowing
+Text</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="#x20-450004.2">Making Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="#x20-460004.2.1">Using Bullet Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.2</span><span class="title"><a href="#x20-470004.2.2">Ordered Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.3</span><span class="title"><a href="#x20-480004.2.3">Description
+Lists</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="TypesettingMathematics.html#x21-490005">Typesetting Mathematics</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="TruePurposeofTeX.html#x22-500005.1">True Purpose of TeX</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="Fundamentals.html#x23-510005.2">Fundamentals</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="Fundamentals.html#x23-520005.2.1">Superscripts
+and Subscripts</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="Fundamentals.html#x23-530005.2.2">Roots</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="Fundamentals.html#x23-540005.2.3">Symbols in Mathematics</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="CustomCommands.html#x24-550005.3">Custom Commands</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="AdditionalMath.html#x25-560005.4">Additional
+Math</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="AdditionalMath.html#x25-570005.4.1">Single Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="AdditionalMath.html#x25-580005.4.2">Groups of Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.3</span><span class="title"><a href="AdditionalMath.html#x25-590005.4.3">Numbered Equations</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="AdditionalCommands.html#x26-600005.5">Additional
+Commands</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="AdditionalCommands.html#x26-610005.5.1">Matrices</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="AdditionalCommands.html#x26-620005.5.2">Dots</a></span></span><span class="subsectionToc"><span class="number">5.5.3</span><span class="title"><a href="AdditionalCommands.html#x26-630005.5.3">Delimiters</a></span></span><span class="subsectionToc"><span class="number">5.5.4</span><span class="title"><a href="AdditionalCommands.html#x26-640005.5.4">Putting   One   Over
+Another</a></span></span><span class="subsectionToc"><span class="number">5.5.5</span><span class="title"><a href="AdditionalCommands.html#x26-650005.5.5">Putting Symbols Over or Under</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="NewOperators.html#x27-660005.6">New Operators</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="FontsforMathematics.html#x28-670005.7">Fonts for
+Mathematics</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="FloatEnvironments.html#x29-680006">Float Environments</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-690006.1">The figure Environment</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-700006.1.1">Creating
+floating     figures</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="ThefigureEnvironment.html#x30-710006.1.2">Figure     Placement</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="ThefigureEnvironment.html#x30-720006.1.3">Customising     the     float
+placement</a></span></span><span class="subsectionToc"><span class="number">6.1.4</span><span class="title"><a href="ThefigureEnvironment.html#x30-740006.1.4">Using Graphics in LaTeX</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="TheTableEnvironment.html#x31-780006.2">The Table Environment</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="TheTableEnvironment.html#x31-790006.2.1">tabularray
+Package</a></span></span><span class="chapterToc"><span class="number">7</span><span class="title"><a href="Glossaries.html#x32-840007">Glossaries</a></span></span><span class="sectionToc"><span class="number">7.1</span><span class="title"><a href="Introduction1.html#x33-850007.1">Introduction</a></span></span><span class="sectionToc"><span class="number">7.2</span><span class="title"><a href="UsingGlossaries.html#x34-860007.2">Using Glossaries</a></span></span><span class="subsectionToc"><span class="number">7.2.1</span><span class="title"><a href="UsingGlossaries.html#x34-870007.2.1">Defining a Glossary
+Entry</a></span></span><span class="subsectionToc"><span class="number">7.2.2</span><span class="title"><a href="UsingGlossaries.html#x34-900007.2.2">Using in the Text</a></span></span><span class="subsectionToc"><span class="number">7.2.3</span><span class="title"><a href="UsingGlossaries.html#x34-930007.2.3">Displaying the Glossary</a></span></span><span class="chapterToc"><span class="number">8</span><span class="title"><a href="AcademicWritingLectureBookch9.html#x35-940008">*</a></span></span><span class="chapterToc"><span class="number"></span><span class="title"><a href="AcademicWritingLectureBookch9.html#Q1-35-112">Index</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+<article class="chapter">
+<div class="crosslinks-wrapper"><div class="color-partial"></div><div class="color-half"></div><div class="color-full"></div><nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="TypesettingMathematics.html">Chapter: Typesetting Mathematics</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="BorrowingText.html">Borrowing Text</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="DisplayingContent.html#MakingLists.html">Chapter: Displaying Content</a></span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Entry Point">
+<i class="fa-solid fa-table-list"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-solid fa-table-list"></i>
+<a class="nav-link">Visit Entry Point</a>
+</span>
+</span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Material GitHub Repo">
+<i class="fa-brands fa-git-alt"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-brands fa-git-alt"></i>
+<a class="nav-link">Visit GitHub Repo</a>
+</span>
+</span></nav></div>
+<div class="section-header"><h3 id="header-section-4.2"><span class="number">4.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#section.4.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x20-450004.2"></a>Making Lists</span></h3></div>
+<p class="noindent">Lists are needed to keep some semblance of order in a chaotic world and LaTeX helps us to typeset
+them nicely. Also, there are different kinds of lists available by default and if none of them suits your
+need, there are facilities to tweak these or even design your own. Let us first have a look at the types of
+lists LaTeX provides.
+</p>
+<div class="subsection-header"><h4 id="header-subsection-4.2.1"><span class="number">4.2.1</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.4.2.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x20-460004.2.1"></a>Using Bullet Lists</span></h4></div>
+<p class="noindent">The itemize environment gives us a bullet-list. For example it produces something like this:
+</p>
+<div class="quote"> One should keep the following in mind when using TeX
+<blockquote class="quote">
+<span style="color:#9A031E;"><math display="inline"><mo class="MathClass-ord">■</mo></math></span> 
+TeX is a typesetting language and not a word processor
+<span style="color:#9A031E;"><math display="inline"><mo class="MathClass-ord">■</mo></math></span> 
+TeX is a program and and not an application
+<span style="color:#9A031E;"><math display="inline"><mo class="MathClass-ord">■</mo></math></span> 
+There is no meaning in comparing TeX to a word processor, since the design purposes are
+different</blockquote>
+</div>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x20-46002r53"></a>One should keep the following in mind when using <span style="color:#9E0005;">\TeX</span> 
+<a id="x20-46004r54"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46006r55"></a><span style="color:#9E0005;">\item</span> <span style="color:#9E0005;">\TeX\</span> is a typesetting language and not a word processor 
+<a id="x20-46008r56"></a><span style="color:#9E0005;">\item</span> <span style="color:#9E0005;">\TeX\</span> is a program and and not an application 
+<a id="x20-46010r57"></a><span style="color:#9E0005;">\item</span> There is no meaning in comparing <span style="color:#9E0005;">\TeX\</span> to a word processor, since the design 
+<a id="x20-46012r58"></a>  purposes are different 
+<a id="x20-46014r59"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">The <code class="verb">\begin {itemize} ... \end {itemize}</code>  pair signifies we want a bullet-list of the enclosed material. Each item of the list is specified by an
+<code class="verb">\item </code> command. We can have lists within lists. For example:
+</p>
+<div class="quote"> One should keep the following in mind when using TeX
+<blockquote class="quote">
+<span style="color:#9A031E;"><math display="inline"><mo class="MathClass-ord">■</mo></math></span> 
+TeX is a typesetting language and not a word processor
+<span style="color:#9A031E;"><math display="inline"><mo class="MathClass-ord">■</mo></math></span> 
+TeX is a program and and not an application
+<span style="color:#9A031E;"><math display="inline"><mo class="MathClass-ord">■</mo></math></span> 
+Theres is no meaning in comparing TeX to a word processor, since the design purposes are
+different
+<span style="color:#9A031E;"><math display="inline"><mo class="MathClass-ord">■</mo></math></span> 
+TeX is the natural choice in one of these situations
+<ul class="itemize2">
+<li class="itemize">
+<p class="noindent">If we want to typeset a document containing lot of Mathematics
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">If we want our typed document to look beautiful</p></li></ul>
+</blockquote>
+<p class="noindent">Being a program, TeX offers a high degree of flexibility. </p></div>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x20-46016r64"></a>One should keep the following in mind when using <span style="color:#9E0005;">\TeX</span> 
+<a id="x20-46018r65"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46020r66"></a>        <span style="color:#9E0005;">\item</span> <span style="color:#9E0005;">\TeX\</span> is a typesetting language and not a  word processor 
+<a id="x20-46022r67"></a>        <span style="color:#9E0005;">\item</span> <span style="color:#9E0005;">\TeX\</span> is a program and and not an application 
+<a id="x20-46024r68"></a>        <span style="color:#9E0005;">\item</span> Theres is no meaning in comparing <span style="color:#9E0005;">\TeX\</span> to a word processor, since the design 
+<a id="x20-46026r69"></a>              purposes are different 
+<a id="x20-46028r70"></a>        <span style="color:#9E0005;">\item</span> <span style="color:#9E0005;">\TeX\</span> is the natural choice in one of these situations 
+<a id="x20-46030r71"></a>              <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46032r72"></a>                      <span style="color:#9E0005;">\item</span> If we want to typeset a document containing lot of Mathematics 
+<a id="x20-46034r73"></a>                      <span style="color:#9E0005;">\item</span> If we want our typed document to look beautiful 
+<a id="x20-46036r74"></a>              <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46038r75"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46040r76"></a>Being a program, <span style="color:#9E0005;">\TeX\</span> offers a high degree of flexibility.
+</code></pre></div>
+<p class="noindent">The itemize environment supports four (<span class="alert">4</span>) levels of nesting. The full list of labels for the <span class="margin-block">items <span class="margin-comment"><a class="ellipsis" href="#m-ref-44">[44]</a>
+<span class="sidenote">’bullets’
+for the first level, ’dashes’ for the second and so on</span></span></span> is as shown below
+</p>
+<div class="quote">
+<blockquote class="quote">
+<span style="color:#9A031E;"><math display="inline"><mo class="MathClass-ord">■</mo></math></span> 
+The first item in the first level
+<span style="color:#9A031E;"><math display="inline"><mo class="MathClass-ord">■</mo></math></span> 
+the second item in the first level
+<ul class="itemize2">
+<li class="itemize">
+<p class="noindent">The first item in the second level
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">the second item in the second level </p>
+<ul class="itemize3">
+<li class="itemize">
+<p class="noindent">The first item in the third level
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">the second item in the third level </p>
+<ul class="itemize4">
+<li class="itemize">
+<p class="noindent">The first item in the fourth level
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">the second item in the fourth level</p></li></ul>
+</li></ul>
+</li></ul>
+</blockquote>
+</div>
+<p class="noindent">The source of this is as follows:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x20-46042r81"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46044r82"></a><span style="color:#9E0005;">\item</span> The first item in the first level 
+<a id="x20-46046r83"></a><span style="color:#9E0005;">\item</span> the second item in the first level 
+<a id="x20-46048r84"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46050r85"></a>  <span style="color:#9E0005;">\item</span> The first item in the second  level 
+<a id="x20-46052r86"></a>  <span style="color:#9E0005;">\item</span> the second item in the second level 
+<a id="x20-46054r87"></a>    <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46056r88"></a>    <span style="color:#9E0005;">\item</span> The first item in the third  level 
+<a id="x20-46058r89"></a>    <span style="color:#9E0005;">\item</span> the second item in the third level 
+<a id="x20-46060r90"></a>      <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46062r91"></a>      <span style="color:#9E0005;">\item</span> The first item in the fourth  level 
+<a id="x20-46064r92"></a>      <span style="color:#9E0005;">\item</span> the second item in the fourth level 
+<a id="x20-46066r93"></a>      <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46068r94"></a>    <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46070r95"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span> 
+<a id="x20-46072r96"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>itemize<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="subsection-header"><h4 id="header-subsection-4.2.2"><span class="number">4.2.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.4.2.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x20-470004.2.2"></a>Ordered Lists</span></h4></div>
+<p class="noindent">When the order of the items in a list is important, we need a list which specifies this order. For
+example, consider this
+</p>
+<div class="quote">
+<blockquote class="quote">
+1. 
+prepare a source file with the extension "tex"
+2. 
+Compile it with LaTeXto produce a "dvi" file
+3. 
+Print the document using a "dvi" driver</blockquote>
+</div>
+<p class="noindent">Such a numbered list is produced by the <code class="verb">enumerate</code>  environment in LaTeX. The above list was produced by the
+following source.
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x20-47005r104"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>enumerate<span style="color:#B03B03;">}</span> 
+<a id="x20-47007r105"></a><span style="color:#9E0005;">\item</span> prepare a source file with the extension "tex" 
+<a id="x20-47009r106"></a><span style="color:#9E0005;">\item</span> Compile it with <span style="color:#9E0005;">\LaTeX</span> to produce a "dvi" file 
+<a id="x20-47011r107"></a><span style="color:#9E0005;">\item</span> Print the document using a "dvi" driver 
+<a id="x20-47013r108"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>enumerate<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">As in the case of itemize environment, here also four levels of nesting are supports. The example below
+shows the labels used for different levels.
+</p>
+<div class="quote">
+<blockquote class="quote">
+1. 
+The first item in the first level
+2. 
+the second item in the first level
+<dl class="enumerate-enumitem"><dt class="enumerate-enumitem">      
+a) 
+</dt><dd class="enumerate-enumitem">The first item in the second level
+</dd>
+<dt class="enumerate-enumitem">
+b) 
+</dt><dd class="enumerate-enumitem">the second item in the second level
+<dl class="enumerate-enumitem"><dt class="enumerate-enumitem">           
+i. 
+</dt><dd class="enumerate-enumitem">The first item in the third level
+</dd>
+<dt class="enumerate-enumitem">
+ii. 
+</dt><dd class="enumerate-enumitem">the second item in the third level
+<dl class="enumerate-enumitem"><dt class="enumerate-enumitem">             
+A. 
+</dt><dd class="enumerate-enumitem">The first item in the fourth level
+</dd>
+<dt class="enumerate-enumitem">
+B. 
+</dt><dd class="enumerate-enumitem">the second item in the fourth level</dd></dl>
+</dd></dl>
+</dd></dl>
+</blockquote>
+</div>
+<p class="noindent">How about customizing the labels? Here there is an additional complication in that the labels for items
+in the same level must follow a sequence (such as 1,2,3, … for the first level, (a), (b), (c), … for the
+second and so on, by default). There is a method for doing it, but it will take us into somewhat
+deeper waters. Fortunately, there is a package <b>enumitem</b> which makes it easy. So if we
+want:
+</p>
+<div class="quote"> The three basic steps in producing a printed document using LaTeX are as follows:
+<blockquote class="quote">
+<dl class="enumerate-enumitem"><dt class="enumerate-enumitem">
+Step 1. 
+</dt><dd class="enumerate-enumitem">Prepare a source file with the extension "tex"
+</dd>
+<dt class="enumerate-enumitem">
+Step 2. 
+</dt><dd class="enumerate-enumitem">Compile it with LaTeXto produce a "dvi" file
+<dl class="enumerate-enumitem"><dt class="enumerate-enumitem">         
+i. 
+</dt><dd class="enumerate-enumitem">Use a previewer (such as "xdvi" on X Window System) to view the output
+</dd>
+<dt class="enumerate-enumitem">
+ii. 
+</dt><dd class="enumerate-enumitem">Edit the source if needed
+</dd>
+<dt class="enumerate-enumitem">
+iii. 
+</dt><dd class="enumerate-enumitem">Recompile</dd></dl>
+</dd>
+<dt class="enumerate-enumitem">
+Step 3. 
+</dt><dd class="enumerate-enumitem">Print the document using a "dvi" driver (such as "dvips")</dd></dl>
+</blockquote>
+</div>
+<p class="noindent">which is typed as
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x20-47029r113"></a>The three basic steps in  producing a printed document 
+<a id="x20-47031r114"></a>using <span style="color:#9E0005;">\LaTeX\</span> are as follows: 
+<a id="x20-47033r115"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>enumerate<span style="color:#B03B03;">}</span>[label=Step <span style="color:#9E0005;">\arabic*</span>.] 
+<a id="x20-47035r116"></a><span style="color:#9E0005;">\item</span> Prepare a source file with the extension "tex" 
+<a id="x20-47037r117"></a><span style="color:#9E0005;">\item</span> Compile it with <span style="color:#9E0005;">\LaTeX</span> to produce a "dvi" file 
+<a id="x20-47039r118"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>enumerate<span style="color:#B03B03;">}</span>[label=<span style="color:#9E0005;">\roman*</span>.] 
+<a id="x20-47041r119"></a>  <span style="color:#9E0005;">\item</span> Use a previewer (such as "xdvi" on 
+<a id="x20-47043r120"></a>    <span style="color:#9E0005;">\textsf</span><span style="color:#B03B03;">{</span>X Window System<span style="color:#B03B03;">}</span>) to view the output 
+<a id="x20-47045r121"></a>  <span style="color:#9E0005;">\item</span> Edit the source if needed 
+<a id="x20-47047r122"></a>  <span style="color:#9E0005;">\item</span> Recompile 
+<a id="x20-47049r123"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>enumerate<span style="color:#B03B03;">}</span> 
+<a id="x20-47051r124"></a><span style="color:#9E0005;">\item</span> Print the document using a "dvi" driver 
+<a id="x20-47053r125"></a>  (such as "dvips") 
+<a id="x20-47055r126"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>enumerate<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="subsection-header"><h4 id="header-subsection-4.2.3"><span class="number">4.2.3</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.4.2.3"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x20-480004.2.3"></a>Description Lists</span></h4></div>
+<p class="noindent">There is a third type of list available off-the-shelf in LaTeX which is used in typesetting lists like
+this
+</p>
+<div class="quote"> Let us take stock of what we have learnt 
+<blockquote class="quote">
+<span style="color:#313244;">TeX</span>  
+A typesetting program
+<span style="color:#313244;">Emacs</span>  
+A text editor and also 
+<dl class="description"><dt class="description"><a id="x20-48001x4.2.3"></a>
+<span style="color:#313244;"></span>
+</dt><dd class="description">
+<p class="noindent">a programming environment
+</p>
+</dd>
+<dt class="description"><a id="x20-48002x4.2.3"></a>
+<span style="color:#313244;"></span>
+</dt><dd class="description">
+<p class="noindent">a mailer
+</p>
+</dd>
+<dt class="description"><a id="x20-48003x4.2.3"></a>
+<span style="color:#313244;"></span>
+</dt><dd class="description">
+<p class="noindent">and a lot else besides</p></dd></dl>
+<span style="color:#313244;">AbiWord</span>  
+A word processor</blockquote>
+</div>
+<p class="noindent">which is typed as:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x20-48005r134"></a>Let us take stock of what we have learnt 
+<a id="x20-48007r135"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>description<span style="color:#B03B03;">}</span> 
+<a id="x20-48009r136"></a><span style="color:#9E0005;">\item</span><span style="color:#B57514;">[\TeX]</span> A typesetting program 
+<a id="x20-48011r137"></a><span style="color:#9E0005;">\item</span><span style="color:#B57514;">[Emacs]</span> A text editor and also 
+<a id="x20-48013r138"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>description<span style="color:#B03B03;">}</span> 
+<a id="x20-48015r139"></a>  <span style="color:#9E0005;">\item</span> a programming environment 
+<a id="x20-48017r140"></a>  <span style="color:#9E0005;">\item</span> a mailer 
+<a id="x20-48019r141"></a>  <span style="color:#9E0005;">\item</span> and a lot else besides 
+<a id="x20-48021r142"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>description<span style="color:#B03B03;">}</span> 
+<a id="x20-48023r143"></a><span style="color:#9E0005;">\item</span><span style="color:#B57514;">[AbiWord]</span> A word processor 
+<a id="x20-48025r144"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>description<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Note that this environment does not produce on its own any labels for the various items, but
+only produces as labels, whatever we give inside square brackets immediately after each <code class="verb">\item </code> .
+By default, the labels are typeset in boldface. Also, there is no indentation for the first
+level.
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-regular fa-note-sticky"></i>
+</span>
+<span class="title">
+<a id="page-margin"></a>
+                    Page Footnotes</span>
+</h3>
+</div>
+<div class="footnote-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-44"><span class="acr-short">[44].</span></dt>
+<dd class="enumerate-enumitem"><span class="">’bullets’
+for the first level, ’dashes’ for the second and so on</span></dd>
+</dl></div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="TypesettingMathematics.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="BorrowingText.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="DisplayingContent.html#MakingLists.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+<a href="index.html" rel="index" title="Index">
+<i class="fa-solid fa-table-list">
+</i>
+</a></span><span class="nav-button">
+<a href="Index.html" rel="index" title="Index">
+<i class="fa-brands fa-git-alt"></i>
+</a></span></div></nav> </p><div class="footer-wrapper"> <div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
+<span class="footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><div class="author-notes">
+<span class="note">Authors Note </span>
+<span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
+</div>
+</div>
+</article>
+<div class="mode-line">
+<div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
+<div class="current-header">
+<span class="header-pretext">Viewing | </span>
+<span class="header-text">4.2: Making Lists</span>
+</div>
+<div class="button-group">
+</div>
+</div>
+<div class="supp-line"></div>
+</div>
+</page>
+</body>
+</html>

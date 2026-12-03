@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Parts of a Document</title>
+<meta charset="utf-8"/>
+<meta content="lms-WebBook" name="generator"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<script async="async" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/mml-chtml.js" type="text/javascript"></script>
+<link href="logo/lms.ico" rel="icon" type="image/x-icon"/>
+<link href="./pagefind/pagefind-component-ui.css" rel="stylesheet"/>
+<script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.css" rel="stylesheet"/>
+<script src="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.js"></script>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
+<script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
+<link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900italic,900" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/latex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/matlab.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/dockerfile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cmake.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/makefile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/markdown.min.js"></script>
+ </head><body>
+<page>
+<nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
+<span class="header-lecture-name">Academic Writing</span>
+<span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">2026.WS</span>
+<span class="header-chapter">The Document</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="Introduction.html#x3-20001">Introduction</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-30001.1">A Historical Overview</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-40001.1.1">Inception</a></span></span><span class="subsectionToc"><span class="number">1.1.2</span><span class="title"><a href="AHistoricalOverview.html#x4-50001.1.2">Adding Macros:
+LaTeX</a></span></span><span class="subsectionToc"><span class="number">1.1.3</span><span class="title"><a href="AHistoricalOverview.html#x4-60001.1.3">Reworking Fonts and the LaTeX Project</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="CurrentState.html#x5-70001.2">Current State</a></span></span><span class="subsectionToc"><span class="number">1.2.1</span><span class="title"><a href="CurrentState.html#x5-80001.2.1">Files
+During Compilation</a></span></span><span class="subsectionToc"><span class="number">1.2.2</span><span class="title"><a href="CurrentState.html#x5-90001.2.2">A Hello, World!</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="Installation.html#x6-100001.3">Installation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="LookingattheBasics.html#x7-110002">Looking at the Basics</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-120002.1">The
+Process of LaTeX</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-130002.1.1">A Small Example</a></span></span><span class="subsectionToc"><span class="number">2.1.2</span><span class="title"><a href="TheProcessofLaTeX.html#x8-140002.1.2">What is the Point of LaTeX</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-150002.2">Basics of
+Typesetting</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="BasicsofTypesetting.html#x9-160002.2.1">The Use of Spaces</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-170002.2.2">Quotations</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="BasicsofTypesetting.html#x9-180002.2.3">Dashes</a></span></span><span class="subsectionToc"><span class="number">2.2.4</span><span class="title"><a href="BasicsofTypesetting.html#x9-190002.2.4">Accents</a></span></span><span class="subsectionToc"><span class="number">2.2.5</span><span class="title"><a href="BasicsofTypesetting.html#x9-200002.2.5">Special
+Symbols</a></span></span><span class="subsectionToc"><span class="number">2.2.6</span><span class="title"><a href="BasicsofTypesetting.html#x9-210002.2.6">Position  of  Text</a></span></span><span class="sectionToc"><span class="number">2.3</span><span class="title"><a href="Fonts.html#x10-220002.3">Fonts</a></span></span><span class="subsectionToc"><span class="number">2.3.1</span><span class="title"><a href="Fonts.html#x10-230002.3.1">Type  Style</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="TypeSize.html#x11-240002.4">Type  Size</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="TheDocument.html#x12-250003">The
+Document</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="TheDocumentClass.html#x13-260003.1">The Document Class</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="TheDocumentClass.html#x13-270003.1.1">Font Size</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="TheDocumentClass.html#x13-280003.1.2">Paper Size</a></span></span><span class="subsectionToc"><span class="number">3.1.3</span><span class="title"><a href="TheDocumentClass.html#x13-290003.1.3">Page
+Formats</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="PageStyle.html#x14-300003.2">Page Style</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="PageStyle.html#x14-310003.2.1">Heading Declarations</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="PageNumbering.html#x15-320003.3">Page Numbering</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="FormattingLengths.html#x16-330003.4">Formatting
+Lengths</a></span></span><span class="sectionToc"><span class="number">3.5</span><span class="title"><a href="#x17-340003.5">Parts of a Document</a></span></span><span class="subsectionToc"><span class="number">3.5.1</span><span class="title"><a href="#x17-350003.5.1">The Title</a></span></span><span class="subsectionToc"><span class="number">3.5.2</span><span class="title"><a href="#x17-360003.5.2">Abstract</a></span></span><span class="subsectionToc"><span class="number">3.5.3</span><span class="title"><a href="#x17-370003.5.3">Dividing the
+Document</a></span></span><span class="subsectionToc"><span class="number">3.5.4</span><span class="title"><a href="#x17-380003.5.4">Example</a></span></span><span class="subsectionToc"><span class="number">3.5.5</span><span class="title"><a href="#x17-420003.5.5">Additional Information</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="DisplayingContent.html#x18-430004">Displaying Content</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="BorrowingText.html#x19-440004.1">Borrowing
+Text</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MakingLists.html#x20-450004.2">Making Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MakingLists.html#x20-460004.2.1">Using Bullet Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.2</span><span class="title"><a href="MakingLists.html#x20-470004.2.2">Ordered Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.3</span><span class="title"><a href="MakingLists.html#x20-480004.2.3">Description
+Lists</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="TypesettingMathematics.html#x21-490005">Typesetting Mathematics</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="TruePurposeofTeX.html#x22-500005.1">True Purpose of TeX</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="Fundamentals.html#x23-510005.2">Fundamentals</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="Fundamentals.html#x23-520005.2.1">Superscripts
+and Subscripts</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="Fundamentals.html#x23-530005.2.2">Roots</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="Fundamentals.html#x23-540005.2.3">Symbols in Mathematics</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="CustomCommands.html#x24-550005.3">Custom Commands</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="AdditionalMath.html#x25-560005.4">Additional
+Math</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="AdditionalMath.html#x25-570005.4.1">Single Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="AdditionalMath.html#x25-580005.4.2">Groups of Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.3</span><span class="title"><a href="AdditionalMath.html#x25-590005.4.3">Numbered Equations</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="AdditionalCommands.html#x26-600005.5">Additional
+Commands</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="AdditionalCommands.html#x26-610005.5.1">Matrices</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="AdditionalCommands.html#x26-620005.5.2">Dots</a></span></span><span class="subsectionToc"><span class="number">5.5.3</span><span class="title"><a href="AdditionalCommands.html#x26-630005.5.3">Delimiters</a></span></span><span class="subsectionToc"><span class="number">5.5.4</span><span class="title"><a href="AdditionalCommands.html#x26-640005.5.4">Putting   One   Over
+Another</a></span></span><span class="subsectionToc"><span class="number">5.5.5</span><span class="title"><a href="AdditionalCommands.html#x26-650005.5.5">Putting Symbols Over or Under</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="NewOperators.html#x27-660005.6">New Operators</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="FontsforMathematics.html#x28-670005.7">Fonts for
+Mathematics</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="FloatEnvironments.html#x29-680006">Float Environments</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-690006.1">The figure Environment</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-700006.1.1">Creating
+floating     figures</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="ThefigureEnvironment.html#x30-710006.1.2">Figure     Placement</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="ThefigureEnvironment.html#x30-720006.1.3">Customising     the     float
+placement</a></span></span><span class="subsectionToc"><span class="number">6.1.4</span><span class="title"><a href="ThefigureEnvironment.html#x30-740006.1.4">Using Graphics in LaTeX</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="TheTableEnvironment.html#x31-780006.2">The Table Environment</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="TheTableEnvironment.html#x31-790006.2.1">tabularray
+Package</a></span></span><span class="chapterToc"><span class="number">7</span><span class="title"><a href="Glossaries.html#x32-840007">Glossaries</a></span></span><span class="sectionToc"><span class="number">7.1</span><span class="title"><a href="Introduction1.html#x33-850007.1">Introduction</a></span></span><span class="sectionToc"><span class="number">7.2</span><span class="title"><a href="UsingGlossaries.html#x34-860007.2">Using Glossaries</a></span></span><span class="subsectionToc"><span class="number">7.2.1</span><span class="title"><a href="UsingGlossaries.html#x34-870007.2.1">Defining a Glossary
+Entry</a></span></span><span class="subsectionToc"><span class="number">7.2.2</span><span class="title"><a href="UsingGlossaries.html#x34-900007.2.2">Using in the Text</a></span></span><span class="subsectionToc"><span class="number">7.2.3</span><span class="title"><a href="UsingGlossaries.html#x34-930007.2.3">Displaying the Glossary</a></span></span><span class="chapterToc"><span class="number">8</span><span class="title"><a href="AcademicWritingLectureBookch9.html#x35-940008">*</a></span></span><span class="chapterToc"><span class="number"></span><span class="title"><a href="AcademicWritingLectureBookch9.html#Q1-35-112">Index</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+<article class="chapter">
+<div class="crosslinks-wrapper"><div class="color-partial"></div><div class="color-half"></div><div class="color-full"></div><nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="DisplayingContent.html">Chapter: Displaying Content</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="FormattingLengths.html">Formatting Lengths</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="TheDocument.html#PartsofaDocument.html">Chapter: The Document</a></span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Entry Point">
+<i class="fa-solid fa-table-list"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-solid fa-table-list"></i>
+<a class="nav-link">Visit Entry Point</a>
+</span>
+</span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Material GitHub Repo">
+<i class="fa-brands fa-git-alt"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-brands fa-git-alt"></i>
+<a class="nav-link">Visit GitHub Repo</a>
+</span>
+</span></nav></div>
+<div class="section-header"><h3 id="header-section-3.5"><span class="number">3.5</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#section.3.5"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x17-340003.5"></a>Parts of a Document</span></h3></div>
+<p class="noindent">We now turn our attention to the contents of the document itself. Documents are divided into chapters,
+sections and so on. There may be a title <span class="margin-block">part <span class="margin-comment"><a class="ellipsis" href="#m-ref-40">[40]</a>
+<span class="sidenote">sometimes even a separate title page.</span></span></span> and an abstract. All
+these require special typographic considerations and LaTeX has a number of features which automate
+this task.
+</p>
+<div class="subsection-header"><h4 id="header-subsection-3.5.1"><span class="number">3.5.1</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.3.5.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x17-350003.5.1"></a>The Title</span></h4></div>
+<p class="noindent">The “title” part of a document usually consists of the name of the document, the name of author(s)
+and sometimes a date. To produce a title, we make use of the commands:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x17-35002r121"></a><span style="color:#9E0005;">\title</span><span style="color:#B03B03;">{</span>document name<span style="color:#B03B03;">}</span> 
+<a id="x17-35004r122"></a><span style="color:#9E0005;">\author</span><span style="color:#B03B03;">{</span>author names<span style="color:#B03B03;">}</span> 
+<a id="x17-35006r123"></a><span style="color:#9E0005;">\date</span><span style="color:#B03B03;">{</span>date text<span style="color:#B03B03;">}</span> 
+<a id="x17-35008r124"></a> 
+<a id="x17-35010r125"></a><span style="color:#9E0005;">\maketitle</span></code></pre></div>
+<p class="noindent">Note that after specifying the arguments of <code class="verb">\title </code> , <code class="verb">\author </code>  and <code class="verb">\date </code> , we must issue the command <code class="verb">\maketitle </code>  for this part to be
+typeset. By default, all entries produced by these commands are centred on the lines in which they
+appear. If a title text is too long to fit in one line, it will be broken automatically. However, we can
+choose the break points with the <code class="verb">\\</code>  command.
+</p><p class="noindent">If there are several authors and their names are separated by the <code class="verb">\and </code>  command, then the names appear
+side by side. Therefore we can do the following:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x17-35012r130"></a><span style="color:#9E0005;">\title</span><span style="color:#B03B03;">{</span>Title<span style="color:#B03B03;">}</span> 
+<a id="x17-35014r131"></a><span style="color:#9E0005;">\author</span><span style="color:#B03B03;">{</span>Author 1<span style="color:#9E0005;">\\</span> 
+<a id="x17-35016r132"></a>            Address line 11<span style="color:#9E0005;">\\</span> 
+<a id="x17-35018r133"></a>            Address line 12<span style="color:#9E0005;">\\</span> 
+<a id="x17-35020r134"></a>            Address line 13 
+<a id="x17-35022r135"></a>            <span style="color:#9E0005;">\and</span> 
+<a id="x17-35024r136"></a>            Author 2<span style="color:#9E0005;">\\</span> 
+<a id="x17-35026r137"></a>            Address line 21<span style="color:#9E0005;">\\</span> 
+<a id="x17-35028r138"></a>            Address line 22<span style="color:#9E0005;">\\</span> 
+<a id="x17-35030r139"></a>            Address line 23<span style="color:#B03B03;">}</span> 
+<a id="x17-35032r140"></a>    <span style="color:#9E0005;">\date</span><span style="color:#B03B03;">{</span>Month Date, Year<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">If instead of <code class="verb">\and </code> , we use (plain old) <code class="verb">\\</code> , the names are printed one below another. We may
+leave some of these arguments empty; for example, the command <code class="verb">\date { }</code>  prints no date. Note,
+however, that if you simply omit the <code class="verb">\date </code>  command itself, the current date will be printed. The
+command
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x17-35034r146"></a><span style="color:#9E0005;">\thanks</span><span style="color:#B03B03;">{</span>footnote text<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">can be given at any point within the <code class="verb">\title </code> , <code class="verb">\author </code>  or <code class="verb">\date </code> . It puts a marker at this point and places the footnote text
+as a footnote. (The general method of producing a footnote is to type <code class="verb">\footnote {footnote text}</code>  at the point we want to refer
+to.) As mentioned earlier, the “title” is printed in a separate page for the document classes book and
+report and in the first page of the document for the article <span class="margin-block">class. <span class="margin-comment"><a class="ellipsis" href="#m-ref-41">[41]</a>
+<span class="sidenote">this behaviour can be modified by the
+options <code class="verb">titlepage</code>  or <code class="verb">notitlepage</code> .</span></span></span>
+</p>
+<div class="subsection-header"><h4 id="header-subsection-3.5.2"><span class="number">3.5.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.3.5.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x17-360003.5.2"></a>Abstract</span></h4></div>
+<p class="noindent">In the document classes <code class="verb">article</code>  and <code class="verb">report</code> , an abstract of the document in special format can be produced by the
+commands
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x17-36002r153"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>abstract<span style="color:#B03B03;">}</span> 
+<a id="x17-36004r154"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>abstract<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Note that we have to type the abstract ourselves. In the report class this appears on the
+separate title page and in the article class it appears below the title information on the first
+page.
+</p>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">This command is <b>NOT</b> available in the book class. </p></div></div>
+<div class="subsection-header"><h4 id="header-subsection-3.5.3"><span class="number">3.5.3</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.3.5.3"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x17-370003.5.3"></a>Dividing the Document</span></h4></div>
+<p class="noindent">A book is usually divided into chapters and, chapters are divided into sections, sections into subsections
+and so on. LaTeX provides the following hierarchy of sectioning commands in the book and report
+class:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x17-37002r162"></a><span style="color:#9E0005;">\chapter</span> 
+<a id="x17-37004r163"></a><span style="color:#9E0005;">\section</span> 
+<a id="x17-37006r164"></a><span style="color:#9E0005;">\subsection</span> 
+<a id="x17-37008r165"></a><span style="color:#9E0005;">\subsubsection</span> 
+<a id="x17-37010r166"></a><span style="color:#9E0005;">\paragraph</span> 
+<a id="x17-37012r167"></a><span style="color:#9E0005;">\subparagraph</span></code></pre></div>
+<p class="noindent">Except for <code class="verb">\chapter </code>  all these are available in article class also. For example, the heading at the beginning of
+this chapter was produced by
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x17-37014r172"></a><span style="color:#9E0005;">\chapter</span><span style="color:#B03B03;">{</span>The Document<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">and the heading of this section was produced by
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x17-37016r177"></a><span style="color:#9E0005;">\section</span><span style="color:#B03B03;">{</span>Dividing the document<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">To see the other commands in action, suppose at this point of text let’s type:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x17-37018r182"></a><span style="color:#9E0005;">\subsection</span><span style="color:#B03B03;">{</span>Example<span style="color:#B03B03;">}</span> 
+<a id="x17-37020r183"></a>In this example, we show how subsections and subsubsections 
+<a id="x17-37022r184"></a>are produced (there are no subsubsubsections). Note how the 
+<a id="x17-37024r185"></a>subsections are numbered. 
+<a id="x17-37026r186"></a><span style="color:#9E0005;">\subsubsection</span><span style="color:#B03B03;">{</span>Subexample<span style="color:#B03B03;">}</span> 
+<a id="x17-37028r187"></a>Did you note that subsubsections are not numbered? This is so in the 
+<a id="x17-37030r188"></a><span style="color:#9E0005;">\texttt</span><span style="color:#B03B03;">{</span>book<span style="color:#B03B03;">}</span> and <span style="color:#9E0005;">\texttt</span><span style="color:#B03B03;">{</span>report<span style="color:#B03B03;">}</span> classes. In the <span style="color:#9E0005;">\texttt</span><span style="color:#B03B03;">{</span>article<span style="color:#B03B03;">}</span> 
+<a id="x17-37032r189"></a>class they too have numbers. (Can you figure out why?) 
+<a id="x17-37034r190"></a><span style="color:#9E0005;">\paragraph</span><span style="color:#B03B03;">{</span>Note<span style="color:#B03B03;">}</span> 
+<a id="x17-37036r191"></a>Paragraphs  and subparagraphs do not have numbers. And they have 
+<a id="x17-37038r192"></a><span style="color:#9E0005;">\textit</span><span style="color:#B03B03;">{</span>run-in<span style="color:#B03B03;">}</span> headings. 
+<a id="x17-37040r193"></a>Though named paragraph we can have several paragraphs of text 
+<a id="x17-37042r194"></a>within this. 
+<a id="x17-37044r195"></a><span style="color:#9E0005;">\subparagraph</span><span style="color:#B03B03;">{</span>Subnote<span style="color:#B03B03;">}</span> 
+<a id="x17-37046r196"></a>Subparagraphs have an additional indentation too.
+</code></pre></div>
+<p class="noindent">which gives us the following output: </p><div class="quote">
+<div class="subsection-header"><h4 id="header-subsection-3.5.4"><span class="number">3.5.4</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.3.5.4"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x17-380003.5.4"></a>Example</span></h4></div>
+<p class="noindent">In this example, we show how subsections and subsubsections are produced (there are no
+subsubsubsections). Note how the subsections are numbered.
+</p>
+<div class="subsubsection-header"><h5 id="header-subsubsection-3.5.4.1"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x17-39000"></a>Subexample</span></h5></div>
+<p class="noindent">Did you note that subsubsections are not numbered? This is so in the book and report classes. In the
+article class they too have numbers. (Can you figure out why?)
+</p>
+<div class="paragraph-header"><h6 id="header-paragraph-3.5.4.1.1"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x17-40000"></a>Note</span></h6></div>
+<p class="noindent">Paragraphs and subparagraphs do not have numbers. And they have <i>run-in</i> headings. Though named
+”paragraph” we can have several paragraphs of text within this.
+</p>
+<div class="subparagraph-header"><h7 id="header-subparagraph-3.5.4.1.1.1"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x17-41000"></a>Subnote</span></h7></div>
+<p class="noindent">Subparagraphs have an additional indentation too. </p></div>
+<div class="subsection-header"><h4 id="header-subsection-3.5.5"><span class="number">3.5.5</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.3.5.5"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x17-420003.5.5"></a>Additional Information</span></h4></div>
+<p class="noindent">In the <code class="verb">book</code>  and the <code class="verb">report</code>  classes, the <code class="verb">\chapter </code>  command shifts to the beginning of a new page and prints the word <span class="alert">Chapter</span> and
+a number and beneath it, the name we have given in the argument of the command. The <code class="verb">\section </code>  command
+produces two (<span class="alert">2</span>) <span class="margin-block">numbers <span class="margin-comment"><a class="ellipsis" href="#m-ref-42">[42]</a>
+<span class="sidenote">separated by a dot (i.e., Chapter.2)</span></span></span> indicating the chapter number and the
+section number followed by the name we have given.
+</p>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">It does not produce any text like “Section”. </p></div></div>
+<p class="noindent">Subsections have three (<span class="alert">3</span>) numbers indicating
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">the chapter, section and subsection. </p></div></div>
+<p class="noindent"><code class="verb">\subsubsections </code> and commands below it in the hierarchy do <b>NOT</b> have any numbers. In the article class, <code class="verb">\section </code>  is highest
+in the hierarchy and produces single number like <code class="verb">\chapter </code>  in <span class="margin-block">book. <span class="margin-comment"><a class="ellipsis" href="#m-ref-43">[43]</a>
+<span class="sidenote">It does not produce any text like
+“Section”, though.</span></span></span> In this case, subsubsections also have numbers, but none below have
+numbers.
+</p><p class="noindent">Each sectioning command also has a “starred” version which does not produce numbers. Thus <code class="verb">\section *{name}</code>  has the
+same effect as <code class="verb">\section {name}</code> , but produces no number for this section.
+</p><p class="noindent">Some books and longish documents are divided into parts also. LaTeX also has a <code class="verb">\part </code>  command for such
+documents. In such cases, <code class="verb">\part </code>  is the highest in the hierarchy, but it does not affect the numbering of the
+lesser sectioning commands. You may have noted that LaTeX has a specific format for
+typesetting the section headings, such as the font used, the positioning, the vertical space before
+and after the heading and so on. All these can be customised but require knowledge on
+LaTeX.
+</p>
+<p class="noindent"></p><figure class="float">
+<p class="noindent"> <img alt="PIC" src="figures/The-Document/vector/page-layout-.png" style=""/> <a id="x17-42001r1"></a>
+</p>
+<figcaption class="caption"><span class="id">Figure 3.1: </span><span class="content">Page dimensions of a book class.                                                 </span></figcaption>
+</figure>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-regular fa-note-sticky"></i>
+</span>
+<span class="title">
+<a id="page-margin"></a>
+                    Page Footnotes</span>
+</h3>
+</div>
+<div class="footnote-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-40"><span class="acr-short">[40].</span></dt>
+<dd class="enumerate-enumitem"><span class="">sometimes even a separate title page.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-41"><span class="acr-short">[41].</span></dt>
+<dd class="enumerate-enumitem"><span class="">this behaviour can be modified by the
+options <code class="verb">titlepage</code>  or <code class="verb">notitlepage</code> .</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-42"><span class="acr-short">[42].</span></dt>
+<dd class="enumerate-enumitem"><span class="">separated by a dot (i.e., Chapter.2)</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-43"><span class="acr-short">[43].</span></dt>
+<dd class="enumerate-enumitem"><span class="">It does not produce any text like
+“Section”, though.</span></dd>
+</dl></div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="DisplayingContent.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="FormattingLengths.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="TheDocument.html#PartsofaDocument.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+<a href="index.html" rel="index" title="Index">
+<i class="fa-solid fa-table-list">
+</i>
+</a></span><span class="nav-button">
+<a href="Index.html" rel="index" title="Index">
+<i class="fa-brands fa-git-alt"></i>
+</a></span></div></nav> <div class="footer-wrapper"> <div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
+<span class="footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><div class="author-notes">
+<span class="note">Authors Note </span>
+<span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
+</div>
+</div>
+</article>
+<div class="mode-line">
+<div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
+<div class="current-header">
+<span class="header-pretext">Viewing | </span>
+<span class="header-text">3.5: Parts of a Document</span>
+</div>
+<div class="button-group">
+</div>
+</div>
+<div class="supp-line"></div>
+</div>
+</page>
+</body>
+</html>

@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Additional Commands</title>
+<meta charset="utf-8"/>
+<meta content="lms-WebBook" name="generator"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<script async="async" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/mml-chtml.js" type="text/javascript"></script>
+<link href="logo/lms.ico" rel="icon" type="image/x-icon"/>
+<link href="./pagefind/pagefind-component-ui.css" rel="stylesheet"/>
+<script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.css" rel="stylesheet"/>
+<script src="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.js"></script>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
+<script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
+<link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900italic,900" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/latex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/matlab.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/dockerfile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cmake.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/makefile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/markdown.min.js"></script>
+ </head><body>
+<page>
+<nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
+<span class="header-lecture-name">Academic Writing</span>
+<span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">2026.WS</span>
+<span class="header-chapter">Typesetting Mathematics</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="Introduction.html#x3-20001">Introduction</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-30001.1">A Historical Overview</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-40001.1.1">Inception</a></span></span><span class="subsectionToc"><span class="number">1.1.2</span><span class="title"><a href="AHistoricalOverview.html#x4-50001.1.2">Adding Macros:
+LaTeX</a></span></span><span class="subsectionToc"><span class="number">1.1.3</span><span class="title"><a href="AHistoricalOverview.html#x4-60001.1.3">Reworking Fonts and the LaTeX Project</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="CurrentState.html#x5-70001.2">Current State</a></span></span><span class="subsectionToc"><span class="number">1.2.1</span><span class="title"><a href="CurrentState.html#x5-80001.2.1">Files
+During Compilation</a></span></span><span class="subsectionToc"><span class="number">1.2.2</span><span class="title"><a href="CurrentState.html#x5-90001.2.2">A Hello, World!</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="Installation.html#x6-100001.3">Installation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="LookingattheBasics.html#x7-110002">Looking at the Basics</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-120002.1">The
+Process of LaTeX</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-130002.1.1">A Small Example</a></span></span><span class="subsectionToc"><span class="number">2.1.2</span><span class="title"><a href="TheProcessofLaTeX.html#x8-140002.1.2">What is the Point of LaTeX</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-150002.2">Basics of
+Typesetting</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="BasicsofTypesetting.html#x9-160002.2.1">The Use of Spaces</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-170002.2.2">Quotations</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="BasicsofTypesetting.html#x9-180002.2.3">Dashes</a></span></span><span class="subsectionToc"><span class="number">2.2.4</span><span class="title"><a href="BasicsofTypesetting.html#x9-190002.2.4">Accents</a></span></span><span class="subsectionToc"><span class="number">2.2.5</span><span class="title"><a href="BasicsofTypesetting.html#x9-200002.2.5">Special
+Symbols</a></span></span><span class="subsectionToc"><span class="number">2.2.6</span><span class="title"><a href="BasicsofTypesetting.html#x9-210002.2.6">Position  of  Text</a></span></span><span class="sectionToc"><span class="number">2.3</span><span class="title"><a href="Fonts.html#x10-220002.3">Fonts</a></span></span><span class="subsectionToc"><span class="number">2.3.1</span><span class="title"><a href="Fonts.html#x10-230002.3.1">Type  Style</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="TypeSize.html#x11-240002.4">Type  Size</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="TheDocument.html#x12-250003">The
+Document</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="TheDocumentClass.html#x13-260003.1">The Document Class</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="TheDocumentClass.html#x13-270003.1.1">Font Size</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="TheDocumentClass.html#x13-280003.1.2">Paper Size</a></span></span><span class="subsectionToc"><span class="number">3.1.3</span><span class="title"><a href="TheDocumentClass.html#x13-290003.1.3">Page
+Formats</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="PageStyle.html#x14-300003.2">Page Style</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="PageStyle.html#x14-310003.2.1">Heading Declarations</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="PageNumbering.html#x15-320003.3">Page Numbering</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="FormattingLengths.html#x16-330003.4">Formatting
+Lengths</a></span></span><span class="sectionToc"><span class="number">3.5</span><span class="title"><a href="PartsofaDocument.html#x17-340003.5">Parts of a Document</a></span></span><span class="subsectionToc"><span class="number">3.5.1</span><span class="title"><a href="PartsofaDocument.html#x17-350003.5.1">The Title</a></span></span><span class="subsectionToc"><span class="number">3.5.2</span><span class="title"><a href="PartsofaDocument.html#x17-360003.5.2">Abstract</a></span></span><span class="subsectionToc"><span class="number">3.5.3</span><span class="title"><a href="PartsofaDocument.html#x17-370003.5.3">Dividing the
+Document</a></span></span><span class="subsectionToc"><span class="number">3.5.4</span><span class="title"><a href="PartsofaDocument.html#x17-380003.5.4">Example</a></span></span><span class="subsectionToc"><span class="number">3.5.5</span><span class="title"><a href="PartsofaDocument.html#x17-420003.5.5">Additional Information</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="DisplayingContent.html#x18-430004">Displaying Content</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="BorrowingText.html#x19-440004.1">Borrowing
+Text</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MakingLists.html#x20-450004.2">Making Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MakingLists.html#x20-460004.2.1">Using Bullet Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.2</span><span class="title"><a href="MakingLists.html#x20-470004.2.2">Ordered Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.3</span><span class="title"><a href="MakingLists.html#x20-480004.2.3">Description
+Lists</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="TypesettingMathematics.html#x21-490005">Typesetting Mathematics</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="TruePurposeofTeX.html#x22-500005.1">True Purpose of TeX</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="Fundamentals.html#x23-510005.2">Fundamentals</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="Fundamentals.html#x23-520005.2.1">Superscripts
+and Subscripts</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="Fundamentals.html#x23-530005.2.2">Roots</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="Fundamentals.html#x23-540005.2.3">Symbols in Mathematics</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="CustomCommands.html#x24-550005.3">Custom Commands</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="AdditionalMath.html#x25-560005.4">Additional
+Math</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="AdditionalMath.html#x25-570005.4.1">Single Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="AdditionalMath.html#x25-580005.4.2">Groups of Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.3</span><span class="title"><a href="AdditionalMath.html#x25-590005.4.3">Numbered Equations</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="#x26-600005.5">Additional
+Commands</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="#x26-610005.5.1">Matrices</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="#x26-620005.5.2">Dots</a></span></span><span class="subsectionToc"><span class="number">5.5.3</span><span class="title"><a href="#x26-630005.5.3">Delimiters</a></span></span><span class="subsectionToc"><span class="number">5.5.4</span><span class="title"><a href="#x26-640005.5.4">Putting   One   Over
+Another</a></span></span><span class="subsectionToc"><span class="number">5.5.5</span><span class="title"><a href="#x26-650005.5.5">Putting Symbols Over or Under</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="NewOperators.html#x27-660005.6">New Operators</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="FontsforMathematics.html#x28-670005.7">Fonts for
+Mathematics</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="FloatEnvironments.html#x29-680006">Float Environments</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-690006.1">The figure Environment</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-700006.1.1">Creating
+floating     figures</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="ThefigureEnvironment.html#x30-710006.1.2">Figure     Placement</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="ThefigureEnvironment.html#x30-720006.1.3">Customising     the     float
+placement</a></span></span><span class="subsectionToc"><span class="number">6.1.4</span><span class="title"><a href="ThefigureEnvironment.html#x30-740006.1.4">Using Graphics in LaTeX</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="TheTableEnvironment.html#x31-780006.2">The Table Environment</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="TheTableEnvironment.html#x31-790006.2.1">tabularray
+Package</a></span></span><span class="chapterToc"><span class="number">7</span><span class="title"><a href="Glossaries.html#x32-840007">Glossaries</a></span></span><span class="sectionToc"><span class="number">7.1</span><span class="title"><a href="Introduction1.html#x33-850007.1">Introduction</a></span></span><span class="sectionToc"><span class="number">7.2</span><span class="title"><a href="UsingGlossaries.html#x34-860007.2">Using Glossaries</a></span></span><span class="subsectionToc"><span class="number">7.2.1</span><span class="title"><a href="UsingGlossaries.html#x34-870007.2.1">Defining a Glossary
+Entry</a></span></span><span class="subsectionToc"><span class="number">7.2.2</span><span class="title"><a href="UsingGlossaries.html#x34-900007.2.2">Using in the Text</a></span></span><span class="subsectionToc"><span class="number">7.2.3</span><span class="title"><a href="UsingGlossaries.html#x34-930007.2.3">Displaying the Glossary</a></span></span><span class="chapterToc"><span class="number">8</span><span class="title"><a href="AcademicWritingLectureBookch9.html#x35-940008">*</a></span></span><span class="chapterToc"><span class="number"></span><span class="title"><a href="AcademicWritingLectureBookch9.html#Q1-35-112">Index</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+<article class="chapter">
+<div class="crosslinks-wrapper"><div class="color-partial"></div><div class="color-half"></div><div class="color-full"></div><nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="NewOperators.html">New Operators</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="AdditionalMath.html">Additional Math</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="TypesettingMathematics.html#AdditionalCommands.html">Chapter: Typesetting Mathematics</a></span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Entry Point">
+<i class="fa-solid fa-table-list"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-solid fa-table-list"></i>
+<a class="nav-link">Visit Entry Point</a>
+</span>
+</span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Material GitHub Repo">
+<i class="fa-brands fa-git-alt"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-brands fa-git-alt"></i>
+<a class="nav-link">Visit GitHub Repo</a>
+</span>
+</span></nav></div>
+<div class="section-header"><h3 id="header-section-5.5"><span class="number">5.5</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#section.5.5"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x26-600005.5"></a>Additional Commands</span></h3></div>
+<p class="noindent">There are more things Mathematics than just equations. Let us look at how LaTeX and in particular,
+the amsmath package deals with them.
+</p>
+<div class="subsection-header"><h4 id="header-subsection-5.5.1"><span class="number">5.5.1</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.5.5.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x26-610005.5.1"></a>Matrices</span></h4></div>
+<p class="noindent">VIII.4.1. Matrices Matrices are by definition numbers or mathematical expressions arranged in
+rows and columns. The amsmath has several environments for producing such arrays. For
+example
+</p>
+<div class="quote"> The system of equations
+<math display="block"><mtable class="align-star" columnalign="left" displaystyle="true">
+<mtr><mtd class="align-odd" columnalign="right"><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>z</mi></mtd>
+<mtd class="align-even"> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>1</mn><mspace width="2em"></mspace></mtd>
+<mtd class="align-label" columnalign="right"></mtd>
+<mtd class="align-label">
+<mspace width="2em"></mspace></mtd></mtr><mtr><mtd class="align-odd" columnalign="right"><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>z</mi></mtd>
+<mtd class="align-even"> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>1</mn><mspace width="2em"></mspace></mtd>
+<mtd class="align-label" columnalign="right"></mtd>
+<mtd class="align-label">
+<mspace width="2em"></mspace></mtd></mtr><mtr><mtd class="align-odd" columnalign="right"><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>z</mi></mtd>
+<mtd class="align-even"> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>1</mn><mspace width="2em"></mspace></mtd>
+<mtd class="align-label" columnalign="right"></mtd>
+<mtd class="align-label">
+<mspace width="2em"></mspace></mtd></mtr></mtable></math>
+<p class="noindent">can be written in matrix terms as </p><table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mrow><mo fence="true" form="prefix">(</mo><mrow><mtable align="axis" class="array" columnlines="none none none none none none none none none" displaystyle="true" equalcolumns="false" equalrows="false" style=""><mtr class="array-row"><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd><mtd class="array-td" columnalign="center"> <mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn> </mtd></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd> <mtd class="array-td" columnalign="center"> <mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn> </mtd> <mtd class="array-td" columnalign="center"> <mn>1</mn></mtd>
+</mtr>
+<mtr class="array-row"><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd>
+<mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd>
+<mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd>
+</mtr>
+</mtable>
+</mrow><mo fence="true" form="postfix">)</mo></mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mtable align="axis" class="array" columnlines="none none none none none none none none none" displaystyle="true" equalcolumns="false" equalrows="false" style=""><mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>x</mi> </mtd></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>y</mi></mtd>
+</mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>z</mi> </mtd></mtr></mtable> </mrow><mo fence="true" form="postfix">)</mo></mrow> <mo class="MathClass-rel" stretchy="false">=</mo> <mrow><mo fence="true" form="prefix">(</mo><mrow><mtable align="axis" class="array" columnlines="none none none none none none none none none" displaystyle="true" equalcolumns="false" equalrows="false" style=""> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mn>1</mn></mtd>
+</mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd></mtr></mtable> </mrow><mo fence="true" form="postfix">)</mo></mrow><mo class="MathClass-punc" stretchy="false">.</mo>
+</math></td></tr></table>
+<p class="noindent">Here, the matrix <math display="inline"> <mrow><mo fence="true" form="prefix">(</mo><mrow><mtable align="axis" class="array" columnlines="none none none none none none none none none" displaystyle="true" equalcolumns="false" equalrows="false" style=""><mtr class="array-row"><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd><mtd class="array-td" columnalign="center"> <mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn> </mtd></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd> <mtd class="array-td" columnalign="center"> <mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn> </mtd> <mtd class="array-td" columnalign="center"> <mn>1</mn></mtd>
+</mtr>
+<mtr class="array-row"><mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd>
+<mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd>
+<mtd class="array-td" columnalign="center"> <mn>1</mn> </mtd>
+</mtr>
+</mtable> </mrow><mo fence="true" form="postfix">)</mo></mrow></math>
+is invertible. </p></div>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-61002r438"></a>The system of equations 
+<a id="x26-61004r439"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>align*<span style="color:#B03B03;">}</span> 
+<a id="x26-61006r440"></a>  x+y-z <span style="color:#B03B03;">&amp;</span> = 1<span style="color:#9E0005;">\\</span> 
+<a id="x26-61008r441"></a>  x-y+z <span style="color:#B03B03;">&amp;</span> = 1<span style="color:#9E0005;">\\</span> 
+<a id="x26-61010r442"></a>  x+y+z <span style="color:#B03B03;">&amp;</span> = 1 
+<a id="x26-61012r443"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>align*<span style="color:#B03B03;">}</span> 
+<a id="x26-61014r444"></a>can be written in matrix terms as 
+<a id="x26-61016r445"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-61018r446"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>pmatrix<span style="color:#B03B03;">}</span> 1<span style="color:#B03B03;">&amp;</span> 1<span style="color:#B03B03;">&amp;</span>-1<span style="color:#9E0005;">\\</span> 1<span style="color:#B03B03;">&amp;</span>-1<span style="color:#B03B03;">&amp;</span> 1<span style="color:#9E0005;">\\</span> 1<span style="color:#B03B03;">&amp;</span>1<span style="color:#B03B03;">&amp;</span>1 
+<a id="x26-61020r447"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>pmatrix<span style="color:#B03B03;">}</span> 
+<a id="x26-61022r448"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>pmatrix<span style="color:#B03B03;">}</span> 
+<a id="x26-61024r449"></a>    x<span style="color:#9E0005;">\\</span> y<span style="color:#9E0005;">\\</span> z 
+<a id="x26-61026r450"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>pmatrix<span style="color:#B03B03;">}</span> 
+<a id="x26-61028r451"></a>  = 
+<a id="x26-61030r452"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>pmatrix<span style="color:#B03B03;">}</span> 
+<a id="x26-61032r453"></a>    1<span style="color:#9E0005;">\\</span> 1<span style="color:#9E0005;">\\</span> 1 
+<a id="x26-61034r454"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>pmatrix<span style="color:#B03B03;">}</span>. 
+<a id="x26-61036r455"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-61038r456"></a>Here, the matrix 
+<a id="x26-61040r457"></a><span style="color:#78730D;">$</span><span style="color:#086678;">\begin</span><span style="color:#B03B03;">{pmatrix}</span> 
+<a id="x26-61042r458"></a><span style="color:#B03B03;">  </span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">&amp; </span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">&amp;</span>-<span style="color:#8F4070;">1</span><span style="color:#086678;">\\</span><span style="color:#B03B03;"> </span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">&amp;</span>-<span style="color:#8F4070;">1</span><span style="color:#B03B03;">&amp; </span><span style="color:#8F4070;">1</span><span style="color:#086678;">\\</span><span style="color:#B03B03;"> </span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">&amp;</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">&amp;</span><span style="color:#8F4070;">1</span> 
+<a id="x26-61044r459"></a><span style="color:#086678;">\end</span><span style="color:#B03B03;">{pmatrix}</span><span style="color:#78730D;">$</span> 
+<a id="x26-61046r460"></a>is invertible.
+</code></pre></div>
+<p class="noindent">Note that the environment pmatrix can be used within in-text mathematics or in displayed math. Why
+the p? There is indeed an environment matrix (without a p) but it produces an array &lt;i&gt;without&lt;/i&gt;
+the enclosing parentheses (try it). If you want the array to be enclosed within square brackets, use
+bmatrix instead of pmatrix. Thus
+</p>
+<div class="quote">  Some mathematicians write matrices within parentheses as in
+<math display="inline"> <mrow><mo fence="true" form="prefix">(</mo><mrow><mtable align="axis" class="array" columnlines="none none none none none none none none none" displaystyle="true" equalcolumns="false" equalrows="false" style=""><mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>a</mi> </mtd><mtd class="array-td" columnalign="center"> <mi>b</mi> </mtd></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>c</mi> </mtd> <mtd class="array-td" columnalign="center"> <mi>d</mi></mtd></mtr></mtable> </mrow><mo fence="true" form="postfix">)</mo></mrow></math> while others prefer
+square brackets as in <math display="inline"> <mrow><mo fence="true" form="prefix">[</mo><mrow><mtable align="axis" class="array" columnlines="none none none none none none none none none" displaystyle="true" equalcolumns="false" equalrows="false" style=""><mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>a</mi> </mtd><mtd class="array-td" columnalign="center"> <mi>b</mi> </mtd></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>c</mi> </mtd> <mtd class="array-td" columnalign="center"> <mi>d</mi></mtd></mtr></mtable> </mrow><mo fence="true" form="postfix">]</mo></mrow></math>
+</div>
+<p class="noindent">is produced by
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-61048r466"></a>Some mathematicians write matrices within parentheses as in 
+<a id="x26-61050r467"></a><span style="color:#78730D;">$</span> 
+<a id="x26-61052r468"></a><span style="color:#086678;">\begin</span><span style="color:#B03B03;">{pmatrix}</span> 
+<a id="x26-61054r469"></a><span style="color:#B03B03;">  a &amp; b</span><span style="color:#086678;">\\</span> 
+<a id="x26-61056r470"></a><span style="color:#B03B03;">  c&amp;d</span> 
+<a id="x26-61058r471"></a><span style="color:#086678;">\end</span><span style="color:#B03B03;">{pmatrix}</span> 
+<a id="x26-61060r472"></a><span style="color:#78730D;">$</span> 
+<a id="x26-61062r473"></a>while others prefer square brackets as in 
+<a id="x26-61064r474"></a><span style="color:#78730D;">$</span> 
+<a id="x26-61066r475"></a><span style="color:#086678;">\begin</span><span style="color:#B03B03;">{bmatrix}</span> 
+<a id="x26-61068r476"></a><span style="color:#B03B03;">  a &amp; b</span><span style="color:#086678;">\\</span> 
+<a id="x26-61070r477"></a><span style="color:#B03B03;">  c&amp;d </span><span style="color:#086678;">\end</span><span style="color:#B03B03;">{bmatrix}</span> 
+<a id="x26-61072r478"></a><span style="color:#78730D;">$</span></code></pre></div>
+<p class="noindent">Some mathematicians write matrices within parentheses as in
+</p><p class="noindent">There is also a vmatrix environment, which is usually used for determinants as in
+</p>
+<div class="quote"> The determinant <math display="inline"> <mrow><mo fence="true" form="prefix">|</mo><mrow><mtable align="axis" class="array" columnlines="none none none none none none none none none" displaystyle="true" equalcolumns="false" equalrows="false" style=""><mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>a</mi> </mtd><mtd class="array-td" columnalign="center"> <mi>b</mi> </mtd></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>c</mi> </mtd> <mtd class="array-td" columnalign="center"> <mi>d</mi></mtd></mtr></mtable> </mrow><mo fence="true" form="postfix">|</mo></mrow></math>
+is defined by <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mrow><mo fence="true" form="prefix">|</mo><mrow><mtable align="axis" class="array" columnlines="none none none none none none none none none" displaystyle="true" equalcolumns="false" equalrows="false" style=""><mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>a</mi> </mtd><mtd class="array-td" columnalign="center"> <mi>b</mi> </mtd></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <mi>c</mi> </mtd> <mtd class="array-td" columnalign="center"> <mi>d</mi></mtd></mtr></mtable>
+</mrow><mo fence="true" form="postfix">|</mo></mrow> <mo class="MathClass-rel" stretchy="false">=</mo> <mi>a</mi><mi>d</mi><mo class="MathClass-bin" stretchy="false">−</mo><mi>b</mi><mi>c</mi>
+</math></td></tr></table>
+</div>
+<p class="noindent">which is obtained from the input
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-61074r483"></a>The determinant 
+<a id="x26-61076r484"></a><span style="color:#78730D;">$</span> 
+<a id="x26-61078r485"></a><span style="color:#086678;">\begin</span><span style="color:#B03B03;">{vmatrix}</span> 
+<a id="x26-61080r486"></a><span style="color:#B03B03;">  a &amp; b</span><span style="color:#086678;">\\</span> 
+<a id="x26-61082r487"></a><span style="color:#B03B03;">  c &amp; d</span> 
+<a id="x26-61084r488"></a><span style="color:#086678;">\end</span><span style="color:#B03B03;">{vmatrix}</span> 
+<a id="x26-61086r489"></a><span style="color:#78730D;">$</span> 
+<a id="x26-61088r490"></a>is defined by 
+<a id="x26-61090r491"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-61092r492"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>vmatrix<span style="color:#B03B03;">}</span> 
+<a id="x26-61094r493"></a>    a <span style="color:#B03B03;">&amp;</span> b<span style="color:#9E0005;">\\</span> 
+<a id="x26-61096r494"></a>    c <span style="color:#B03B03;">&amp;</span> d 
+<a id="x26-61098r495"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>vmatrix<span style="color:#B03B03;">}</span> 
+<a id="x26-61100r496"></a>  =ad -bc 
+<a id="x26-61102r497"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">There is a variant <code class="verb">Vmatrix</code>  which encloses the array in double lines. Finally, we have a Bmatrix environment
+which produces an array enclosed within braces <code class="verb">{ }</code> . A row of dots in a matrix can be produced by the
+command <code class="verb">\hdotsfour </code> . it should be used with an argument specifying the number of columns to be spanned. For
+example, to get
+</p>
+<div class="quote"> A general <math display="inline"><mi>m</mi> <mi>×</mi> <mi>n</mi></math>
+matrix is of the form <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mrow><mo fence="true" form="prefix">(</mo><mrow><mtable align="axis" class="array" columnlines="none none none none none none none none none" displaystyle="true" equalcolumns="false" equalrows="false" style=""><mtr class="array-row"><mtd class="array-td" columnalign="center"> <msub><mrow><mi>a</mi></mrow><mrow><mn>1</mn><mn>1</mn></mrow></msub> </mtd>
+<mtd class="array-td" columnalign="center"> <msub><mrow><mi>a</mi></mrow><mrow><mn>1</mn><mn>2</mn></mrow></msub> </mtd>
+<mtd class="array-td" columnalign="center"> <mi>…</mi> </mtd>
+<mtd class="array-td" columnalign="center"> <msub><mrow><mi>a</mi></mrow><mrow><mn>1</mn><mi>n</mi></mrow></msub> </mtd>
+</mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <msub><mrow><mi>a</mi></mrow><mrow><mn>2</mn><mn>1</mn></mrow></msub> </mtd><mtd class="array-td" columnalign="center"> <msub><mrow><mi>a</mi></mrow><mrow><mn>2</mn><mn>2</mn></mrow></msub> </mtd><mtd class="array-td" columnalign="center"> <mi>…</mi> </mtd><mtd class="array-td" columnalign="center"> <msub><mrow><mi>a</mi></mrow><mrow><mn>2</mn><mi>n</mi></mrow></msub> </mtd></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center" columnspan="3"></mtd> <mrow class="multicolumn-center"><mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> <mo class="MathClass-punc" stretchy="false">.</mo> </mrow></mtr> <mtr class="array-row"><mtd class="array-td" columnalign="center"> <msub><mrow><mi>a</mi></mrow><mrow>
+<mi>m</mi><mn>1</mn></mrow></msub> </mtd>
+<mtd class="array-td" columnalign="center"> <msub><mrow><mi>a</mi></mrow><mrow><mi>m</mi><mn>2</mn></mrow></msub> </mtd>
+<mtd class="array-td" columnalign="center"> <mi>…</mi> </mtd><mtd class="array-td" columnalign="center"> <msub><mrow><mi>a</mi></mrow><mrow>
+<mi>m</mi><mi>n</mi></mrow></msub> </mtd>
+</mtr>
+</mtable>
+</mrow><mo fence="true" form="postfix">)</mo></mrow>
+</math></td></tr></table>
+</div>
+<p class="noindent">we type
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-61104r502"></a>A general <span style="color:#78730D;">$</span><span style="color:#B03B03;">m</span><span style="color:#086678;">\times</span><span style="color:#B03B03;"> n</span><span style="color:#78730D;">$</span> matrix is of the form 
+<a id="x26-61106r503"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-61108r504"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>pmatrix<span style="color:#B03B03;">}</span> 
+<a id="x26-61110r505"></a>    a<span style="color:#B03B03;">_{</span>11<span style="color:#B03B03;">}</span> <span style="color:#B03B03;">&amp;</span> a<span style="color:#B03B03;">_{</span>12<span style="color:#B03B03;">}</span> <span style="color:#B03B03;">&amp;</span> <span style="color:#9E0005;">\dots</span> <span style="color:#B03B03;">&amp;</span> a<span style="color:#B03B03;">_{</span>1n<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\\</span> 
+<a id="x26-61112r506"></a>    a<span style="color:#B03B03;">_{</span>21<span style="color:#B03B03;">}</span> <span style="color:#B03B03;">&amp;</span> a<span style="color:#B03B03;">_{</span>22<span style="color:#B03B03;">}</span> <span style="color:#B03B03;">&amp;</span> <span style="color:#9E0005;">\dots</span> <span style="color:#B03B03;">&amp;</span> a<span style="color:#B03B03;">_{</span>2n<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\\</span> 
+<a id="x26-61114r507"></a>    <span style="color:#9E0005;">\hdotsfor</span><span style="color:#B03B03;">{</span>4<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\\</span> 
+<a id="x26-61116r508"></a>    a<span style="color:#B03B03;">_{</span>m1<span style="color:#B03B03;">}</span> <span style="color:#B03B03;">&amp;</span> a<span style="color:#B03B03;">_{</span>m2<span style="color:#B03B03;">}</span> <span style="color:#B03B03;">&amp;</span> <span style="color:#9E0005;">\dots</span> <span style="color:#B03B03;">&amp;</span> a<span style="color:#B03B03;">_{</span>mn<span style="color:#B03B03;">}</span> 
+<a id="x26-61118r509"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>pmatrix<span style="color:#B03B03;">}</span> 
+<a id="x26-61120r510"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">The command <code class="verb">\hdotsfor </code>  has also an optional argument to specify the spacing of dots. </p></div></div>
+<div class="subsection-header"><h4 id="header-subsection-5.5.2"><span class="number">5.5.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.5.5.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x26-620005.5.2"></a>Dots</span></h4></div>
+<p class="noindent">In the above example, we used the command <code class="verb">\dots </code>  to produce a row of three (<span class="alert">3</span>) dots. This can be used in
+other contexts also. For example,
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-62002r518"></a>Consider a finite sequence <span style="color:#78730D;">$</span><span style="color:#B03B03;">X_</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">,X_</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">,</span><span style="color:#086678;">\dots</span><span style="color:#78730D;">$</span>, its sum <span style="color:#78730D;">$</span><span style="color:#B03B03;">X_</span><span style="color:#8F4070;">1</span>+<span style="color:#B03B03;">X_</span><span style="color:#8F4070;">2</span>+<span style="color:#086678;">\dots</span><span style="color:#78730D;">$</span> 
+<a id="x26-62004r519"></a>and product <span style="color:#78730D;">$</span><span style="color:#B03B03;">X_</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">X_</span><span style="color:#8F4070;">2</span><span style="color:#086678;">\dots</span><span style="color:#78730D;">$</span>.
+</code></pre></div>
+<p class="noindent">gives </p><div class="quote">  Consider a finite sequence <math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><mi>…</mi><mspace class="thinspace" width="0.17em"></mspace></math>,
+its sum <math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo> <msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>…</mi><mspace class="thinspace" width="0.17em"></mspace></math>
+and product <math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub><msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub><mi>…</mi><mspace class="thinspace" width="0.17em"></mspace></math>.
+</div>
+<p class="noindent">Here the dots in all the three (<span class="alert">3</span>) contexts are along the “baseline” of the text. Isn’t it better to typeset this as </p><div class="quote">  Consider
+a finite sequence <math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><mi>…</mi></math>,
+its sum <math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo> <msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>·</mi></math>
+and product <math display="inline"><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub><msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-rel" stretchy="false">⋯</mo><mspace class="thinspace" width="0.17em"></mspace></math>.
+</div>
+<p class="noindent">with raised dots for addition and multiplication?
+</p><p class="noindent">The above text is typeset by the input
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-62006r524"></a>Consider a finite sequence <span style="color:#78730D;">$</span><span style="color:#B03B03;">X_</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">,X_</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">,</span><span style="color:#086678;">\dotsc</span><span style="color:#78730D;">$</span>, its sum <span style="color:#78730D;">$</span><span style="color:#B03B03;">X_</span><span style="color:#8F4070;">1</span>+<span style="color:#B03B03;">X_</span><span style="color:#8F4070;">2</span>+<span style="color:#086678;">\cdotb</span><span style="color:#78730D;">$</span> 
+<a id="x26-62008r525"></a>and product <span style="color:#78730D;">$</span><span style="color:#B03B03;">X_</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">X_</span><span style="color:#8F4070;">2</span><span style="color:#086678;">\dotsm</span><span style="color:#78730D;">$</span>.
+</code></pre></div>
+<p class="noindent">Here: </p>
+<ul class="itemize1">
+<li class="itemize">
+<p class="noindent"><code class="verb">\dotsc </code> stands for dots to be used with commas,
+</p>
+</li>
+<li class="itemize">
+<p class="noindent"><code class="verb">\dotsb </code>  for dots with binary operations (or relations), and
+</p>
+</li>
+<li class="itemize">
+<p class="noindent"><code class="verb">\dotsm </code>  for multiplication dots.</p></li></ul>
+<p class="noindent">There is also a <code class="verb">\dotsi </code>  for dots with integrals as in </p><div class="quote"> <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<msub><mrow><mo>∫
+ </mo></mrow><mrow><msub><mrow><mi>A</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow></msub><msub><mrow><mo> ∫
+ </mo></mrow><mrow><msub><mrow><mi>A</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub><mspace class="negthinspace" width="-0.17em"></mspace><mo class="MathClass-rel" stretchy="false">⋯</mo><msub><mrow><mo>∫
+ </mo></mrow><mrow><msub><mrow><mi>A</mi></mrow><mrow><mi>n</mi></mrow></msub></mrow></msub><mi>f</mi>
+</math></td></tr></table>
+</div>
+<div class="subsection-header"><h4 id="header-subsection-5.5.3"><span class="number">5.5.3</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.5.5.3"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x26-630005.5.3"></a>Delimiters</span></h4></div>
+<p class="noindent">How do we produce something like </p><div class="quote"> <math display="inline"> <mrow><mo fence="true" form="prefix">|</mo><mrow><mtable><mtr class="smallmatrix">
+<mtd><mi>a</mi></mtd>
+<mtd><mi>h</mi></mtd>
+<mtd><mi>g</mi></mtd>
+</mtr><mtr class="smallmatrix">
+<mtd><mi>h</mi></mtd>
+<mtd><mi>b</mi></mtd>
+<mtd><mi>f</mi></mtd>
+</mtr><mtr class="smallmatrix">
+<mtd><mi>g</mi></mtd>
+<mtd><mi>f</mi></mtd>
+<mtd><mi>c</mi></mtd>
+</mtr> </mtable></mrow><mo fence="true" form="postfix">|</mo></mrow> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>0</mn></math>,
+the matrix <math display="inline"> <mrow><mo fence="true" form="prefix">(</mo><mrow><mtable><mtr class="smallmatrix">
+<mtd><mi>a</mi></mtd>
+<mtd><mi>h</mi></mtd>
+<mtd><mi>g</mi></mtd>
+</mtr><mtr class="smallmatrix">
+<mtd><mi>h</mi></mtd>
+<mtd><mi>b</mi></mtd>
+<mtd><mi>f</mi></mtd>
+</mtr><mtr class="smallmatrix">
+<mtd><mi>g</mi></mtd>
+<mtd><mi>f</mi></mtd>
+<mtd><mi>c</mi></mtd>
+</mtr> </mtable></mrow><mo fence="true" form="postfix">)</mo></mrow></math>
+is not invertible. </div>
+<p class="noindent">Here the <span class="alert">small</span> in-text matrices are produced by the environment <code class="verb">smallmatrix</code> . This environment does <b>NOT</b> provide
+the enclosing <span class="alert">delimiters</span>, which we must supply as in
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-63002r532"></a><span style="color:#78730D;">$</span> 
+<a id="x26-63004r533"></a><span style="color:#086678;">\left</span><span style="color:#B03B03;">|</span><span style="color:#086678;">\begin</span><span style="color:#B03B03;">{smallmatrix}</span> 
+<a id="x26-63006r534"></a><span style="color:#B03B03;">  a &amp; h &amp; g</span><span style="color:#086678;">\\</span><span style="color:#B03B03;"> h &amp; b &amp; f</span><span style="color:#086678;">\\</span><span style="color:#B03B03;"> g&amp;f&amp;c</span> 
+<a id="x26-63008r535"></a><span style="color:#086678;">\end</span><span style="color:#B03B03;">{smallmatrix}</span><span style="color:#086678;">\right</span><span style="color:#B03B03;">|</span> 
+<a id="x26-63010r536"></a>=<span style="color:#8F4070;">0</span> 
+<a id="x26-63012r537"></a><span style="color:#78730D;">$</span>, 
+<a id="x26-63014r538"></a>the matrix 
+<a id="x26-63016r539"></a><span style="color:#78730D;">$</span> 
+<a id="x26-63018r540"></a><span style="color:#086678;">\left</span>(<span style="color:#086678;">\begin</span><span style="color:#B03B03;">{smallmatrix}</span> 
+<a id="x26-63020r541"></a><span style="color:#B03B03;">  a &amp; h &amp; g</span><span style="color:#086678;">\\</span><span style="color:#B03B03;"> h &amp; b &amp; f</span><span style="color:#086678;">\\</span><span style="color:#B03B03;"> g&amp;f&amp;c</span> 
+<a id="x26-63022r542"></a><span style="color:#086678;">\end</span><span style="color:#B03B03;">{smallmatrix}</span><span style="color:#086678;">\right</span>) 
+<a id="x26-63024r543"></a><span style="color:#78730D;">$</span> 
+<a id="x26-63026r544"></a>is not invertible.
+</code></pre></div>
+<p class="noindent">Why the <code class="verb">\left |...\right |</code>  and <code class="verb">\left {...\right }</code> ?
+</p><p class="noindent">These commands <code class="verb">\left </code>  and<code class="verb"> \right </code>  enlarge the delimiter following them to the size of the enclosed material. To see
+their ef- fect, try typesetting the above example without these commands. The list of symbols at the
+end of the chapter gives a list of delimiters that are available off the shelf. One interesting point
+about the <code class="verb">\left </code>  and <code class="verb">\right </code>  pair is that, though every <code class="verb">\left </code>  should be matched to a <code class="verb">\right </code> , the delimiters to
+which they apply need not match. In par- ticular we can produce a single large delimiter
+produced by <code class="verb">\left </code>  or <code class="verb">\right </code>  by matching it with a matching command followed by a period. For
+example,
+</p>
+<div class="quote"> <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mrow><mo fence="true" form="prefix"></mo><mrow><mtable class="aligned" displaystyle="true"><mtr><mtd columnalign="right"><msub><mrow><mi>u</mi></mrow><mrow><mi>x</mi></mrow></msub></mtd>
+<mtd columnalign="left"> <mo class="MathClass-rel" stretchy="false">=</mo> <msub><mrow><mi>v</mi></mrow><mrow><mi>y</mi></mrow></msub></mtd>
+<mtd columnalign="right"></mtd>
+</mtr><mtr><mtd columnalign="right"><msub><mrow><mi>u</mi></mrow><mrow><mi>y</mi></mrow></msub></mtd><mtd columnalign="left"> <mo class="MathClass-rel" stretchy="false">=</mo> <mo class="MathClass-bin" stretchy="false">−</mo><msub><mrow><mi>v</mi></mrow><mrow><mi>x</mi></mrow></msub></mtd>
+</mtr> </mtable>
+</mrow><mo fence="true" form="postfix">}</mo></mrow> <mspace class="quad" width="1em"></mspace><mstyle class="text"><mtext>Cauchy-Riemann Equations</mtext></mstyle>
+</math></td></tr></table>
+</div>
+<p class="noindent">is produced by
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-63028r550"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-63030r551"></a>  <span style="color:#9E0005;">\left</span>. 
+<a id="x26-63032r552"></a>    <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>aligned<span style="color:#B03B03;">}</span> 
+<a id="x26-63034r553"></a>      u<span style="color:#B03B03;">_</span>x <span style="color:#B03B03;">&amp;</span> = v<span style="color:#B03B03;">_</span>y<span style="color:#9E0005;">\\</span> 
+<a id="x26-63036r554"></a>      u<span style="color:#B03B03;">_</span>y <span style="color:#B03B03;">&amp;</span> = -v<span style="color:#B03B03;">_</span>x 
+<a id="x26-63038r555"></a>    <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>aligned<span style="color:#B03B03;">}</span> 
+<a id="x26-63040r556"></a>  <span style="color:#9E0005;">\right\}</span> 
+<a id="x26-63042r557"></a>  <span style="color:#9E0005;">\quad\text</span><span style="color:#B03B03;">{</span>Cauchy-Riemann Equations<span style="color:#B03B03;">}</span> 
+<a id="x26-63044r558"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">There are instances where the delimiters produced by <code class="verb">\left </code>  and <code class="verb">\right </code>  are too small or too large. For
+example,
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-63046r565"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-63048r566"></a>  (x+y)<span style="color:#B03B03;">^</span>2-(x-y)<span style="color:#B03B03;">^</span>2=<span style="color:#9E0005;">\left</span>((x+y)+(x-y)<span style="color:#9E0005;">\right</span>)<span style="color:#9E0005;">\left</span>((x+y)-(x-y)<span style="color:#9E0005;">\right</span>)=4xy 
+<a id="x26-63050r567"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">gives
+</p>
+<div class="quote"> <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<msup><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></msup> <mo class="MathClass-bin" stretchy="false">−</mo> <msup><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></msup> <mo class="MathClass-rel" stretchy="false">=</mo> <mrow><mo fence="true" form="prefix">(</mo><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo> <mo class="MathClass-bin" stretchy="false">+</mo> <mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mo fence="true" form="postfix">)</mo></mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo> <mo class="MathClass-bin" stretchy="false">−</mo> <mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mo fence="true" form="postfix">)</mo></mrow> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>4</mn><mi>x</mi><mi>y</mi>
+</math></td></tr></table>
+</div>
+<p class="noindent">where the parentheses are all of the same size. But it may be better to make the outer ones a little
+larger to make the nesting visually apparent, as in </p><div class="quote"> <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<msup><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></msup> <mo class="MathClass-bin" stretchy="false">−</mo> <msup><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></msup> <mo class="MathClass-rel" stretchy="false">=</mo><mrow><mo class="MathClass-open" fence="true" mathsize="1.19em">(</mo><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo> <mo class="MathClass-bin" stretchy="false">+</mo> <mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mo class="MathClass-close" fence="true" mathsize="1.19em">)</mo></mrow><mrow><mo class="MathClass-open" fence="true" mathsize="1.19em">(</mo><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo> <mo class="MathClass-bin" stretchy="false">−</mo> <mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mo class="MathClass-close" fence="true" mathsize="1.19em">)</mo></mrow> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>4</mn><mi>x</mi><mi>y</mi>
+</math></td></tr></table>
+</div>
+<p class="noindent">This is produced using the commands <code class="verb">\bigl </code>  and <code class="verb">\bigr </code>  before the outer parentheses as shown below:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-63052r572"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-63054r573"></a>  (x+y)<span style="color:#B03B03;">^</span>2-(x-y)<span style="color:#B03B03;">^</span>2=<span style="color:#9E0005;">\bigl</span>((x+y)+(x-y)<span style="color:#9E0005;">\bigr</span>)<span style="color:#9E0005;">\bigl</span>((x+y)-(x-y)<span style="color:#9E0005;">\bigr</span>)=4xy 
+<a id="x26-63056r574"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">This is produced using the commands <code class="verb">\bigl </code>  and <code class="verb">\bigr </code>  before the outer parentheses as shown below:
+</p><table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<msup><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></msup> <mo class="MathClass-bin" stretchy="false">−</mo> <msup><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></msup> <mo class="MathClass-rel" stretchy="false">=</mo><mrow><mo class="MathClass-open" fence="true" mathsize="1.19em">(</mo><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo> <mo class="MathClass-bin" stretchy="false">+</mo> <mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mo class="MathClass-close" fence="true" mathsize="1.19em">)</mo></mrow><mrow><mo class="MathClass-open" fence="true" mathsize="1.19em">(</mo><mrow><mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">+</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo> <mo class="MathClass-bin" stretchy="false">−</mo> <mo class="MathClass-open" stretchy="false">(</mo><mi>x</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mi>y</mi><mo class="MathClass-close" stretchy="false">)</mo></mrow><mo class="MathClass-close" fence="true" mathsize="1.19em">)</mo></mrow> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>4</mn><mi>x</mi><mi>y</mi>
+</math></td></tr></table>
+<p class="noindent">Apart from <code class="verb">\bigl </code>  and <code class="verb">\bigr </code>  there are <code class="verb">\Bigl </code> , <code class="verb">\biggl </code>  and <code class="verb">\Biggl </code>  commands (and their r counterparts) which (in order) produce
+delimiters of increasing size. (Experiment with them to get a feel for their sizes.) As another example, look at </p><div class="quote">
+For <math display="inline"><mi>n</mi></math>-tuples of
+complex numbers <math display="inline"><mo class="MathClass-open" stretchy="false">(</mo><msub><mrow><mi>x</mi></mrow><mrow><mn>1</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><mi>…</mi><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>x</mi></mrow><mrow><mi>n</mi></mrow></msub><mo class="MathClass-close" stretchy="false">)</mo></math>
+and <math display="inline"><mo class="MathClass-open" stretchy="false">(</mo><msub><mrow><mi>y</mi></mrow><mrow><mn>1</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>y</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><mi>…</mi><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>n</mi></mrow></msub><mo class="MathClass-close" stretchy="false">)</mo></math> of
+complex numbers <table class="equation-star"><tr><td>
+<math class="equation" display="block"><msup><mrow>
+<mrow><mo fence="true" form="prefix">(</mo><mrow><munderover accent="false" accentunder="false"><mrow><mo>∑</mo>
+</mrow><mrow><mi>k</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mi>|</mi><msub><mrow><mi>x</mi></mrow><mrow>
+<mi>k</mi></mrow></msub><msub><mrow><mi>y</mi></mrow><mrow><mi>k</mi></mrow></msub><mi>|</mi>
+</mrow><mo fence="true" form="postfix">)</mo></mrow> </mrow><mrow><mn>2</mn></mrow></msup> <mo class="MathClass-rel" stretchy="false">⩽</mo> <mrow><mo fence="true" form="prefix">(</mo><mrow><munderover accent="false" accentunder="false"><mrow><mo>∑</mo>
+</mrow><mrow><mi>k</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mi>|</mi><msub><mrow><mi>x</mi></mrow><mrow>
+<mi>k</mi></mrow></msub><mi>|</mi></mrow><mo fence="true" form="postfix">)</mo></mrow> <mrow><mo fence="true" form="prefix">(</mo><mrow><munderover accent="false" accentunder="false"><mrow><mo>∑</mo>
+</mrow><mrow><mi>k</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mi>|</mi><msub><mrow><mi>y</mi></mrow><mrow>
+<mi>k</mi></mrow></msub><mi>|</mi></mrow><mo fence="true" form="postfix">)</mo></mrow>
+</math></td></tr></table>
+</div>
+<p class="noindent">which is produced by:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-63058r579"></a>For <span style="color:#78730D;">$</span><span style="color:#B03B03;">n</span><span style="color:#78730D;">$</span>-tuples of complex numbers <span style="color:#78730D;">$</span>(<span style="color:#B03B03;">x_</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">,x_</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">,</span><span style="color:#086678;">\dotsc</span><span style="color:#B03B03;">,x_n</span>)<span style="color:#78730D;">$</span> and 
+<a id="x26-63060r580"></a><span style="color:#78730D;">$</span>(<span style="color:#B03B03;">y_</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">,y_</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">,</span><span style="color:#086678;">\dotsc</span><span style="color:#B03B03;">,y_n</span>)<span style="color:#78730D;">$</span> of complex numbers 
+<a id="x26-63062r581"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-63064r582"></a>  <span style="color:#9E0005;">\left</span>(<span style="color:#9E0005;">\sum_</span><span style="color:#B03B03;">{</span>k=1<span style="color:#B03B03;">}^</span>n|x<span style="color:#B03B03;">_</span>ky<span style="color:#B03B03;">_</span>k|<span style="color:#9E0005;">\right</span>)<span style="color:#B03B03;">^</span>2<span style="color:#9E0005;">\le</span> 
+<a id="x26-63066r583"></a>  <span style="color:#9E0005;">\left</span>(<span style="color:#9E0005;">\sum_</span><span style="color:#B03B03;">{</span>k=1<span style="color:#B03B03;">}^{</span>n<span style="color:#B03B03;">}</span>|x<span style="color:#B03B03;">_</span>k|<span style="color:#9E0005;">\right</span>)<span style="color:#9E0005;">\left</span>(<span style="color:#9E0005;">\sum_</span><span style="color:#B03B03;">{</span>k=1<span style="color:#B03B03;">}^{</span>n<span style="color:#B03B03;">}</span>|y<span style="color:#B03B03;">_</span>k|<span style="color:#9E0005;">\right</span>) 
+<a id="x26-63068r584"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Does not the output below look better?
+</p>
+<div class="quote"> For <math display="inline"><mi>n</mi></math>-tuples of
+complex numbers <math display="inline"><mo class="MathClass-open" stretchy="false">(</mo><msub><mrow><mi>x</mi></mrow><mrow><mn>1</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><mi>…</mi><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>x</mi></mrow><mrow><mi>n</mi></mrow></msub><mo class="MathClass-close" stretchy="false">)</mo></math>
+and <math display="inline"><mo class="MathClass-open" stretchy="false">(</mo><msub><mrow><mi>y</mi></mrow><mrow><mn>1</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>y</mi></mrow><mrow><mn>2</mn></mrow></msub><mo class="MathClass-punc" stretchy="false">,</mo><mi>…</mi><mo class="MathClass-punc" stretchy="false">,</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>n</mi></mrow></msub><mo class="MathClass-close" stretchy="false">)</mo></math> of
+complex numbers <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<msup><mrow><mrow><mo class="MathClass-open" fence="true" mathsize="2.03em">(</mo><mrow><munderover accent="false" accentunder="false"><mrow><mo> ∑</mo>
+</mrow><mrow><mi>k</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mi>|</mi><msub><mrow><mi>x</mi></mrow><mrow>
+<mi>k</mi></mrow></msub><msub><mrow><mi>y</mi></mrow><mrow><mi>k</mi></mrow></msub><mi>|</mi></mrow><mo class="MathClass-close" fence="true" mathsize="2.03em">)</mo></mrow></mrow><mrow><mn>2</mn></mrow></msup> <mo class="MathClass-rel" stretchy="false">⩽</mo><mrow><mo class="MathClass-open" fence="true" mathsize="2.03em">(</mo><mrow><munderover accent="false" accentunder="false"><mrow><mo> ∑</mo>
+</mrow><mrow><mi>k</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mi>|</mi><msub><mrow><mi>x</mi></mrow><mrow>
+<mi>k</mi></mrow></msub><mi>|</mi></mrow><mo class="MathClass-close" fence="true" mathsize="2.03em">)</mo></mrow><mrow><mo class="MathClass-open" fence="true" mathsize="2.03em">(</mo><mrow><munderover accent="false" accentunder="false"><mrow><mo> ∑</mo>
+</mrow><mrow><mi>k</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mi>|</mi><msub><mrow><mi>y</mi></mrow><mrow>
+<mi>k</mi></mrow></msub><mi>|</mi></mrow><mo class="MathClass-close" fence="true" mathsize="2.03em">)</mo></mrow>
+</math></td></tr></table>
+</div>
+<p class="noindent">This one is produced by
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-63070r589"></a>For <span style="color:#78730D;">$</span><span style="color:#B03B03;">n</span><span style="color:#78730D;">$</span>-tuples of complex numbers <span style="color:#78730D;">$</span>(<span style="color:#B03B03;">x_</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">,x_</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">,</span><span style="color:#086678;">\dotsc</span><span style="color:#B03B03;">,x_n</span>)<span style="color:#78730D;">$</span> and 
+<a id="x26-63072r590"></a><span style="color:#78730D;">$</span>(<span style="color:#B03B03;">y_</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">,y_</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">,</span><span style="color:#086678;">\dotsc</span><span style="color:#B03B03;">,y_n</span>)<span style="color:#78730D;">$</span> of complex numbers 
+<a id="x26-63074r591"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-63076r592"></a>  <span style="color:#9E0005;">\biggl</span>(<span style="color:#9E0005;">\sum_</span><span style="color:#B03B03;">{</span>k=1<span style="color:#B03B03;">}^</span>n|x<span style="color:#B03B03;">_</span>ky<span style="color:#B03B03;">_</span>k|<span style="color:#9E0005;">\biggr</span>)<span style="color:#B03B03;">^</span>2<span style="color:#9E0005;">\le</span> 
+<a id="x26-63078r593"></a>  <span style="color:#9E0005;">\biggl</span>(<span style="color:#9E0005;">\sum_</span><span style="color:#B03B03;">{</span>k=1<span style="color:#B03B03;">}^{</span>n<span style="color:#B03B03;">}</span>|x<span style="color:#B03B03;">_</span>k|<span style="color:#9E0005;">\biggr</span>)<span style="color:#9E0005;">\biggl</span>(<span style="color:#9E0005;">\sum_</span><span style="color:#B03B03;">{</span>k=1<span style="color:#B03B03;">}^{</span>n<span style="color:#B03B03;">}</span>|y<span style="color:#B03B03;">_</span>k|<span style="color:#9E0005;">\biggr</span>) 
+<a id="x26-63080r594"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Here the trouble is that the delimiters produced by <code class="verb">\left </code>  and <code class="verb">\right </code>  are a bit too large.
+</p>
+<div class="subsection-header"><h4 id="header-subsection-5.5.4"><span class="number">5.5.4</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.5.5.4"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x26-640005.5.4"></a>Putting One Over Another</span></h4></div>
+<p class="noindent">Look at the following text </p><div class="quote">  From the binomial theorem, it easily follows that if
+<math display="inline"><mi>n</mi></math> is an
+even number, then <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mn>1</mn> <mo class="MathClass-bin" stretchy="false">−</mo><mfenced close=")" open="(" separators=""><mfrac linethickness="0.0pt"><mrow> <mi>n</mi></mrow>
+<mrow><mn>1</mn></mrow></mfrac></mfenced> <mfrac><mrow><mn>1</mn></mrow>
+<mrow>
+<mn>2</mn></mrow></mfrac> <mo class="MathClass-bin" stretchy="false">+</mo><mfenced close=")" open="(" separators=""><mfrac linethickness="0.0pt"><mrow> <mi>n</mi></mrow>
+<mrow><mn>2</mn></mrow></mfrac></mfenced> <mfrac><mrow><mn>1</mn></mrow>
+<mrow><msup><mrow>
+<mn>2</mn></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac> <mo class="MathClass-bin" stretchy="false">−</mo> <mo class="MathClass-rel" stretchy="false">⋯</mo> <mo class="MathClass-bin" stretchy="false">−</mo><mfenced close=")" open="(" separators=""><mfrac linethickness="0.0pt"><mrow> <mi>n</mi></mrow>
+<mrow><mi>n</mi> <mo class="MathClass-bin" stretchy="false">−</mo> <mn>1</mn></mrow></mfrac></mfenced> <mfrac><mrow><mn>1</mn></mrow>
+<mrow><msup><mrow>
+<mn>2</mn></mrow><mrow><mi>n</mi><mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn></mrow></msup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mn>0</mn>
+</math></td></tr></table>
+</div>
+<p class="noindent">We have fractions like <math display="inline"> <mfrac><mrow><mn>1</mn></mrow>
+<mrow><msup><mrow>
+<mn>2</mn></mrow><mrow><mi>n</mi><mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn></mrow></msup></mrow></mfrac> </math> and
+binomial coefficients like <math display="inline"><mfenced close=")" open="(" separators=""><mfrac linethickness="0.0pt"><mrow><mi>n</mi></mrow>
+<mrow><mn>2</mn></mrow></mfrac></mfenced> </math>
+here and the common feature of both is that they have one mathematical expression over
+another.
+</p><p class="noindent">Fractions are produced by the <code class="verb">\frac </code>  command which takes two (<span class="alert">2</span>) arguments, the numerator followed by the
+denominator and the binomial coefficients are produced by the <code class="verb">\binom </code>  command which also takes two
+arguments, the “top” expression followed by the “bottom” one. Thus the the input for the above
+example is
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-64002r601"></a>From the binomial theorem, it easily follows that if <span style="color:#78730D;">$</span><span style="color:#B03B03;">n</span><span style="color:#78730D;">$</span> is an even 
+<a id="x26-64004r602"></a>number, then 
+<a id="x26-64006r603"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-64008r604"></a>  1-<span style="color:#9E0005;">\binom</span><span style="color:#B03B03;">{</span>n<span style="color:#B03B03;">}{</span>1<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\frac</span><span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">}{</span>2<span style="color:#B03B03;">}</span>+<span style="color:#9E0005;">\binom</span><span style="color:#B03B03;">{</span>n<span style="color:#B03B03;">}{</span>2<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\frac</span><span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">}{</span>2<span style="color:#B03B03;">^</span>2<span style="color:#B03B03;">}</span>-<span style="color:#9E0005;">\dotsb</span> 
+<a id="x26-64010r605"></a>  -<span style="color:#9E0005;">\binom</span><span style="color:#B03B03;">{</span>n<span style="color:#B03B03;">}{</span>n-1<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\frac</span><span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">}{</span>2<span style="color:#B03B03;">^{</span>n-1<span style="color:#B03B03;">}}</span>=0 
+<a id="x26-64012r606"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">You can see from the first paragraph above that the <span class="alert">size</span> of the outputs of <code class="verb">\frac </code>  and
+<code class="verb">\binom </code> are smaller in text than in display. This default behavior has to be modified
+sometimes for nicer looking output. For example, consider the following output </p><div class="quote">  Since
+<math display="inline"><mo class="MathClass-open" stretchy="false">(</mo><msub><mrow><mi>x</mi></mrow><mrow><mi>n</mi></mrow></msub><mo class="MathClass-close" stretchy="false">)</mo></math> converges to
+<math display="inline"><mn>0</mn></math>, there exists a
+positive integer <math display="inline"><mi>p</mi></math>
+such that <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mi>|</mi><msub><mrow><mi>x</mi></mrow><mrow><mi>n</mi></mrow></msub><mi>|</mi> <mo class="MathClass-rel" stretchy="false">&lt;</mo> <mstyle displaystyle="false"><mfrac><mrow><mn>1</mn>
+</mrow><mrow><mn>2</mn></mrow></mfrac></mstyle><mspace class="quad" width="1em"></mspace><mstyle class="text"><mtext>for all </mtext><mstyle class="math"><mi>n</mi> <mo class="MathClass-rel" stretchy="false">⩾</mo> <mi>p</mi></mstyle><mtext></mtext></mstyle>
+</math></td></tr></table>
+</div>
+<p class="noindent">The second output is produced by the input:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-64014r611"></a>Since <span style="color:#78730D;">$</span>(<span style="color:#B03B03;">x_n</span>)<span style="color:#78730D;">$</span> converges to <span style="color:#78730D;">$</span><span style="color:#8F4070;">0</span><span style="color:#78730D;">$</span>, there exists a positive integer <span style="color:#78730D;">$</span><span style="color:#B03B03;">p</span><span style="color:#78730D;">$</span> 
+<a id="x26-64016r612"></a>  such that 
+<a id="x26-64018r613"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-64020r614"></a>    |x<span style="color:#B03B03;">_</span>n|&lt;<span style="color:#9E0005;">\tfrac</span><span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">}{</span>2<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\quad\text</span><span style="color:#B03B03;">{</span>for all <span style="color:#78730D;">$</span><span style="color:#B03B03;">n</span><span style="color:#086678;">\ge</span><span style="color:#B03B03;"> p</span><span style="color:#78730D;">$</span><span style="color:#B03B03;">}</span> 
+<a id="x26-64022r615"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Note the use of the command <code class="verb">\tfrac </code>  to produce a smaller fraction. (The first output is produced by the usual
+<code class="verb">\frac </code> command.) There is also command <code class="verb">\dfrac </code>  to produce a display style (larger size) fraction in text. Thus the
+sentence after the first example in this (sub)section can be typeset as </p><div class="quote">  We have fractions like
+<math display="inline"><mstyle displaystyle="true"><mfrac><mrow> <mn>1</mn>
+</mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mi>n</mi><mo class="MathClass-bin" stretchy="false">−</mo><mn>1</mn></mrow></msup></mrow></mfrac></mstyle></math> and ...
+</div>
+<p class="noindent">by the input
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-64024r620"></a>We have fractions like <span style="color:#78730D;">$</span><span style="color:#086678;">\dfrac</span><span style="color:#B03B03;">{</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">}{</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">^{n</span>-<span style="color:#8F4070;">1</span><span style="color:#B03B03;">}}</span><span style="color:#78730D;">$</span> and ...
+</code></pre></div>
+<p class="noindent">As can be guessed, the original output was produced by <code class="verb">\frac </code> . Similarly, there are commands <code class="verb">\dbinom </code>  (to produce
+display style binomial coefficients) and <code class="verb">\tbinom </code>  (to produce text style binomial coefficients).
+</p><p class="noindent">There is also a <code class="verb">\genfrac </code>  command which can be used to produce custom fractions. To use it, we will have to
+specify six (<span class="alert">6</span>) things:
+</p><p class="noindent">
+</p>
+<dl class="enumerate-enumitem"><dt class="enumerate-enumitem">  
+1. 
+</dt><dd class="enumerate-enumitem">The left delimiter to be used-note that  must be specified as {
+</dd>
+<dt class="enumerate-enumitem">
+2. 
+</dt><dd class="enumerate-enumitem">The right delimiter-again,  to be specified as }
+</dd>
+<dt class="enumerate-enumitem">
+3. 
+</dt><dd class="enumerate-enumitem">The thickness of the horizontal line between the top expression and the bottom expression.
+If it is not specified, then it defaults to the ’normal’ thickness. If it is set as 0pt then there
+will be no such line at all in the output.
+</dd>
+<dt class="enumerate-enumitem">
+4. 
+</dt><dd class="enumerate-enumitem">The  size  of  the  output-this  is  specified  as  an  integer  0,  1,  2  or  3,  greater  values  cor-
+responding to smaller sizes. (Technically these values correspond to <code class="verb">\displaystyle </code> , <code class="verb">\textstyle </code> , <code class="verb">\scriptstyle </code>  and <code class="verb">\scriptscriptstyle </code> .)
+</dd>
+<dt class="enumerate-enumitem">
+5. 
+</dt><dd class="enumerate-enumitem">The top expression
+</dd>
+<dt class="enumerate-enumitem">
+6. 
+</dt><dd class="enumerate-enumitem">The bottom expression</dd></dl>
+<p class="noindent">Thus instead of <code class="verb">\tfrac {1}{2}</code>  we can also use <code class="verb">\genfrac {}{}{}{1}{1}{2}</code>  and instead of <code class="verb">\dbinom {n}{r}</code> , we can also use <code class="verb">\genfrac {(}{)}{0pt}{0}{1}{2}</code>  (but there is hardly any
+reason for doing so). More seriously, suppose we want to produce: </p><div class="quote">    The Christoffel symbol
+<math display="inline"><mfenced close="}" open="{" separators=""><mfrac linethickness="0.0pt"><mrow><mi>i</mi><mi>j</mi></mrow>
+<mrow><mi>k</mi></mrow></mfrac></mfenced> </math> of the second kind is related
+to the Christoffel symbol <math display="inline"><mfenced close="]" open="[" separators=""><mfrac linethickness="0.0pt"><mrow><mi>i</mi><mi>j</mi></mrow>
+<mrow><mi>k</mi></mrow></mfrac></mfenced> </math>
+of the first kind by the equation <table class="equation-star"><tr><td>
+<math class="equation" display="block"><mfenced close="}" open="{" separators=""><mfrac linethickness="0.0pt"><mrow>
+<mi>i</mi><mi>j</mi></mrow>
+<mrow><mi>k</mi></mrow></mfrac></mfenced>
+<mo class="MathClass-rel" stretchy="false">=</mo> <msup><mrow><mi>g</mi></mrow><mrow><mi>k</mi><mn>1</mn></mrow></msup><mfenced close="]" open="[" separators=""><mfrac linethickness="0.0pt"><mrow><mi>i</mi><mi>j</mi></mrow>
+<mrow><mn>1</mn></mrow></mfrac></mfenced> <mo class="MathClass-bin" stretchy="false">+</mo> <msup><mrow><mi>g</mi></mrow><mrow><mi>k</mi><mn>2</mn></mrow></msup><mfenced close="]" open="[" separators=""><mfrac linethickness="0.0pt"><mrow><mi>i</mi><mi>j</mi></mrow>
+<mrow><mn>2</mn></mrow></mfrac></mfenced>
+</math></td></tr></table>
+</div>
+<p class="noindent">If such expressions are frequent in the document, it would be better to define ’newcom mands’ for them
+and use them instead of <code class="verb">\genfrac </code>  every time as in the following input (which produces the same output as
+above). Therefore we can write the above expression as:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-64032r625"></a><span style="color:#9E0005;">\newcommand</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\chsfk</span><span style="color:#B03B03;">}</span>[2]<span style="color:#B03B03;">{</span><span style="color:#9E0005;">\genfrac</span><span style="color:#B03B03;">{</span>[<span style="color:#B03B03;">}{</span>]<span style="color:#B03B03;">}{</span>0pt<span style="color:#B03B03;">}{}{</span>#1<span style="color:#B03B03;">}{</span>#2<span style="color:#B03B03;">}}</span> 
+<a id="x26-64034r626"></a><span style="color:#9E0005;">\newcommand</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\chssk</span><span style="color:#B03B03;">}</span>[2]<span style="color:#B03B03;">{</span><span style="color:#9E0005;">\genfrac</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\{</span><span style="color:#B03B03;">}{</span><span style="color:#9E0005;">\}</span><span style="color:#B03B03;">}{</span>0pt<span style="color:#B03B03;">}{}{</span>#1<span style="color:#B03B03;">}{</span>#2<span style="color:#B03B03;">}}</span> 
+<a id="x26-64036r627"></a>The Christoffel symbol <span style="color:#78730D;">$</span><span style="color:#086678;">\genfrac</span><span style="color:#B03B03;">{</span><span style="color:#086678;">\{</span><span style="color:#B03B03;">}{</span><span style="color:#086678;">\}</span><span style="color:#B03B03;">}{</span><span style="color:#8F4070;">0</span><span style="color:#B03B03;">pt}{}{ij}{k}</span><span style="color:#78730D;">$</span> of the second 
+<a id="x26-64038r628"></a>kind is related to the Christoffel symbol <span style="color:#78730D;">$</span><span style="color:#086678;">\genfrac</span><span style="color:#B03B03;">{</span>[<span style="color:#B03B03;">}{</span>]<span style="color:#B03B03;">}{</span><span style="color:#8F4070;">0</span><span style="color:#B03B03;">pt}{}{ij}{k}</span><span style="color:#78730D;">$</span> 
+<a id="x26-64040r629"></a>of the first kind by the equation 
+<a id="x26-64042r630"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-64044r631"></a>  <span style="color:#9E0005;">\chssk</span><span style="color:#B03B03;">{</span>ij<span style="color:#B03B03;">}{</span>k<span style="color:#B03B03;">}</span>=g<span style="color:#B03B03;">^{</span>k1<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\chsfk</span><span style="color:#B03B03;">{</span>ij<span style="color:#B03B03;">}{</span>1<span style="color:#B03B03;">}</span>+g<span style="color:#B03B03;">^{</span>k2<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\chsfk</span><span style="color:#B03B03;">{</span>ij<span style="color:#B03B03;">}{</span>2<span style="color:#B03B03;">}</span> 
+<a id="x26-64046r632"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">While on the topic of fractions, we should also mention the <code class="verb">\cfrac </code>  command used to typeset continued
+fractions. For example, to get </p><div class="quote"> <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mfrac>
+<mrow>
+<mn>4</mn></mrow>
+<mrow>
+<mi>π</mi></mrow></mfrac>
+<mo class="MathClass-rel" stretchy="false">=</mo> <mn>1</mn> <mo class="MathClass-bin" stretchy="false">+</mo> <mfrac>
+<mrow>
+<msup><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></msup></mrow>
+<mrow>
+<mn>2</mn> <mo class="MathClass-bin" stretchy="false">+</mo> <mfrac>
+<mrow>
+<msup><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></msup></mrow>
+<mrow>
+<mn>2</mn> <mo class="MathClass-bin" stretchy="false">+</mo> <mfrac>
+<mrow>
+<msup><mrow><mn>5</mn></mrow><mrow><mn>2</mn></mrow></msup></mrow>
+<mrow>
+<mn>2</mn> <mo class="MathClass-bin" stretchy="false">+</mo> <mo class="MathClass-rel" stretchy="false">⋯</mo></mrow></mfrac></mrow></mfrac></mrow></mfrac>
+</math></td></tr></table>
+</div>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-64048r637"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-64050r638"></a>  <span style="color:#9E0005;">\frac</span><span style="color:#B03B03;">{</span>4<span style="color:#B03B03;">}{</span><span style="color:#9E0005;">\pi</span><span style="color:#B03B03;">}</span>=1+<span style="color:#9E0005;">\cfrac</span><span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">^</span>2<span style="color:#B03B03;">}{</span>2+ 
+<a id="x26-64052r639"></a>    <span style="color:#9E0005;">\cfrac</span><span style="color:#B03B03;">{</span>3<span style="color:#B03B03;">^</span>2<span style="color:#B03B03;">}{</span>2+ 
+<a id="x26-64054r640"></a>      <span style="color:#9E0005;">\cfrac</span><span style="color:#B03B03;">{</span>5<span style="color:#B03B03;">^</span>2<span style="color:#B03B03;">}{</span>2+<span style="color:#9E0005;">\dotsb</span><span style="color:#B03B03;">}}}</span> 
+<a id="x26-64056r641"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="subsection-header"><h4 id="header-subsection-5.5.5"><span class="number">5.5.5</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.5.5.5"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x26-650005.5.5"></a>Putting Symbols Over or Under</span></h4></div>
+<p class="noindent">The table at the end of this chapter gives various math mode accents such as <code class="verb">$\hat {a}$</code>  to produce
+<math display="inline"><mi>â</mi></math> and <code class="verb">$\dot {a}$</code>  to produce
+<math display="inline"><mi>ȧ</mi></math>. But what if
+one needs <math display="inline"><mover class="overset"><mrow><mi>a</mi></mrow><mrow> <mi>◦</mi> </mrow></mover></math>
+or <math display="inline"><munder><mrow><mi>a</mi></mrow><mrow> <mi>◦</mi> </mrow></munder></math>?
+</p><p class="noindent">The commands <code class="verb">\overset </code>   and <code class="verb">\underset </code>   come to the rescue. Thus <code class="verb">$\overset {\circ }{a}$</code>   produces
+<math display="inline"><mover class="overset"><mrow><mi>a</mi></mrow><mrow> <mi>◦</mi> </mrow></mover></math> and <code class="verb">$\underset {\circ }{a}$</code>
+produces <math display="inline"><munder><mrow><mi>a</mi></mrow><mrow> <mi>◦</mi> </mrow></munder></math>.
+</p><p class="noindent">Basic LaTeX provides the commands <code class="verb">\overrightarrow </code>  and <code class="verb">\overleftarrow </code>  also to put (extensible) arrows over symbols, as can be
+seen from the table. The <b>amsmath</b> package also provides the commands <code class="verb">\underrightarrow </code>  and <code class="verb">\underleftarrow </code>  to put (extensible)
+arrows below mathematical expressions.
+</p><p class="noindent">Speaking of arrows, <b>amsmath</b> provides the commands <code class="verb">\xrightarrow </code>  and <code class="verb">\xleftarrow </code>  which produces arrows which can
+accommodate long texts as superscripts or subscripts. Thus we can produce:
+</p>
+<div class="quote"> Thus we see that <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mn>0</mn><munderover> <mi>→</mi> <mrow></mrow><mrow></mrow></munderover><mi>A</mi><munderover> <mi>→</mi> <mrow></mrow><mrow><mi>f</mi></mrow></munderover><mi>B</mi><munderover> <mi>→</mi> <mrow></mrow><mrow><mi>g</mi></mrow></munderover><mi>C</mi><munderover> <mi>→</mi> <mrow></mrow><mrow></mrow></munderover><mn>0</mn>
+</math></td></tr></table>
+</div>
+<p class="noindent">which is generated from:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-65002r657"></a>Thus we see that 
+<a id="x26-65004r658"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-65006r659"></a>  0<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B03B03;">{}</span> A<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B03B03;">{</span>f<span style="color:#B03B03;">}</span> 
+<a id="x26-65008r660"></a>  B<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B03B03;">{</span>g<span style="color:#B03B03;">}</span> 
+<a id="x26-65010r661"></a>  C<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B03B03;">{}</span> 0 
+<a id="x26-65012r662"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Note how the mandatory arguments of the first and last arrows are left empty to produce arrows with
+no superscripts. These commands also allow an optional argument (to be typed inside square brackets),
+which can be used to produce subscripts. For example
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-65014r667"></a>Thus we get 
+<a id="x26-65016r668"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-65018r669"></a>  0<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B03B03;">{}</span> A<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B57514;">[\text{monic}]</span><span style="color:#B03B03;">{</span>f<span style="color:#B03B03;">}</span> 
+<a id="x26-65020r670"></a>  B<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B57514;">[\text{epi}]</span><span style="color:#B03B03;">{</span>g<span style="color:#B03B03;">}</span> 
+<a id="x26-65022r671"></a>  C<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B03B03;">{}</span> 0 
+<a id="x26-65024r672"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">gives:
+</p>
+<div class="quote"> Thus we get <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mn>0</mn><munderover> <mi>→</mi> <mrow></mrow><mrow></mrow></munderover><mi>A</mi><munderover> <mi>→</mi> <mrow><mstyle class="text"><mtext>monic</mtext></mstyle></mrow><mrow><mi>f</mi></mrow></munderover><mi>B</mi><munderover> <mi>→</mi> <mrow><mstyle class="text"><mtext>epi</mtext></mstyle></mrow><mrow><mi>g</mi></mrow></munderover><mi>C</mi><munderover> <mi>→</mi> <mrow></mrow><mrow></mrow></munderover><mn>0</mn>
+</math></td></tr></table>
+</div>
+<p class="noindent">By the way, would not it be nicer to make the two middle arrows the same width? This can be done by
+changing the command for the third arrow (the one from B) as shown below:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-65026r677"></a>Thus we get 
+<a id="x26-65028r678"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-65030r679"></a>  0<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B03B03;">{}</span> A<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B57514;">[\text{monic}]</span><span style="color:#B03B03;">{</span>f<span style="color:#B03B03;">}</span> 
+<a id="x26-65032r680"></a>  B<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B57514;">[\hspace{7pt}\text{epi}\hspace{7pt}]</span><span style="color:#B03B03;">{</span>g<span style="color:#B03B03;">}</span> 
+<a id="x26-65034r681"></a>  C<span style="color:#9E0005;">\xrightarrow</span><span style="color:#B03B03;">{}</span>0 
+<a id="x26-65036r682"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">which produces:
+</p>
+<div class="quote"> Thus we get <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<mn>0</mn><munderover> <mi>→</mi> <mrow></mrow><mrow></mrow></munderover><mi>A</mi><munderover> <mi>→</mi> <mrow><mstyle class="text"><mtext>monic</mtext></mstyle></mrow><mrow><mi>f</mi></mrow></munderover><mi>B</mi><munderover> <mi>→</mi> <mrow><mspace width="7.0pt"></mspace> <mstyle class="text"><mtext>epi</mtext></mstyle><mspace width="7.0pt"></mspace> </mrow><mrow><mi>g</mi></mrow></munderover><mi>C</mi><munderover> <mi>→</mi> <mrow></mrow><mrow></mrow></munderover><mn>0</mn>
+</math></td></tr></table>
+</div>
+<p class="noindent">where the lengths of the two arrows are almost the same. There are indeed ways to make the lengths
+exactly the same, but we will talk about it in another chapter.
+</p><p class="noindent">Mathematical symbols are also attached as <span class="alert">limits</span> to such <span class="alert">large operators</span> as sum
+(<math display="inline"><mi mathvariant="normal">Σ</mi></math>), product
+(<math display="inline"><mi mathvariant="normal">Π</mi></math>) set union
+(<math display="inline"><mi>⋃</mi></math>), set
+intersection (<math display="inline"><mi>⋂</mi></math>)
+and so on. The limits are input as subscripts or superscripts, but their positioning in the output is
+different in text and display. For example, the input
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-65038r687"></a>Euler not only proved that the series 
+<a id="x26-65040r688"></a><span style="color:#78730D;">$</span><span style="color:#086678;">\sum</span><span style="color:#B03B03;">_{n</span>=<span style="color:#8F4070;">1</span><span style="color:#B03B03;">}^</span><span style="color:#086678;">\infty\frac</span><span style="color:#B03B03;">{</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">}{n^</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">}</span><span style="color:#78730D;">$</span> converges, but also that 
+<a id="x26-65042r689"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-65044r690"></a>  <span style="color:#9E0005;">\sum_</span><span style="color:#B03B03;">{</span>n=1<span style="color:#B03B03;">}^</span><span style="color:#9E0005;">\infty\frac</span><span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">}{</span>n<span style="color:#B03B03;">^</span>2<span style="color:#B03B03;">}</span>=<span style="color:#9E0005;">\frac</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\pi</span><span style="color:#B03B03;">^</span>2<span style="color:#B03B03;">}{</span>6<span style="color:#B03B03;">}</span> 
+<a id="x26-65046r691"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">gives the output:
+</p>
+<div class="quote"> Euler not only proved that the series <math display="inline"><msubsup><mrow><mi class="MathClass-op">∑</mi><mo> ⁡</mo>
+</mrow><mrow><mi>n</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>∞</mi></mrow></msubsup> <mfrac><mrow><mn>1</mn></mrow>
+<mrow><msup><mrow>
+<mi>n</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac> </math>
+converges, but also that <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<munderover accent="false" accentunder="false"><mrow><mo>∑</mo>
+</mrow><mrow><mi>n</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>∞</mi></mrow></munderover> <mfrac><mrow><mn>1</mn></mrow>
+<mrow><msup><mrow>
+<mi>n</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msup><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>
+<mrow>
+<mn>6</mn></mrow></mfrac>
+</math></td></tr></table>
+</div>
+<p class="noindent">Note that in display, the sum symbol is larger and the limits are put at the bottom and
+top (instead of at the sides,which is usually the case for subscripts and superscripts). If
+you want the same type of symbol (size, limits and all) in text also, simply change the
+line
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-65048r696"></a><span style="color:#78730D;">$</span><span style="color:#086678;">\sum</span><span style="color:#B03B03;">_{n</span>=<span style="color:#8F4070;">1</span><span style="color:#B03B03;">}^</span><span style="color:#086678;">\infty\frac</span><span style="color:#B03B03;">{</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">}{n^</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">}</span><span style="color:#78730D;">$</span></code></pre></div>
+<p class="noindent">to
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-65050r702"></a><span style="color:#78730D;">$</span><span style="color:#086678;">\displaystyle\sum</span><span style="color:#B03B03;">_{n</span>=<span style="color:#8F4070;">1</span><span style="color:#B03B03;">}^</span><span style="color:#086678;">\infty\frac</span><span style="color:#B03B03;">{</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">}{n^</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">}</span><span style="color:#78730D;">$</span></code></pre></div>
+<p class="noindent">and we will get:
+</p>
+<div class="quote"> Euler not only proved that the series <math display="inline"><msubsup><mrow><mi class="MathClass-op">∑</mi><mo> ⁡</mo>
+</mrow><mrow><mi>n</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>∞</mi></mrow></msubsup> <mfrac><mrow><mn>1</mn></mrow>
+<mrow><msup><mrow>
+<mi>n</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac> </math>
+converges, but also that <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<msubsup><mrow><mo>∑</mo>
+</mrow><mrow><mi>n</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>∞</mi></mrow></msubsup> <mfrac><mrow><mn>1</mn></mrow>
+<mrow><msup><mrow>
+<mi>n</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msup><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>
+<mrow>
+<mn>6</mn></mrow></mfrac>
+</math></td></tr></table>
+</div>
+<p class="noindent">(Note that this also changes the size of the fraction. What would you do to keep it small?) On the other
+hand, to make the displayed operator the same as in the text, add the command <code class="verb">\textstyle </code>  before the <code class="verb">\sum </code>  within
+the equation. What if you only want to change the position of the limits but not the size of the
+operator in text? Then change the command <code class="verb">$\sum _{n=1}^\infty \frac {1}{n^2}$</code>  to <code class="verb">$\sum _\limits {n=1}^\infty \frac {1}{n^2}$</code>  and this will produce the output given
+below.
+</p>
+<div class="quote"> Euler not only proved that the series <math display="inline"><msubsup><mrow><mi class="MathClass-op">∑</mi><mo> ⁡</mo>
+</mrow><mrow><mi>n</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>∞</mi></mrow></msubsup> <mfrac><mrow><mn>1</mn></mrow>
+<mrow><msup><mrow>
+<mi>n</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac> </math>
+converges, but also that <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<msubsup><mrow><mo>∑</mo>
+</mrow><mrow><mi>n</mi><mo class="MathClass-rel" stretchy="false">=</mo><mn>1</mn></mrow><mrow><mi>∞</mi></mrow></msubsup> <mfrac><mrow><mn>1</mn></mrow>
+<mrow><msup><mrow>
+<mi>n</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><msup><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow>
+<mrow>
+<mn>6</mn></mrow></mfrac>
+</math></td></tr></table>
+</div>
+<p class="noindent">On the other hand, if you want side-set limits in display type <code class="verb">\nolimits </code>  after the <code class="verb">\sum </code>  within the equation as
+in
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-65052r708"></a>Euler not only proved that the series 
+<a id="x26-65054r709"></a><span style="color:#78730D;">$</span><span style="color:#086678;">\sum</span><span style="color:#B03B03;">_{n</span>=<span style="color:#8F4070;">1</span><span style="color:#B03B03;">}^</span><span style="color:#086678;">\infty\frac</span><span style="color:#B03B03;">{</span><span style="color:#8F4070;">1</span><span style="color:#B03B03;">}{n^</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">}</span><span style="color:#78730D;">$</span> converges, but also that 
+<a id="x26-65056r710"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-65058r711"></a>  <span style="color:#9E0005;">\sum\nolimits_</span><span style="color:#B03B03;">{</span>n=1<span style="color:#B03B03;">}^</span><span style="color:#9E0005;">\infty\frac</span><span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">}{</span>n<span style="color:#B03B03;">^</span>2<span style="color:#B03B03;">}</span>=<span style="color:#9E0005;">\frac</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\pi</span><span style="color:#B03B03;">^</span>2<span style="color:#B03B03;">}{</span>6<span style="color:#B03B03;">}</span> 
+<a id="x26-65060r712"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">All these are true for other operators classified as “Variable-sized symbols”,except integrals. Though the
+integral symbol in display is larger, the position of the limits in both text and display is on the side as
+can be seen from the output below
+</p>
+<div class="quote"> Thus <math display="inline"><munder class="msub"><mrow><mi class="qopname">lim</mi><mo> ⁡ </mo></mrow><mrow><mi>x</mi><mi>→</mi><mi>∞</mi></mrow></munder><msubsup><mrow><mi class="qopname"> ∫
+ </mi><mo> ⁡ </mo></mrow><mrow><mn>0</mn></mrow><mrow><mi>x</mi></mrow></msubsup><mfrac><mrow><mi class="qopname"><mi class="loglike">sin</mi><mo>⁡</mo></mi><mo> ⁡ </mo><mi>x</mi></mrow>
+<mrow>
+<mi>x</mi></mrow></mfrac> <mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>d</mi></mstyle><mi>x</mi> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><mi>π</mi></mrow>
+<mrow>
+<mn>2</mn></mrow></mfrac> </math>
+and so by definition, <table class="equation-star"><tr><td>
+<math class="equation" display="block">
+<msubsup><mrow><mo>∫
+ </mo></mrow><mrow><mn>0</mn></mrow><mrow><mi>∞</mi></mrow></msubsup><mfrac><mrow><mo> <mi class="loglike">sin</mi><mo>⁡</mo></mo><mi>x</mi></mrow>
+<mrow>
+<mi>x</mi></mrow></mfrac> <mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>d</mi></mstyle><mi>x</mi> <mo class="MathClass-rel" stretchy="false">=</mo> <mfrac><mrow><mi>π</mi></mrow>
+<mrow>
+<mn>2</mn></mrow></mfrac>
+</math></td></tr></table>
+</div>
+<p class="noindent">which is produced by:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x26-65062r718"></a>Thus 
+<a id="x26-65064r719"></a><span style="color:#78730D;">$</span><span style="color:#086678;">\lim\limits</span><span style="color:#B03B03;">_{x</span><span style="color:#086678;">\to\infty</span><span style="color:#B03B03;">}</span><span style="color:#086678;">\int</span><span style="color:#B03B03;">_</span><span style="color:#8F4070;">0</span><span style="color:#B03B03;">^x</span><span style="color:#086678;">\frac</span><span style="color:#B03B03;">{</span><span style="color:#086678;">\sin</span><span style="color:#B03B03;"> x}{x}</span><span style="color:#086678;">\,\mathrm</span><span style="color:#B03B03;">{d}x</span> 
+<a id="x26-65066r720"></a>=<span style="color:#086678;">\frac</span><span style="color:#B03B03;">{</span><span style="color:#086678;">\pi</span><span style="color:#B03B03;">}{</span><span style="color:#8F4070;">2</span><span style="color:#B03B03;">}</span><span style="color:#78730D;">$</span> 
+<a id="x26-65068r721"></a>and so by definition, 
+<a id="x26-65070r722"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span> 
+<a id="x26-65072r723"></a>  <span style="color:#9E0005;">\int_</span>0<span style="color:#B03B03;">^</span><span style="color:#9E0005;">\infty\frac</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\sin</span> x<span style="color:#B03B03;">}{</span>x<span style="color:#B03B03;">}</span><span style="color:#9E0005;">\,\mathrm</span><span style="color:#B03B03;">{</span>d<span style="color:#B03B03;">}</span>x=<span style="color:#9E0005;">\frac</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\pi</span><span style="color:#B03B03;">}{</span>2<span style="color:#B03B03;">}</span> 
+<a id="x26-65074r724"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>equation*<span style="color:#B03B03;">}</span></code></pre></div>
+<nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="NewOperators.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="AdditionalMath.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="TypesettingMathematics.html#AdditionalCommands.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+<a href="index.html" rel="index" title="Index">
+<i class="fa-solid fa-table-list">
+</i>
+</a></span><span class="nav-button">
+<a href="Index.html" rel="index" title="Index">
+<i class="fa-brands fa-git-alt"></i>
+</a></span></div></nav> <div class="footer-wrapper"> <div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
+<span class="footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><div class="author-notes">
+<span class="note">Authors Note </span>
+<span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
+</div>
+</div>
+</article>
+<div class="mode-line">
+<div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
+<div class="current-header">
+<span class="header-pretext">Viewing | </span>
+<span class="header-text">5.5: Additional Commands</span>
+</div>
+<div class="button-group">
+</div>
+</div>
+<div class="supp-line"></div>
+</div>
+</page>
+</body>
+</html>

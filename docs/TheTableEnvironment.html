@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>The Table Environment</title>
+<meta charset="utf-8"/>
+<meta content="lms-WebBook" name="generator"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<script async="async" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/mml-chtml.js" type="text/javascript"></script>
+<link href="logo/lms.ico" rel="icon" type="image/x-icon"/>
+<link href="./pagefind/pagefind-component-ui.css" rel="stylesheet"/>
+<script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.css" rel="stylesheet"/>
+<script src="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.js"></script>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
+<script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
+<link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900italic,900" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/latex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/matlab.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/dockerfile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cmake.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/makefile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/markdown.min.js"></script>
+ </head><body>
+<page>
+<nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
+<span class="header-lecture-name">Academic Writing</span>
+<span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">2026.WS</span>
+<span class="header-chapter">Float Environments</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="Introduction.html#x3-20001">Introduction</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-30001.1">A Historical Overview</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-40001.1.1">Inception</a></span></span><span class="subsectionToc"><span class="number">1.1.2</span><span class="title"><a href="AHistoricalOverview.html#x4-50001.1.2">Adding Macros:
+LaTeX</a></span></span><span class="subsectionToc"><span class="number">1.1.3</span><span class="title"><a href="AHistoricalOverview.html#x4-60001.1.3">Reworking Fonts and the LaTeX Project</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="CurrentState.html#x5-70001.2">Current State</a></span></span><span class="subsectionToc"><span class="number">1.2.1</span><span class="title"><a href="CurrentState.html#x5-80001.2.1">Files
+During Compilation</a></span></span><span class="subsectionToc"><span class="number">1.2.2</span><span class="title"><a href="CurrentState.html#x5-90001.2.2">A Hello, World!</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="Installation.html#x6-100001.3">Installation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="LookingattheBasics.html#x7-110002">Looking at the Basics</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-120002.1">The
+Process of LaTeX</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-130002.1.1">A Small Example</a></span></span><span class="subsectionToc"><span class="number">2.1.2</span><span class="title"><a href="TheProcessofLaTeX.html#x8-140002.1.2">What is the Point of LaTeX</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-150002.2">Basics of
+Typesetting</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="BasicsofTypesetting.html#x9-160002.2.1">The Use of Spaces</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-170002.2.2">Quotations</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="BasicsofTypesetting.html#x9-180002.2.3">Dashes</a></span></span><span class="subsectionToc"><span class="number">2.2.4</span><span class="title"><a href="BasicsofTypesetting.html#x9-190002.2.4">Accents</a></span></span><span class="subsectionToc"><span class="number">2.2.5</span><span class="title"><a href="BasicsofTypesetting.html#x9-200002.2.5">Special
+Symbols</a></span></span><span class="subsectionToc"><span class="number">2.2.6</span><span class="title"><a href="BasicsofTypesetting.html#x9-210002.2.6">Position  of  Text</a></span></span><span class="sectionToc"><span class="number">2.3</span><span class="title"><a href="Fonts.html#x10-220002.3">Fonts</a></span></span><span class="subsectionToc"><span class="number">2.3.1</span><span class="title"><a href="Fonts.html#x10-230002.3.1">Type  Style</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="TypeSize.html#x11-240002.4">Type  Size</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="TheDocument.html#x12-250003">The
+Document</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="TheDocumentClass.html#x13-260003.1">The Document Class</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="TheDocumentClass.html#x13-270003.1.1">Font Size</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="TheDocumentClass.html#x13-280003.1.2">Paper Size</a></span></span><span class="subsectionToc"><span class="number">3.1.3</span><span class="title"><a href="TheDocumentClass.html#x13-290003.1.3">Page
+Formats</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="PageStyle.html#x14-300003.2">Page Style</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="PageStyle.html#x14-310003.2.1">Heading Declarations</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="PageNumbering.html#x15-320003.3">Page Numbering</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="FormattingLengths.html#x16-330003.4">Formatting
+Lengths</a></span></span><span class="sectionToc"><span class="number">3.5</span><span class="title"><a href="PartsofaDocument.html#x17-340003.5">Parts of a Document</a></span></span><span class="subsectionToc"><span class="number">3.5.1</span><span class="title"><a href="PartsofaDocument.html#x17-350003.5.1">The Title</a></span></span><span class="subsectionToc"><span class="number">3.5.2</span><span class="title"><a href="PartsofaDocument.html#x17-360003.5.2">Abstract</a></span></span><span class="subsectionToc"><span class="number">3.5.3</span><span class="title"><a href="PartsofaDocument.html#x17-370003.5.3">Dividing the
+Document</a></span></span><span class="subsectionToc"><span class="number">3.5.4</span><span class="title"><a href="PartsofaDocument.html#x17-380003.5.4">Example</a></span></span><span class="subsectionToc"><span class="number">3.5.5</span><span class="title"><a href="PartsofaDocument.html#x17-420003.5.5">Additional Information</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="DisplayingContent.html#x18-430004">Displaying Content</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="BorrowingText.html#x19-440004.1">Borrowing
+Text</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MakingLists.html#x20-450004.2">Making Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MakingLists.html#x20-460004.2.1">Using Bullet Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.2</span><span class="title"><a href="MakingLists.html#x20-470004.2.2">Ordered Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.3</span><span class="title"><a href="MakingLists.html#x20-480004.2.3">Description
+Lists</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="TypesettingMathematics.html#x21-490005">Typesetting Mathematics</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="TruePurposeofTeX.html#x22-500005.1">True Purpose of TeX</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="Fundamentals.html#x23-510005.2">Fundamentals</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="Fundamentals.html#x23-520005.2.1">Superscripts
+and Subscripts</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="Fundamentals.html#x23-530005.2.2">Roots</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="Fundamentals.html#x23-540005.2.3">Symbols in Mathematics</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="CustomCommands.html#x24-550005.3">Custom Commands</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="AdditionalMath.html#x25-560005.4">Additional
+Math</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="AdditionalMath.html#x25-570005.4.1">Single Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="AdditionalMath.html#x25-580005.4.2">Groups of Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.3</span><span class="title"><a href="AdditionalMath.html#x25-590005.4.3">Numbered Equations</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="AdditionalCommands.html#x26-600005.5">Additional
+Commands</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="AdditionalCommands.html#x26-610005.5.1">Matrices</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="AdditionalCommands.html#x26-620005.5.2">Dots</a></span></span><span class="subsectionToc"><span class="number">5.5.3</span><span class="title"><a href="AdditionalCommands.html#x26-630005.5.3">Delimiters</a></span></span><span class="subsectionToc"><span class="number">5.5.4</span><span class="title"><a href="AdditionalCommands.html#x26-640005.5.4">Putting   One   Over
+Another</a></span></span><span class="subsectionToc"><span class="number">5.5.5</span><span class="title"><a href="AdditionalCommands.html#x26-650005.5.5">Putting Symbols Over or Under</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="NewOperators.html#x27-660005.6">New Operators</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="FontsforMathematics.html#x28-670005.7">Fonts for
+Mathematics</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="FloatEnvironments.html#x29-680006">Float Environments</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-690006.1">The figure Environment</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-700006.1.1">Creating
+floating     figures</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="ThefigureEnvironment.html#x30-710006.1.2">Figure     Placement</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="ThefigureEnvironment.html#x30-720006.1.3">Customising     the     float
+placement</a></span></span><span class="subsectionToc"><span class="number">6.1.4</span><span class="title"><a href="ThefigureEnvironment.html#x30-740006.1.4">Using Graphics in LaTeX</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="#x31-780006.2">The Table Environment</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="#x31-790006.2.1">tabularray
+Package</a></span></span><span class="chapterToc"><span class="number">7</span><span class="title"><a href="Glossaries.html#x32-840007">Glossaries</a></span></span><span class="sectionToc"><span class="number">7.1</span><span class="title"><a href="Introduction1.html#x33-850007.1">Introduction</a></span></span><span class="sectionToc"><span class="number">7.2</span><span class="title"><a href="UsingGlossaries.html#x34-860007.2">Using Glossaries</a></span></span><span class="subsectionToc"><span class="number">7.2.1</span><span class="title"><a href="UsingGlossaries.html#x34-870007.2.1">Defining a Glossary
+Entry</a></span></span><span class="subsectionToc"><span class="number">7.2.2</span><span class="title"><a href="UsingGlossaries.html#x34-900007.2.2">Using in the Text</a></span></span><span class="subsectionToc"><span class="number">7.2.3</span><span class="title"><a href="UsingGlossaries.html#x34-930007.2.3">Displaying the Glossary</a></span></span><span class="chapterToc"><span class="number">8</span><span class="title"><a href="AcademicWritingLectureBookch9.html#x35-940008">*</a></span></span><span class="chapterToc"><span class="number"></span><span class="title"><a href="AcademicWritingLectureBookch9.html#Q1-35-112">Index</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+<article class="chapter">
+<div class="crosslinks-wrapper"><div class="color-partial"></div><div class="color-half"></div><div class="color-full"></div><nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="Glossaries.html">Chapter: Glossaries</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="ThefigureEnvironment.html">The figure Environment</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="FloatEnvironments.html#TheTableEnvironment.html">Chapter: Float Environments</a></span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Entry Point">
+<i class="fa-solid fa-table-list"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-solid fa-table-list"></i>
+<a class="nav-link">Visit Entry Point</a>
+</span>
+</span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Material GitHub Repo">
+<i class="fa-brands fa-git-alt"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-brands fa-git-alt"></i>
+<a class="nav-link">Visit GitHub Repo</a>
+</span>
+</span></nav></div>
+<div class="section-header"><h3 id="header-section-6.2"><span class="number">6.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#section.6.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x31-780006.2"></a>The Table Environment</span></h3></div>
+<p class="noindent">The environments <code class="verb">tabular</code>  and <code class="verb">tabular*</code>  are the basic tools with which tables can be constructed. The syntax for these
+environments is <span class="cite"><a class="cite-show" href="#w3-20001">[†-1]</a><span class="cite-detail" id="latextables2025"> <span class="bib-entry bib-author"><a id="x31-78001"></a>latextables</span>, <a class="bib-entry bib-title" href="https://www.latex-tables.com/ressources/tabularray.html">"Tabularray"</a>,
+<span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>, <span class="bib-entry bib-year">(2025)</span>.</span></span>:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-78003r114"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>tabular<span style="color:#B03B03;">}</span>[pos]<span style="color:#B03B03;">{</span>cols<span style="color:#B03B03;">}</span> rows <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>tabular<span style="color:#B03B03;">}</span> 
+<a id="x31-78005r115"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>tabular*<span style="color:#B03B03;">}{</span>width<span style="color:#B03B03;">}</span>[pos]<span style="color:#B03B03;">{</span>cols<span style="color:#B03B03;">}</span> rows <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>tabular*<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Both the above environments actually create a minipage. The meaning of the above arguments is as
+follows:
+</p>
+<dl class="description"><dt class="description"><a id="x31-78006x6.2"></a>
+<span style="color:#313244;"><code class="verb">pos</code> </span>
+</dt><dd class="description">
+<p class="noindent"> Vertical positioning arguments (see also the explanation of this argument for parboxes).
+It can take on the values:
+</p>
+</dd>
+<dt class="description"><a id="x31-78007x6.2"></a>
+<span style="color:#313244;"><code class="verb">t</code> </span>
+</dt><dd class="description">
+<p class="noindent"> The top line of the table is aligned with the baseline of the current external line of text.
+</p>
+</dd>
+<dt class="description"><a id="x31-78008x6.2"></a>
+<span style="color:#313244;"><code class="verb">b</code> </span>
+</dt><dd class="description">
+<p class="noindent"> The bottom line of the table is aligned with the external baseline.</p></dd></dl>
+<p class="noindent">With no positioning argument given, the table is centered on the external baseline.
+</p>
+<dl class="description"><dt class="description"><a id="x31-78009x6.2"></a>
+<span style="color:#313244;"><code class="verb">width</code> </span>
+</dt><dd class="description">
+<p class="noindent"> This argument applies only to the <code class="verb">tabular*</code>  environment and determines its overall width. In this
+case, the <code class="verb">cols</code>  argument must contain the <code class="verb">@</code> -expression <code class="verb">@{\extracolsep {\fill }}</code>  somewhere after the first entry. For
+the other two (<span class="alert">2</span>) environments, the total width is fixed by the textual content.
+</p>
+</dd>
+<dt class="description"><a id="x31-78010x6.2"></a>
+<span style="color:#313244;"><code class="verb">cols</code> </span>
+</dt><dd class="description">
+<p class="noindent"> The column formatting argument. There must be an entry for every column, as well as
+possible extra entries for the left and right borders of the table or for the inter-column
+spacings. The possible column formatting symbols are:</p></dd></dl>
+<p class="noindent">Without going into more unnecessary information let’s have a look at an example:
+</p>
+<div class="quote">
+<blockquote class="quote">
+<div class="tabular"> <table class="tabular" id="TBL-22" rules="groups"><colgroup id="TBL-22-1g"><col id="TBL-22-1"/></colgroup><colgroup id="TBL-22-2g"><col id="TBL-22-2"/></colgroup><colgroup id="TBL-22-3g"><col id="TBL-22-3"/></colgroup><tr class="hline"><td><hr/></td><td><hr/></td><td><hr/></td></tr><tr id="TBL-22-1-" style="vertical-align:baseline;"><td class="td11" colspan="3" id="TBL-22-1-1" style="text-align:left; white-space:nowrap;"> <div class="multicolumn" style="text-align:center; white-space:nowrap;">Sample Tabular</div>
+</td></tr><tr class="hline"><td><hr/></td><td><hr/></td><td><hr/></td></tr><tr id="TBL-22-2-" style="vertical-align:baseline;"><td class="td11" id="TBL-22-2-1" style="text-align:left; white-space:nowrap;"> col head    </td>
+<td class="td11" id="TBL-22-2-2" style="text-align:center; white-space:nowrap;"> col head  </td>
+<td class="td11" id="TBL-22-2-3" style="text-align:right; white-space:nowrap;">     col head  </td></tr><tr class="hline"><td><hr/></td><td><hr/></td><td><hr/></td></tr><tr id="TBL-22-3-" style="vertical-align:baseline;"><td class="td11" id="TBL-22-3-1" style="text-align:left; white-space:nowrap;">
+ Left          </td>
+<td class="td11" id="TBL-22-3-2" style="text-align:center; white-space:nowrap;"> centered  </td>
+<td class="td11" id="TBL-22-3-3" style="text-align:right; white-space:nowrap;">        right  </td>
+</tr><tr id="TBL-22-4-" style="vertical-align:baseline;"><td class="td11" id="TBL-22-4-1" style="text-align:left; white-space:nowrap;"></td></tr><tr class="cline"><td style="border-top:1px solid #000;"></td><td style="border-top:1px solid #000;"></td><td></td></tr><tr id="TBL-22-5-" style="vertical-align:baseline;"><td class="td11" id="TBL-22-5-1" style="text-align:left; white-space:nowrap;">
+ aligned      </td><td class="td11" id="TBL-22-5-2" style="text-align:center; white-space:nowrap;">  items    </td><td class="td11" id="TBL-22-5-3" style="text-align:right; white-space:nowrap;">      aligned  </td>
+</tr><tr id="TBL-22-6-" style="vertical-align:baseline;"><td class="td11" id="TBL-22-6-1" style="text-align:left; white-space:nowrap;">
+</td></tr><tr class="cline"><td></td><td style="border-top:1px solid #000;"></td><td style="border-top:1px solid #000;"></td></tr><tr id="TBL-22-7-" style="vertical-align:baseline;"><td class="td11" id="TBL-22-7-1" style="text-align:left; white-space:nowrap;"> items        </td>
+<td class="td11" id="TBL-22-7-2" style="text-align:center; white-space:nowrap;">  items    </td>
+<td class="td11" id="TBL-22-7-3" style="text-align:right; white-space:nowrap;">       items  </td>
+</tr><tr id="TBL-22-8-" style="vertical-align:baseline;"><td class="td11" id="TBL-22-8-1" style="text-align:left; white-space:nowrap;">
+</td></tr><tr class="cline"><td style="border-top:1px solid #000;"></td><td style="border-top:1px solid #000;"></td><td></td></tr><tr id="TBL-22-9-" style="vertical-align:baseline;"><td class="td11" id="TBL-22-9-1" style="text-align:left; white-space:nowrap;"> Left items  </td>
+<td class="td11" id="TBL-22-9-2" style="text-align:center; white-space:nowrap;"> centered  </td>
+<td class="td11" id="TBL-22-9-3" style="text-align:right; white-space:nowrap;"> right aligned  </td>
+</tr><tr class="hline"><td><hr/></td><td><hr/></td><td><hr/></td></tr><tr id="TBL-22-10-" style="vertical-align:baseline;"></tr></table> </div></blockquote>
+</div>
+<p class="noindent">typed as following:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-78012r132"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>center<span style="color:#B03B03;">}</span> 
+<a id="x31-78014r133"></a>  <span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>tabular<span style="color:#B03B03;">}{</span>|l|c|r|<span style="color:#B03B03;">}</span> 
+<a id="x31-78016r134"></a>    <span style="color:#9E0005;">\hline</span> 
+<a id="x31-78018r135"></a>    <span style="color:#9E0005;">\multicolumn</span><span style="color:#B03B03;">{</span>3<span style="color:#B03B03;">}{</span>|c|<span style="color:#B03B03;">}{</span>Sample Tabular<span style="color:#B03B03;">}</span>  <span style="color:#9E0005;">\\</span> 
+<a id="x31-78020r136"></a>    <span style="color:#9E0005;">\hline</span> 
+<a id="x31-78022r137"></a>    col head   <span style="color:#B03B03;">&amp;</span> col head <span style="color:#B03B03;">&amp;</span> col head      <span style="color:#9E0005;">\\</span> 
+<a id="x31-78024r138"></a>    <span style="color:#9E0005;">\hline</span> 
+<a id="x31-78026r139"></a>    Left       <span style="color:#B03B03;">&amp;</span> centered <span style="color:#B03B03;">&amp;</span> right         <span style="color:#9E0005;">\\\cline</span><span style="color:#B03B03;">{</span>1-2<span style="color:#B03B03;">}</span> 
+<a id="x31-78028r140"></a>    aligned    <span style="color:#B03B03;">&amp;</span> items    <span style="color:#B03B03;">&amp;</span> aligned       <span style="color:#9E0005;">\\\cline</span><span style="color:#B03B03;">{</span>2-3<span style="color:#B03B03;">}</span> 
+<a id="x31-78030r141"></a>    items      <span style="color:#B03B03;">&amp;</span> items    <span style="color:#B03B03;">&amp;</span> items         <span style="color:#9E0005;">\\\cline</span><span style="color:#B03B03;">{</span>1-2<span style="color:#B03B03;">}</span> 
+<a id="x31-78032r142"></a>    Left items <span style="color:#B03B03;">&amp;</span> centered <span style="color:#B03B03;">&amp;</span> right aligned <span style="color:#9E0005;">\\</span> 
+<a id="x31-78034r143"></a>    <span style="color:#9E0005;">\hline</span> 
+<a id="x31-78036r144"></a>  <span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>tabular<span style="color:#B03B03;">}</span> 
+<a id="x31-78038r145"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>center<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="subsection-header"><h4 id="header-subsection-6.2.1"><span class="number">6.2.1</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.6.2.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x31-790006.2.1"></a>tabularray Package</span></h4></div>
+<p class="noindent">For a long time, the tabular environment was used to build tables. However, writing tables with
+tabular can be troublesome for beginners and really complex tables can be near impossible
+to write as we have seen from the previous example. Also, tables built with the tabular
+environment have some typographical issues and, when color is used, can be misread by
+<span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:pdf">PDF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:pdf">Portable Document Format</a></span><span class="acronym-desc"><a class="glossary" href="#glo:pdf">Portable Document Format</a></span></span></span>‘ readers. Therefore, more and
+more LaTeX users are calling to use the tblr environment from the tabularray package
+instead.
+</p>
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.2.1.5"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x31-80000"></a>The tblr environment</span></h5></div>
+<p class="noindent">The <code class="verb">tblr</code>  environment, like HTML and CSS, separates the content and the style of table cells. To do so, it
+uses keyval arguments to define options for columns, rows or cells. A keyval argument is an argument
+that takes the form of:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-80002r152"></a>option1=value, option2=value
+</code></pre></div>
+<p class="noindent">If a value contains commas, it must be surrounded by brackets in this way:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-80004r157"></a>mylist = <span style="color:#B03B03;">{</span>element1, element2, and element 3<span style="color:#B03B03;">}</span>, option2=value
+</code></pre></div>
+<p class="noindent">The <code class="verb">tblr</code>  environment takes a single mandatory argument, a keyval argument containing a list of options
+for styling the table. Inside the environnment, each column is separated by <code class="verb">&amp;</code> . Finally, each row is
+separated by the command <code class="verb">\\</code> . A really basic table would be this:
+</p>
+<div class="quote"> <table class="tabularray tblr" id="tbl-23"> <tr id="row-23-1-"><td id="1-1" style="">  A1  </td><td id="1-2" style="">  B1  </td><td id="1-3" style="">  C1  </td></tr>
+<tr id="row-23-2-"><td id="2-1" style="">  A2  </td><td id="2-2" style="">  B2  </td><td id="2-3" style="">  C2  </td></tr>
+<tr id="row-23-3-"><td id="3-1" style="">  A3  </td><td id="3-2" style="">  B3  </td><td id="3-3" style="">  C3  </td></tr></table> </div>
+<p class="noindent">which is typed as follows:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-80006r162"></a><span style="color:#918273;"><i>% \usepackage{tabularray}</i></span> 
+<a id="x31-80008r163"></a> 
+<a id="x31-80010r164"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}{}</span> 
+<a id="x31-80012r165"></a>A1 <span style="color:#B03B03;">&amp;</span> B1 <span style="color:#B03B03;">&amp;</span> C1  <span style="color:#9E0005;">\\</span> 
+<a id="x31-80014r166"></a>A2 <span style="color:#B03B03;">&amp;</span> B2 <span style="color:#B03B03;">&amp;</span> C2  <span style="color:#9E0005;">\\</span> 
+<a id="x31-80016r167"></a>A3 <span style="color:#B03B03;">&amp;</span> B3 <span style="color:#B03B03;">&amp;</span> C3 
+<a id="x31-80018r168"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">In the mandatory argument, you can define options for columns, rows and cells using those
+keys:
+</p>
+<table class="tabularray tblr" id="tbl-24"> <tr id="row-24-1-"><td id="1-1" style=""> <b>Key</b></td><td colspan="5" id="1-2" style=""> <b>Descriptions</b></td></tr>
+<tr id="row-24-2-"><td id="2-1" style=""> <code class="verb">cells</code></td><td colspan="5" id="2-2" style="">  Options for all cells                                                                                        </td></tr>
+<tr id="row-24-3-"><td id="3-1" style=""> <code class="verb">None</code></td><td colspan="5" id="3-2" style="">  Options for specific cells                                                                                  </td></tr>
+<tr id="row-24-4-"><td id="4-1" style=""> <code class="verb">columns</code></td><td colspan="5" id="4-2" style="">  Options for all columns                                                                                   </td></tr>
+<tr id="row-24-5-"><td id="5-1" style=""> <code class="verb">None</code></td><td colspan="5" id="5-2" style="">  Option for specific columns                                                                              </td></tr>
+<tr id="row-24-6-"><td id="6-1" style=""> <code class="verb">rows</code></td><td colspan="5" id="6-2" style="">  Options for all rows                                                                                        </td></tr>
+<tr id="row-24-7-"><td id="7-1" style=""> <code class="verb">None</code></td><td colspan="5" id="7-2" style="">  Options for specific rows                                                                                  </td></tr></table>
+<p class="noindent">The values <code class="verb">None</code>  and <code class="verb">None</code>  can be a single <span class="margin-block">number, <span class="margin-comment"><a class="ellipsis" href="#m-ref-61">[61]</a>
+<span class="sidenote">1, for the first column or row.</span></span></span> a range (1-3) or a special
+value (like odd or even).
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">The characters X, Y and Z are converted to the indexes of the last three child, respectively.
+</p></div></div>
+<p class="noindent">The following example use the key <code class="verb">bg</code>  to set the color of the background of each cell and <code class="verb">fg</code>  to set the color
+of the text:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-80020r173"></a><span style="color:#918273;"><i>% \usepackage{xcolor}</i></span> 
+<a id="x31-80022r174"></a><span style="color:#918273;"><i>% \usepackage{tabularray}</i></span> 
+<a id="x31-80024r175"></a> 
+<a id="x31-80026r176"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}{</span> 
+<a id="x31-80028r177"></a>        row<span style="color:#B03B03;">{</span>odd<span style="color:#B03B03;">}</span>     = <span style="color:#B03B03;">{</span>bg = red<span style="color:#B03B03;">}</span>, 
+<a id="x31-80030r178"></a>        cell<span style="color:#B03B03;">{</span>2<span style="color:#B03B03;">}{</span>2-3<span style="color:#B03B03;">}</span> = <span style="color:#B03B03;">{</span>bg = green<span style="color:#B03B03;">}</span>, 
+<a id="x31-80032r179"></a>        column<span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">}</span>    = <span style="color:#B03B03;">{</span>bg = blue, fg = white<span style="color:#B03B03;">}</span> 
+<a id="x31-80034r180"></a><span style="color:#B03B03;">}</span> 
+<a id="x31-80036r181"></a>A1 <span style="color:#B03B03;">&amp;</span> B1 <span style="color:#B03B03;">&amp;</span> C1  <span style="color:#9E0005;">\\</span> 
+<a id="x31-80038r182"></a>A2 <span style="color:#B03B03;">&amp;</span> B2 <span style="color:#B03B03;">&amp;</span> C2  <span style="color:#9E0005;">\\</span> 
+<a id="x31-80040r183"></a>A3 <span style="color:#B03B03;">&amp;</span> B3 <span style="color:#B03B03;">&amp;</span> C3 
+<a id="x31-80042r184"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">This would result in the following colorful table:
+</p>
+<div class="quote"> <table class="tabularray tblr" id="tbl-25"> <tr id="row-25-1-"><td id="1-1" style=""> A1 </td><td id="1-2" style=""> B1</td><td colspan="4" id="1-3" style=""> C1</td></tr>
+<tr id="row-25-2-"><td id="2-1" style=""> A2 </td><td id="2-2" style=""> B2</td><td colspan="4" id="2-3" style=""> C2</td></tr>
+<tr id="row-25-3-"><td id="3-1" style=""> A3 </td><td id="3-2" style=""> B3</td><td colspan="4" id="3-3" style=""> C3</td></tr></table> </div>
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.2.1.6"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x31-81000"></a>Some Basic Options</span></h5></div>
+<p class="noindent">We already saw two options which can be used to style table cells. However, there are much more. Here
+are some of them:
+</p>
+<table class="tabularray tblr" id="tbl-26"> <tr id="row-26-1-"><td id="1-1" style=""> <b>Key</b></td><td id="1-2" style=""> <b>Value</b></td><td colspan="4" id="1-3" style=""> <b>Description</b></td></tr>
+<tr id="row-26-2-"><td id="2-1" style=""> <code class="verb">bg</code></td><td id="2-2" style="">  Background color                        </td><td colspan="4" id="2-3" style="">  Colour name                                                </td></tr>
+<tr id="row-26-3-"><td id="3-1" style=""> <code class="verb">fg</code></td><td id="3-2" style="">  Color of the text                         </td><td colspan="4" id="3-3" style="">  Color name                                                  </td></tr>
+<tr id="row-26-4-"><td id="4-1" style=""> <code class="verb">halign</code></td><td id="4-2" style="">  Horizontal alignment of the text     </td><td colspan="4" id="4-3" style=""> <code class="verb">l</code>  (left), <code class="verb">c</code>  (center), <code class="verb">r</code>  (right)                              </td></tr>
+<tr id="row-26-5-"><td id="5-1" style=""> <code class="verb">valign</code></td><td id="5-2" style="">  Vertical alignment of the text        </td><td colspan="4" id="5-3" style=""> <code class="verb">t</code>  (top), <code class="verb">m</code>  (middle), <code class="verb">b</code>  (bottom), <code class="verb">h</code>  (head), <code class="verb">f</code>  (foot)  </td></tr></table>
+<p class="noindent">As a trick, you can omit the name of the keys <code class="verb">bg</code> , <code class="verb">halign</code>  and <code class="verb">valign</code>  and simply enter their value, separated by a
+comma:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-81002r189"></a><span style="color:#918273;"><i>% \usepackage{color}</i></span> 
+<a id="x31-81004r190"></a><span style="color:#918273;"><i>% \usepackage{tabularray} </i></span> 
+<a id="x31-81006r191"></a> 
+<a id="x31-81008r192"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}{</span> 
+<a id="x31-81010r193"></a>        row<span style="color:#B03B03;">{</span>odd<span style="color:#B03B03;">}</span>     = <span style="color:#B03B03;">{</span>red<span style="color:#B03B03;">}</span>, 
+<a id="x31-81012r194"></a>        cell<span style="color:#B03B03;">{</span>2<span style="color:#B03B03;">}{</span>2-3<span style="color:#B03B03;">}</span> = <span style="color:#B03B03;">{</span>green<span style="color:#B03B03;">}</span>, 
+<a id="x31-81014r195"></a>        column<span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">}</span>    = <span style="color:#B03B03;">{</span>blue, fg = white<span style="color:#B03B03;">}</span>, 
+<a id="x31-81016r196"></a>        cell<span style="color:#B03B03;">{</span>3<span style="color:#B03B03;">}{</span>1<span style="color:#B03B03;">}</span>   = <span style="color:#B03B03;">{</span>r<span style="color:#B03B03;">}</span>, 
+<a id="x31-81018r197"></a>        cell<span style="color:#B03B03;">{</span>2<span style="color:#B03B03;">}{</span>3<span style="color:#B03B03;">}</span>   = <span style="color:#B03B03;">{</span>r<span style="color:#B03B03;">}</span>, 
+<a id="x31-81020r198"></a>        cell<span style="color:#B03B03;">{</span>2<span style="color:#B03B03;">}{</span>2<span style="color:#B03B03;">}</span>   = <span style="color:#B03B03;">{</span>c<span style="color:#B03B03;">}</span>, 
+<a id="x31-81022r199"></a>        cell<span style="color:#B03B03;">{</span>3<span style="color:#B03B03;">}{</span>3<span style="color:#B03B03;">}</span>   = <span style="color:#B03B03;">{</span>c<span style="color:#B03B03;">}</span> 
+<a id="x31-81024r200"></a><span style="color:#B03B03;">}</span> 
+<a id="x31-81026r201"></a>A very very long text <span style="color:#B03B03;">&amp;</span> A very very long text <span style="color:#B03B03;">&amp;</span> A very very long text  <span style="color:#9E0005;">\\</span> 
+<a id="x31-81028r202"></a>Left                  <span style="color:#B03B03;">&amp;</span> Center                <span style="color:#B03B03;">&amp;</span> Right                  <span style="color:#9E0005;">\\</span> 
+<a id="x31-81030r203"></a>Right                 <span style="color:#B03B03;">&amp;</span> Left                  <span style="color:#B03B03;">&amp;</span> Center 
+<a id="x31-81032r204"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">which is typed as following:
+</p>
+<div class="quote"> <table class="tabularray tblr" id="tbl-27"> <tr id="row-27-1-"><td id="1-1" style=""> A very very long text </td><td id="1-2" style=""> A very very long text</td><td colspan="4" id="1-3" style=""> A very very long text</td></tr>
+<tr id="row-27-2-"><td id="2-1" style=""> Left </td><td id="2-2" style=""> Center</td><td colspan="4" id="2-3" style=""> Right</td></tr>
+<tr id="row-27-3-"><td id="3-1" style=""> Right </td><td id="3-2" style=""> Left</td><td colspan="4" id="3-3" style=""> Center</td></tr></table> </div>
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.2.1.7"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x31-82000"></a>Adding Borders</span></h5></div>
+<p class="noindent">To add borders to the table, we use other “superkeys” like <code class="verb">cell</code>  or <code class="verb">row</code> . However, instead, we use <code class="verb">hlines</code>  to set all
+horizontal borders, <code class="verb">hline</code>  to set specific horizontal borders, <code class="verb">vlines</code>  to set all vertical borders and <code class="verb">vline</code>  to set specific
+vertical borders.
+</p><p class="noindent">With those superkeys, we can set several options: the thickness of the border, the color of the border
+and its style (<code class="verb">solid</code> , <code class="verb">dashed</code>  or <code class="verb">dotted</code> ). If the brackets are empty, a normal black border will be used. See this basic
+example:
+</p>
+<div class="quote">
+<table class="tabularray tblr" id="tbl-28"> <tr id="row-28-1-"><td id="1-1" style="">  A1  </td><td id="1-2" style="">  B1  </td><td colspan="4" id="1-3" style="">  C1  </td></tr>
+<tr id="row-28-2-"><td id="2-1" style="">  A2  </td><td id="2-2" style="">  B2  </td><td colspan="4" id="2-3" style="">  C2  </td></tr>
+<tr id="row-28-3-"><td id="3-1" style="">  A3  </td><td id="3-2" style="">  B3  </td><td colspan="4" id="3-3" style="">  C3  </td></tr>_____
+     ____________
+ _____________
+          _____________
+     ____________
+ __________________</table> </div>
+<p class="noindent">typed as:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-82002r209"></a><span style="color:#918273;"><i>% \usepackage{tabularray} </i></span> 
+<a id="x31-82004r210"></a> 
+<a id="x31-82006r211"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}{</span> 
+<a id="x31-82008r212"></a>        vlines = <span style="color:#B03B03;">{}</span>, 
+<a id="x31-82010r213"></a>        hlines = <span style="color:#B03B03;">{}</span> 
+<a id="x31-82012r214"></a><span style="color:#B03B03;">}</span> 
+<a id="x31-82014r215"></a>A1 <span style="color:#B03B03;">&amp;</span> B1 <span style="color:#B03B03;">&amp;</span> C1  <span style="color:#9E0005;">\\</span> 
+<a id="x31-82016r216"></a>A2 <span style="color:#B03B03;">&amp;</span> B2 <span style="color:#B03B03;">&amp;</span> C2  <span style="color:#9E0005;">\\</span> 
+<a id="x31-82018r217"></a>A3 <span style="color:#B03B03;">&amp;</span> B3 <span style="color:#B03B03;">&amp;</span> C3 
+<a id="x31-82020r218"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">or this more complex example:
+</p>
+<div class="quote"> <table class="tabularray tblr" id="tbl-29"> <tr id="row-29-1-"><td id="1-1" style="">  A1  </td><td id="1-2" style="">  B1  </td><td colspan="4" id="1-3" style="">  C1  </td></tr>
+<tr id="row-29-2-"><td id="2-1" style="">  A2  </td><td id="2-2" style="">  B2  </td><td colspan="4" id="2-3" style="">  C2  </td></tr>
+<tr id="row-29-3-"><td id="3-1" style="">  A3  </td><td id="3-2" style="">  B3  </td><td colspan="4" id="3-3" style="">  C3  </td></tr>                       
+ _______________________</table> </div>
+<p class="noindent">implemented using:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-82022r223"></a><span style="color:#918273;"><i>% \usepackage{color}</i></span> 
+<a id="x31-82024r224"></a><span style="color:#918273;"><i>% \usepackage{tabularray} </i></span> 
+<a id="x31-82026r225"></a> 
+<a id="x31-82028r226"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}{</span> 
+<a id="x31-82030r227"></a>        vline<span style="color:#B03B03;">{</span>1,4<span style="color:#B03B03;">}</span> = <span style="color:#B03B03;">{</span>3pt<span style="color:#B03B03;">}</span>, 
+<a id="x31-82032r228"></a>        hline<span style="color:#B03B03;">{</span>1,4<span style="color:#B03B03;">}</span> = <span style="color:#B03B03;">{}</span>, 
+<a id="x31-82034r229"></a>        hline<span style="color:#B03B03;">{</span>2<span style="color:#B03B03;">}</span>   = <span style="color:#B03B03;">{</span>blue,dotted<span style="color:#B03B03;">}</span> 
+<a id="x31-82036r230"></a><span style="color:#B03B03;">}</span> 
+<a id="x31-82038r231"></a>A1 <span style="color:#B03B03;">&amp;</span> B1 <span style="color:#B03B03;">&amp;</span> C1  <span style="color:#9E0005;">\\</span> 
+<a id="x31-82040r232"></a>A2 <span style="color:#B03B03;">&amp;</span> B2 <span style="color:#B03B03;">&amp;</span> C2  <span style="color:#9E0005;">\\</span> 
+<a id="x31-82042r233"></a>A3 <span style="color:#B03B03;">&amp;</span> B3 <span style="color:#B03B03;">&amp;</span> C3 
+<a id="x31-82044r234"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.2.1.8"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x31-83000"></a>Merging Cells</span></h5></div>
+<p class="noindent">It is way easier to merge columns or rows with <code class="verb">tblr</code>  than <code class="verb">tabular</code> . To do so, you only have to use the <code class="verb">r</code>  key to set
+the number of rows or <code class="verb">c</code>  to set the number of cells.
+</p>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">you can only use these keys with the cell superkey and they must be surrounded by distinct brackets.
+</p></div></div>
+<p class="noindent">Also, unlike with tabular, you don’t omit ampersands. See the following example:
+</p>
+<div class="quote"> <table class="tabularray tblr" id="tbl-30"> <tr id="row-30-1-"><td colspan="\lTblrCellColSpanInt " id="1-1" style="">             A1 </td> </tr>
+<tr id="row-30-2-"><td colspan="4" id="2-1" rowspan="\lTblrCellRowSpanInt " style="">  
+A2  </td><td id="2-2" style="">  B2  </td><td id="2-3" style="">  C2  </td><td colspan="3" id="2-4" style="">  D2  </td></tr>
+<tr id="row-30-3-"><td id="3-2" style="">  B3  </td><td colspan="4" id="3-3" rowspan="\lTblrCellRowSpanInt " style="">      
+C3 </td> </tr>
+<tr id="row-30-4-"><td id="4-2" style="">  B4  </td></tr> </table> </div>
+<p class="noindent">Typed as following:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x31-83002r239"></a><span style="color:#918273;"><i>% \usepackage{tabularray} </i></span> 
+<a id="x31-83004r240"></a> 
+<a id="x31-83006r241"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}{</span> 
+<a id="x31-83008r242"></a>        vlines = <span style="color:#B03B03;">{}</span>, 
+<a id="x31-83010r243"></a>        hlines = <span style="color:#B03B03;">{}</span>, 
+<a id="x31-83012r244"></a>        cell<span style="color:#B03B03;">{</span>1<span style="color:#B03B03;">}{</span>1<span style="color:#B03B03;">}</span> = <span style="color:#B03B03;">{</span>c = 4<span style="color:#B03B03;">}{</span>halign = c<span style="color:#B03B03;">}</span>, 
+<a id="x31-83014r245"></a>        cell<span style="color:#B03B03;">{</span>2<span style="color:#B03B03;">}{</span>1<span style="color:#B03B03;">}</span> = <span style="color:#B03B03;">{</span>r = 3<span style="color:#B03B03;">}{</span>valign = m<span style="color:#B03B03;">}</span>, 
+<a id="x31-83016r246"></a>        cell<span style="color:#B03B03;">{</span>3<span style="color:#B03B03;">}{</span>3<span style="color:#B03B03;">}</span> = <span style="color:#B03B03;">{</span>c = 2, r = 2<span style="color:#B03B03;">}{</span>c,m<span style="color:#B03B03;">}</span> 
+<a id="x31-83018r247"></a><span style="color:#B03B03;">}</span> 
+<a id="x31-83020r248"></a>A1 <span style="color:#B03B03;">&amp;</span>    <span style="color:#B03B03;">&amp;</span>    <span style="color:#B03B03;">&amp;</span>    <span style="color:#9E0005;">\\</span> 
+<a id="x31-83022r249"></a>A2 <span style="color:#B03B03;">&amp;</span> B2 <span style="color:#B03B03;">&amp;</span> C2 <span style="color:#B03B03;">&amp;</span> D2 <span style="color:#9E0005;">\\</span> 
+<a id="x31-83024r250"></a>   <span style="color:#B03B03;">&amp;</span> B3 <span style="color:#B03B03;">&amp;</span> C3 <span style="color:#B03B03;">&amp;</span>    <span style="color:#9E0005;">\\</span> 
+<a id="x31-83026r251"></a>   <span style="color:#B03B03;">&amp;</span> B4 <span style="color:#B03B03;">&amp;</span>    <span style="color:#B03B03;">&amp;</span> 
+<a id="x31-83028r252"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>tblr<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="section-header">
+<h3 id="header-section-glossary">
+<span class="number">
+<i class="fa-regular fa-bookmark"></i>
+</span>
+<span class="title">
+<a id="page-glossary"></a>
+        Page Glossary Terms</span>
+</h3>
+</div>
+<div class="acronym-block">
+<dl class="acr-list">
+<a class="copiable-link" href="#glo:pdf">¶</a>
+<dt class="acr-bottom" id="glo:pdf"><span class="acr-short">PDF</span><span class="acr-long">Portable Document Format</span></dt>
+<dd class="acr-desc"><p>Portable Document Format</p></dd>
+</dl>
+</div>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-solid fa-magnifying-glass"></i>
+</span>
+<span class="title">
+<a id="page-reference"></a>
+            Page References</span>
+</h3>
+</div>
+<div class="cite-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">1.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"><span class="cite-detail" id="latextables2025"><a id="w3-20001"></a> <span class="bib-entry bib-author"><a id="x31-78001"></a>latextables</span>, <a class="bib-entry bib-title" href="https://www.latex-tables.com/ressources/tabularray.html">"Tabularray"</a>,
+<span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>, <span class="bib-entry bib-year">(2025)</span>.</span></dd>
+</dl></div>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-regular fa-note-sticky"></i>
+</span>
+<span class="title">
+<a id="page-margin"></a>
+                    Page Footnotes</span>
+</h3>
+</div>
+<div class="footnote-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-61"><span class="acr-short">[61].</span></dt>
+<dd class="enumerate-enumitem"><span class="">1, for the first column or row.</span></dd>
+</dl></div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="Glossaries.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="ThefigureEnvironment.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="FloatEnvironments.html#TheTableEnvironment.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+<a href="index.html" rel="index" title="Index">
+<i class="fa-solid fa-table-list">
+</i>
+</a></span><span class="nav-button">
+<a href="Index.html" rel="index" title="Index">
+<i class="fa-brands fa-git-alt"></i>
+</a></span></div></nav> <div class="footer-wrapper"> <div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
+<span class="footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><div class="author-notes">
+<span class="note">Authors Note </span>
+<span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
+</div>
+</div>
+</article>
+<div class="mode-line">
+<div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
+<div class="current-header">
+<span class="header-pretext">Viewing | </span>
+<span class="header-text">6.2: The Table Environment</span>
+</div>
+<div class="button-group">
+</div>
+</div>
+<div class="supp-line"></div>
+</div>
+</page>
+</body>
+</html>

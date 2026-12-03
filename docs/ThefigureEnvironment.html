@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>The figure Environment</title>
+<meta charset="utf-8"/>
+<meta content="lms-WebBook" name="generator"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<script async="async" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/mml-chtml.js" type="text/javascript"></script>
+<link href="logo/lms.ico" rel="icon" type="image/x-icon"/>
+<link href="./pagefind/pagefind-component-ui.css" rel="stylesheet"/>
+<script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.css" rel="stylesheet"/>
+<script src="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.js"></script>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
+<script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
+<link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900italic,900" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/latex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/matlab.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/dockerfile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cmake.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/makefile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/markdown.min.js"></script>
+ </head><body>
+<page>
+<nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
+<span class="header-lecture-name">Academic Writing</span>
+<span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">2026.WS</span>
+<span class="header-chapter">Float Environments</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="Introduction.html#x3-20001">Introduction</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-30001.1">A Historical Overview</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-40001.1.1">Inception</a></span></span><span class="subsectionToc"><span class="number">1.1.2</span><span class="title"><a href="AHistoricalOverview.html#x4-50001.1.2">Adding Macros:
+LaTeX</a></span></span><span class="subsectionToc"><span class="number">1.1.3</span><span class="title"><a href="AHistoricalOverview.html#x4-60001.1.3">Reworking Fonts and the LaTeX Project</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="CurrentState.html#x5-70001.2">Current State</a></span></span><span class="subsectionToc"><span class="number">1.2.1</span><span class="title"><a href="CurrentState.html#x5-80001.2.1">Files
+During Compilation</a></span></span><span class="subsectionToc"><span class="number">1.2.2</span><span class="title"><a href="CurrentState.html#x5-90001.2.2">A Hello, World!</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="Installation.html#x6-100001.3">Installation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="LookingattheBasics.html#x7-110002">Looking at the Basics</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-120002.1">The
+Process of LaTeX</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-130002.1.1">A Small Example</a></span></span><span class="subsectionToc"><span class="number">2.1.2</span><span class="title"><a href="TheProcessofLaTeX.html#x8-140002.1.2">What is the Point of LaTeX</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-150002.2">Basics of
+Typesetting</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="BasicsofTypesetting.html#x9-160002.2.1">The Use of Spaces</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-170002.2.2">Quotations</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="BasicsofTypesetting.html#x9-180002.2.3">Dashes</a></span></span><span class="subsectionToc"><span class="number">2.2.4</span><span class="title"><a href="BasicsofTypesetting.html#x9-190002.2.4">Accents</a></span></span><span class="subsectionToc"><span class="number">2.2.5</span><span class="title"><a href="BasicsofTypesetting.html#x9-200002.2.5">Special
+Symbols</a></span></span><span class="subsectionToc"><span class="number">2.2.6</span><span class="title"><a href="BasicsofTypesetting.html#x9-210002.2.6">Position  of  Text</a></span></span><span class="sectionToc"><span class="number">2.3</span><span class="title"><a href="Fonts.html#x10-220002.3">Fonts</a></span></span><span class="subsectionToc"><span class="number">2.3.1</span><span class="title"><a href="Fonts.html#x10-230002.3.1">Type  Style</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="TypeSize.html#x11-240002.4">Type  Size</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="TheDocument.html#x12-250003">The
+Document</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="TheDocumentClass.html#x13-260003.1">The Document Class</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="TheDocumentClass.html#x13-270003.1.1">Font Size</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="TheDocumentClass.html#x13-280003.1.2">Paper Size</a></span></span><span class="subsectionToc"><span class="number">3.1.3</span><span class="title"><a href="TheDocumentClass.html#x13-290003.1.3">Page
+Formats</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="PageStyle.html#x14-300003.2">Page Style</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="PageStyle.html#x14-310003.2.1">Heading Declarations</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="PageNumbering.html#x15-320003.3">Page Numbering</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="FormattingLengths.html#x16-330003.4">Formatting
+Lengths</a></span></span><span class="sectionToc"><span class="number">3.5</span><span class="title"><a href="PartsofaDocument.html#x17-340003.5">Parts of a Document</a></span></span><span class="subsectionToc"><span class="number">3.5.1</span><span class="title"><a href="PartsofaDocument.html#x17-350003.5.1">The Title</a></span></span><span class="subsectionToc"><span class="number">3.5.2</span><span class="title"><a href="PartsofaDocument.html#x17-360003.5.2">Abstract</a></span></span><span class="subsectionToc"><span class="number">3.5.3</span><span class="title"><a href="PartsofaDocument.html#x17-370003.5.3">Dividing the
+Document</a></span></span><span class="subsectionToc"><span class="number">3.5.4</span><span class="title"><a href="PartsofaDocument.html#x17-380003.5.4">Example</a></span></span><span class="subsectionToc"><span class="number">3.5.5</span><span class="title"><a href="PartsofaDocument.html#x17-420003.5.5">Additional Information</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="DisplayingContent.html#x18-430004">Displaying Content</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="BorrowingText.html#x19-440004.1">Borrowing
+Text</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MakingLists.html#x20-450004.2">Making Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MakingLists.html#x20-460004.2.1">Using Bullet Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.2</span><span class="title"><a href="MakingLists.html#x20-470004.2.2">Ordered Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.3</span><span class="title"><a href="MakingLists.html#x20-480004.2.3">Description
+Lists</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="TypesettingMathematics.html#x21-490005">Typesetting Mathematics</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="TruePurposeofTeX.html#x22-500005.1">True Purpose of TeX</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="Fundamentals.html#x23-510005.2">Fundamentals</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="Fundamentals.html#x23-520005.2.1">Superscripts
+and Subscripts</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="Fundamentals.html#x23-530005.2.2">Roots</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="Fundamentals.html#x23-540005.2.3">Symbols in Mathematics</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="CustomCommands.html#x24-550005.3">Custom Commands</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="AdditionalMath.html#x25-560005.4">Additional
+Math</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="AdditionalMath.html#x25-570005.4.1">Single Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="AdditionalMath.html#x25-580005.4.2">Groups of Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.3</span><span class="title"><a href="AdditionalMath.html#x25-590005.4.3">Numbered Equations</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="AdditionalCommands.html#x26-600005.5">Additional
+Commands</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="AdditionalCommands.html#x26-610005.5.1">Matrices</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="AdditionalCommands.html#x26-620005.5.2">Dots</a></span></span><span class="subsectionToc"><span class="number">5.5.3</span><span class="title"><a href="AdditionalCommands.html#x26-630005.5.3">Delimiters</a></span></span><span class="subsectionToc"><span class="number">5.5.4</span><span class="title"><a href="AdditionalCommands.html#x26-640005.5.4">Putting   One   Over
+Another</a></span></span><span class="subsectionToc"><span class="number">5.5.5</span><span class="title"><a href="AdditionalCommands.html#x26-650005.5.5">Putting Symbols Over or Under</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="NewOperators.html#x27-660005.6">New Operators</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="FontsforMathematics.html#x28-670005.7">Fonts for
+Mathematics</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="FloatEnvironments.html#x29-680006">Float Environments</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="#x30-690006.1">The figure Environment</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="#x30-700006.1.1">Creating
+floating     figures</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="#x30-710006.1.2">Figure     Placement</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="#x30-720006.1.3">Customising     the     float
+placement</a></span></span><span class="subsectionToc"><span class="number">6.1.4</span><span class="title"><a href="#x30-740006.1.4">Using Graphics in LaTeX</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="TheTableEnvironment.html#x31-780006.2">The Table Environment</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="TheTableEnvironment.html#x31-790006.2.1">tabularray
+Package</a></span></span><span class="chapterToc"><span class="number">7</span><span class="title"><a href="Glossaries.html#x32-840007">Glossaries</a></span></span><span class="sectionToc"><span class="number">7.1</span><span class="title"><a href="Introduction1.html#x33-850007.1">Introduction</a></span></span><span class="sectionToc"><span class="number">7.2</span><span class="title"><a href="UsingGlossaries.html#x34-860007.2">Using Glossaries</a></span></span><span class="subsectionToc"><span class="number">7.2.1</span><span class="title"><a href="UsingGlossaries.html#x34-870007.2.1">Defining a Glossary
+Entry</a></span></span><span class="subsectionToc"><span class="number">7.2.2</span><span class="title"><a href="UsingGlossaries.html#x34-900007.2.2">Using in the Text</a></span></span><span class="subsectionToc"><span class="number">7.2.3</span><span class="title"><a href="UsingGlossaries.html#x34-930007.2.3">Displaying the Glossary</a></span></span><span class="chapterToc"><span class="number">8</span><span class="title"><a href="AcademicWritingLectureBookch9.html#x35-940008">*</a></span></span><span class="chapterToc"><span class="number"></span><span class="title"><a href="AcademicWritingLectureBookch9.html#Q1-35-112">Index</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+<article class="chapter">
+<div class="crosslinks-wrapper"><div class="color-partial"></div><div class="color-half"></div><div class="color-full"></div><nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="TheTableEnvironment.html">The Table Environment</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="FloatEnvironments.html">Chapter: Float Environments</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="FloatEnvironments.html#ThefigureEnvironment.html">Chapter: Float Environments</a></span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Entry Point">
+<i class="fa-solid fa-table-list"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-solid fa-table-list"></i>
+<a class="nav-link">Visit Entry Point</a>
+</span>
+</span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Material GitHub Repo">
+<i class="fa-brands fa-git-alt"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-brands fa-git-alt"></i>
+<a class="nav-link">Visit GitHub Repo</a>
+</span>
+</span></nav></div>
+<div class="section-header"><h3 id="header-section-6.1"><span class="number">6.1</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#section.6.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x30-690006.1"></a>The figure Environment</span></h3></div>
+<p class="noindent">Figures are really problematical to present in a document as they never split between pages. This leads
+to bad page breaks which in turn leave blank space at the bottom of pages. For fine-tuning that
+document, the <span class="margin-block">typesetter <span class="margin-comment"><a class="ellipsis" href="#m-ref-60">[60]</a>
+<span class="sidenote">That is us.</span></span></span> has to adjust the page breaks manually. Fortunately for us,
+LaTeX provides floating figures which automatically move to suitable locations. So the positioning of
+figures is the duty of LaTeX.
+</p>
+<div class="subsection-header"><h4 id="header-subsection-6.1.1"><span class="number">6.1.1</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.6.1.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x30-700006.1.1"></a>Creating floating figures</span></h4></div>
+<p class="noindent">Floating figures are created by putting commands in a <code class="verb">figure</code>  environment. The contents of the <code class="verb">figure</code>
+environment always remains in one chunk, floating to produce good page breaks. The following
+commands put the graphic from figure.eps inside a floating figure:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-70002r23"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>figure<span style="color:#B03B03;">}</span> 
+<a id="x30-70004r24"></a>  <span style="color:#9E0005;">\centering</span> 
+<a id="x30-70006r25"></a>  <span style="color:#9E0005;">\includegraphics</span><span style="color:#B03B03;">{</span>figure.eps<span style="color:#B03B03;">}</span> 
+<a id="x30-70008r26"></a>  <span style="color:#9E0005;">\caption</span><span style="color:#B03B03;">{</span>This is an inserted EPS graphic<span style="color:#B03B03;">}</span> 
+<a id="x30-70010r27"></a>  <span style="color:#9E0005;">\label</span><span style="color:#B03B03;">{</span>fig1<span style="color:#B03B03;">}</span> 
+<a id="x30-70012r28"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>figure<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Let’s look at what is going on here: </p>
+<ul class="itemize1">
+<li class="itemize">
+<p class="noindent">The optional <code class="verb">label</code>  command can be used with the <code class="verb">ref,</code>  and <code class="verb">pageref</code>  commands to reference the caption.
+The <code class="verb">label</code>  command must be placed immediately after the <code class="verb">\caption </code> .
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">If the figure environment contains no <code class="verb">caption</code>   commands, it produces an unnumbered floating
+figure.
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">If the figure environment contains multiple <code class="verb">caption</code>  commands, it produces multiple figures which
+float together. This is useful in constructing side-by-side graphics or complex arrangements.
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">A list of figures is generated by the <code class="verb">listoffigures</code>  command.
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">By default, the caption text is used as the caption and also in the list of figures. The caption
+has an optional argument which specifies the list-of-figure entry. For example,
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-70014r33"></a><span style="color:#9E0005;">\caption</span><span style="color:#B57514;">[List Text]</span><span style="color:#B03B03;">{</span>Caption Text<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">causes “Caption Text” to appear in the caption, but “List Text” to appear in the list of figures.
+This is useful when using long, descriptive captions.
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">The figure environment can only be used in outer paragraph mode, preventing it from being used
+inside any box.</p></li></ul>
+<div class="subsection-header"><h4 id="header-subsection-6.1.2"><span class="number">6.1.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.6.1.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x30-710006.1.2"></a>Figure Placement</span></h4></div>
+<p class="noindent">The figure environment has an <span class="alert">optional</span> argument which allows users to specify possible figure locations. The
+optional argument can contain any combination of the letters: <code class="verb">h</code> , <code class="verb">t</code> , <code class="verb">b</code> , <code class="verb">p</code> .
+</p>
+<dl class="description"><dt class="description"><a id="x30-71001x6.1.2"></a>
+<span style="color:#313244;"><code class="verb">h</code> </span>
+</dt><dd class="description">
+<p class="noindent"> Place the figure in the text where the figure command is located. This option cannot be
+executed if there is not enough room remaining on the page.
+</p>
+</dd>
+<dt class="description"><a id="x30-71002x6.1.2"></a>
+<span style="color:#313244;"><code class="verb">t</code> </span>
+</dt><dd class="description">
+<p class="noindent"> Place the figure at the top of the page.
+</p>
+</dd>
+<dt class="description"><a id="x30-71003x6.1.2"></a>
+<span style="color:#313244;"><code class="verb">b</code> </span>
+</dt><dd class="description">
+<p class="noindent"> Place the figure at the bottom of a page.
+</p>
+</dd>
+<dt class="description"><a id="x30-71004x6.1.2"></a>
+<span style="color:#313244;"><code class="verb">p</code> </span>
+</dt><dd class="description">
+<p class="noindent"> Place the figure on a page containing only floats.</p></dd></dl>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">If no optional arguments are given, the placement options default to <code class="verb">[tbp]</code> . </p></div></div>
+<p class="noindent">When we input a float, LaTeX will read that float and hold it until it can be placed at a better
+location. Unprocessed floats are those which are read by LaTeX but have not yet been placed on the
+page. Though the float-placing is done by LaTeX, sometimes the user has to invoke commands to
+process unprocessed floats.
+</p><p class="noindent">Following commands will do that job:
+</p>
+<dl class="description"><dt class="description"><a id="x30-71005x6.1.2"></a>
+<span style="color:#313244;"><code class="verb">\clearpage </code> </span>
+</dt><dd class="description">
+<p class="noindent"> This command places unprocessed floats and starts a new page.
+</p>
+</dd>
+<dt class="description"><a id="x30-71006x6.1.2"></a>
+<span style="color:#313244;"><code class="verb">\FloatBarrier </code> </span>
+</dt><dd class="description">
+<p class="noindent"> This command causes all unprocessed floats to be processed. This is provided by the
+<b>placeins</b> package. It does not start a new page, unlike <code class="verb">\clearpage </code> .</p></dd></dl>
+<p class="noindent">Since it is often desirable to keep floats in the section in which they were issued, the section
+option
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-71008r49"></a><span style="color:#9E0005;">\usepackage</span><span style="color:#B57514;">[section]</span><span style="color:#B03B03;">{</span>placeins<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">redefines the <code class="verb">\section </code>  command, inserting a <code class="verb">\FloatBarrier </code>  command before each section.
+</p>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">This option is very strict and does not allow a float from the previous section to appear at the bottom
+of the page, since that is after the start of a new section. </p></div></div>
+<p class="noindent">The below option
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-71010r55"></a><span style="color:#9E0005;">\usepackage</span><span style="color:#B57514;">[below]</span><span style="color:#B03B03;">{</span>placeins<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">is a less-restrictive version of the section option. It allows floats to be placed after the beginning of a
+new section, provided that some of the previous section appears on the page.
+</p>
+<dl class="description"><dt class="description"><a id="x30-71011x6.1.2"></a>
+<span style="color:#313244;"><code class="verb">\afterpage /\clearpage </code> </span>
+</dt><dd class="description">
+<p class="noindent"> The <b>afterpage</b> package provides the <code class="verb">\afterpage </code>  command which executes a command at the next
+naturally-ocurring page break.</p></dd></dl>
+<p class="noindent">Therefore, using <code class="verb">\afterpage {\clearpage }</code>  causes all unprocessed floats to be cleared at the next page break.
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent"><code class="verb">\afterpage {\clearpage }</code> is especially useful when producing small floatpage figures. </p></div></div>
+<div class="subsection-header"><h4 id="header-subsection-6.1.3"><span class="number">6.1.3</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.6.1.3"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x30-720006.1.3"></a>Customising the float placement</span></h4></div>
+<p class="noindent">The following style parameters are used by LATEX to prevent awkward-looking pages which contain
+too many floats or badly-placed floats.
+</p>
+<dl class="description"><dt class="description"><a id="x30-72001x6.1.3"></a>
+<span style="color:#313244;"><code class="verb">\topnumber </code> </span>
+</dt><dd class="description">
+<p class="noindent"> The maximum number of floats allowed at the top of a text page (the default is 2).
+</p>
+</dd>
+<dt class="description"><a id="x30-72002x6.1.3"></a>
+<span style="color:#313244;"><code class="verb">\bottomnumber </code> </span>
+</dt><dd class="description">
+<p class="noindent"> The maximum number of floats allowed at the bottom of a text page (the default is 1).
+</p>
+</dd>
+<dt class="description"><a id="x30-72003x6.1.3"></a>
+<span style="color:#313244;"><code class="verb">\totalnumber </code> </span>
+</dt><dd class="description">
+<p class="noindent"> The maximum number of floats allowed on any one text page (the default is 3).</p></dd></dl>
+<p class="noindent">These counters prevent LaTeX from placing too many floats on a text page. These counters do
+<b>NOT</b> affect float pages. Specifying a <code class="verb">!</code>  in the float placement options causes LaTeX to
+ignore these parameters. The values of these counters are set with the <code class="verb">\setcounter </code>  command. For
+example,
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-72005r60"></a><span style="color:#9E0005;">\setcounter</span><span style="color:#B03B03;">{</span>totalnumber<span style="color:#B03B03;">}{</span>2<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">prevents more than two floats from being placed on any text page.
+</p>
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.1.3.1"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x30-73000"></a>Figure Fractions</span></h5></div>
+<p class="noindent">The commands given below control what fraction of a page can be covered by floats
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">In this context, “fraction” refers to the height of the floats divided by <code class="verb">\textheight </code> . </p></div></div>
+<p class="noindent">The first three (<span class="alert">3</span>) commands pertain only to text pages, while the last command pertains only
+to float pages. Specifying a <code class="verb">!</code>  in the float placement options causes LaTeX to ignore the
+first three parameters, but <code class="verb">\floatpagefraction </code>  is always used. The value of these fractions are set by <code class="verb">\renewcommand </code> . For
+example,
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-73002r65"></a><span style="color:#9E0005;">\renewcommand</span><span style="color:#B03B03;">{</span><span style="color:#9E0005;">\textfraction</span><span style="color:#B03B03;">}{</span>0.3<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">Looking at this in more detail:
+</p>
+<dl class="description"><dt class="description"><a id="x30-73003x6.1.3.0"></a>
+<span style="color:#313244;"><code class="verb">\textfraction </code> </span>
+</dt><dd class="description">
+<p class="noindent"> The minimum fraction of a text page which must be occupied by text. The default is 0.2,
+which prevents floats from covering more than 80% of a text page.
+</p>
+</dd>
+<dt class="description"><a id="x30-73004x6.1.3.0"></a>
+<span style="color:#313244;"><code class="verb">\topfraction </code> </span>
+</dt><dd class="description">
+<p class="noindent"> The maximum fraction of a text page which can be occupied by floats at the top of the
+page. The default is 0.7, which prevents any float whose height is greater than 70% of <code class="verb">\textheight </code>
+from being placed at the top of a page.
+</p>
+</dd>
+<dt class="description"><a id="x30-73005x6.1.3.0"></a>
+<span style="color:#313244;"><code class="verb">\bottomfraction </code> </span>
+</dt><dd class="description">
+<p class="noindent"> The maximum fraction of a text page which can be occupied by floats at the bottom of
+the page. The default is 0.3, which prevents any float whose height is greater than 40% of
+<code class="verb">\textheight </code> from being placed at the bottom of a text page.
+</p>
+</dd>
+<dt class="description"><a id="x30-73006x6.1.3.0"></a>
+<span style="color:#313244;"><code class="verb">\floatpagefraction </code> </span>
+</dt><dd class="description">
+<p class="noindent"> The minimum fraction of a float page that must be occupied by floats. Thus the fraction
+of blank space on a float page cannot be more than <code class="verb">1-\floatpagefraction </code> . The default is 0.5.</p></dd></dl>
+<div class="subsection-header"><h4 id="header-subsection-6.1.4"><span class="number">6.1.4</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.6.1.4"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x30-740006.1.4"></a>Using Graphics in LaTeX</span></h4></div>
+<p class="noindent">Now we got the formalities out of the way let’s look at how graphics can be handled in
+LaTeX documents. While LaTeX can import virtually any graphics format, <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:eps">EPS</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:eps">Encapsulated
+PostScript</a></span><span class="acronym-desc"><a class="glossary" href="#glo:eps">Encapsulated PostScript</a></span></span></span> is the easiest graphics format to import into LaTeX. The “eps” files
+are inserted into the file using command <code class="verb">\includegraphics []{file.eps}</code> .
+</p>
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.1.4.2"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x30-75000"></a>The includegraphics command</span></h5></div>
+<p class="noindent">The syntax of it is as follows:
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-75002r71"></a><span style="color:#9E0005;">\includegraphics</span><span style="color:#B57514;">[options]</span><span style="color:#B03B03;">{</span>filename<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">The following options are available in <code class="verb">\includegraphics </code>  command: </p>
+<dl class="description"><dt class="description"><a id="x30-75003x6.1.4.0"></a>
+<span style="color:#313244;"><code class="verb">width</code> </span>
+</dt><dd class="description">
+<p class="noindent"> The width of the graphics,
+</p>
+</dd>
+<dt class="description"><a id="x30-75004x6.1.4.0"></a>
+<span style="color:#313244;"><code class="verb">height</code> </span>
+</dt><dd class="description">
+<p class="noindent"> The height of the graphics,
+</p>
+</dd>
+<dt class="description"><a id="x30-75005x6.1.4.0"></a>
+<span style="color:#313244;"><code class="verb">totalheight</code> </span>
+</dt><dd class="description">
+<p class="noindent"> The totalheight of the graphics,
+</p>
+</dd>
+<dt class="description"><a id="x30-75006x6.1.4.0"></a>
+<span style="color:#313244;"><code class="verb">scale</code> </span>
+</dt><dd class="description">
+<p class="noindent"> Scale factor for the graphic (i.e., specifying <code class="verb">scale=2</code>  makes the graphic twice as large as its natural
+size.)
+</p>
+</dd>
+<dt class="description"><a id="x30-75007x6.1.4.0"></a>
+<span style="color:#313244;"><code class="verb">angle</code> </span>
+</dt><dd class="description">
+<p class="noindent"> Specifies the angle of rotation, in degrees, with a counter-clockwise (i.e., anti-clockwise)
+rotation being positive.</p></dd></dl>
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.1.4.3"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x30-76000"></a>Graphics Search Path</span></h5></div>
+<p class="noindent">By default, LaTeX looks for graphics files in any directory on the TEX search path. In addi- tion
+to these directories, LaTeX also looks in any directories specified in the <code class="verb">\graphicspath </code>  command. For
+example,
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-76002r76"></a>graphicspath<span style="color:#B03B03;">{{</span>dir1/<span style="color:#B03B03;">}{</span>dir2/<span style="color:#B03B03;">}}</span></code></pre></div>
+<p class="noindent">tells LaTeX to look for graphics files also in <code class="verb">dir1/</code>  and <code class="verb">dir2/</code> .
+</p>
+<div class="subsubsection-header"><h5 id="header-subsubsection-6.1.4.4"><span class="number"></span><a class="pdf-icon" href=""></a><span class="title"> <a id="x30-77000"></a>Graphics Extensions</span></h5></div>
+<p class="noindent">The <code class="verb">\DeclareGraphicsExtensions </code>  command tells LaTeX which extensions to try if a file with no extension is specified in the <code class="verb">\includegraphics </code>
+command. For convenience, a default set of extensions is pre-defined depending on which graphics
+driver is selected.
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-77002r81"></a><span style="color:#9E0005;">\DeclareGraphicsExtensions</span><span style="color:#B03B03;">{</span>.eps,.ps,.eps.gz,.ps.gz,.eps.Z<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">With the above graphics extensions specified, <code class="verb">\includegraphicsfile </code>  first looks for <code class="verb">file.eps</code> , then <code class="verb">file.ps</code> , then <code class="verb">file.eps.gz</code> , etc. until a file is found.
+This allows the graphics to be specified with
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-77004r86"></a><span style="color:#9E0005;">\includegraphics</span><span style="color:#B03B03;">{</span>file<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">instead of
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x30-77006r91"></a><span style="color:#9E0005;">\includegraphics</span><span style="color:#B03B03;">{</span>file.eps<span style="color:#B03B03;">}</span></code></pre></div>
+<div class="section-header">
+<h3 id="header-section-glossary">
+<span class="number">
+<i class="fa-regular fa-bookmark"></i>
+</span>
+<span class="title">
+<a id="page-glossary"></a>
+        Page Glossary Terms</span>
+</h3>
+</div>
+<div class="acronym-block">
+<dl class="acr-list">
+<a class="copiable-link" href="#glo:eps">¶</a>
+<dt class="acr-bottom" id="glo:eps"><span class="acr-short">EPS</span><span class="acr-long">Encapsulated
+PostScript</span></dt>
+<dd class="acr-desc"><p>Encapsulated PostScript</p></dd>
+</dl>
+</div>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-regular fa-note-sticky"></i>
+</span>
+<span class="title">
+<a id="page-margin"></a>
+                    Page Footnotes</span>
+</h3>
+</div>
+<div class="footnote-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-60"><span class="acr-short">[60].</span></dt>
+<dd class="enumerate-enumitem"><span class="">That is us.</span></dd>
+</dl></div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="TheTableEnvironment.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="FloatEnvironments.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="FloatEnvironments.html#ThefigureEnvironment.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+<a href="index.html" rel="index" title="Index">
+<i class="fa-solid fa-table-list">
+</i>
+</a></span><span class="nav-button">
+<a href="Index.html" rel="index" title="Index">
+<i class="fa-brands fa-git-alt"></i>
+</a></span></div></nav> <div class="footer-wrapper"> <div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
+<span class="footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><div class="author-notes">
+<span class="note">Authors Note </span>
+<span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
+</div>
+</div>
+</article>
+<div class="mode-line">
+<div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
+<div class="current-header">
+<span class="header-pretext">Viewing | </span>
+<span class="header-text">6.1: The figure Environment</span>
+</div>
+<div class="button-group">
+</div>
+</div>
+<div class="supp-line"></div>
+</div>
+</page>
+</body>
+</html>

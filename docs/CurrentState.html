@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Current State</title>
+<meta charset="utf-8"/>
+<meta content="lms-WebBook" name="generator"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<script async="async" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/mml-chtml.js" type="text/javascript"></script>
+<link href="logo/lms.ico" rel="icon" type="image/x-icon"/>
+<link href="./pagefind/pagefind-component-ui.css" rel="stylesheet"/>
+<script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.css" rel="stylesheet"/>
+<script src="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.js"></script>
+<link href="flatweb.css" rel="stylesheet" type="text/css"/>
+<script src="flatweb.js" type="text/javascript"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+<link href="style-code/gruvbox-light-hard.min.css" id="code-style" rel="stylesheet"/>
+<script src="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.js"></script>
+<link href="https://unpkg.com/highlightjs-copy/dist/highlightjs-copy.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900italic,900" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cpp.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/latex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/matlab.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/dockerfile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/cmake.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/makefile.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/markdown.min.js"></script>
+ </head><body>
+<page>
+<nav class="wide"> <div class="header"><div class="header-left"><span class="header-lecture-grade">B.Sc</span>
+<span class="header-lecture-name">Academic Writing</span>
+<span class="header-webBook">WebBook 2.1</span></div><div class="header-right"><span class="header-version">2026.WS</span>
+<span class="header-chapter">Introduction</span></div></div><div class="toc"><pagefind-modal-trigger></pagefind-modal-trigger><pagefind-modal></pagefind-modal><div class="toc-links"><a href="https://github.com/dTmC0945" title="Lecturer GitHub Repo"><i class="fab fa-github" style="font-size:20px"></i></a><a href="https://scholar.google.com/citations?view_op=list_works\&amp;hl=en\&amp;user=lxQGADMAAAAJ" title="Lecturer Google Scholar Page"><i class="fa-brands fa-google-scholar" style="font-size:20px"></i></a><a href="https://www.researchgate.net/profile/Daniel-Mcguiness-2" title="Lecturer ResearchGate Account"><i class="fa-brands fa-researchgate" style="font-size:20px"></i></a><a href="https://dtmc0945.github.io/Th-MCI-Thesis-Topics/" title="Lecturer Thesis Ideas for B.Sc and M.Sc"><i class="fa-solid fa-book" style="font-size:20px"></i></a><a href="https://github.com/dTmC0945/C-MCI-LaTeX-Class-mcidoc/tree/main" title="mcidoc LaTeX Standard"><i class="fa-regular fa-file-lines" style="font-size:20px"></i></a></div><hr/><span class="chapterToc"><span class="number"></span><span class="title"><a href="index.html#x2-10000">Entry Point</a></span></span><span class="chapterToc"><span class="number">1</span><span class="title"><a href="Introduction.html#x3-20001">Introduction</a></span></span><span class="sectionToc"><span class="number">1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-30001.1">A Historical Overview</a></span></span><span class="subsectionToc"><span class="number">1.1.1</span><span class="title"><a href="AHistoricalOverview.html#x4-40001.1.1">Inception</a></span></span><span class="subsectionToc"><span class="number">1.1.2</span><span class="title"><a href="AHistoricalOverview.html#x4-50001.1.2">Adding Macros:
+LaTeX</a></span></span><span class="subsectionToc"><span class="number">1.1.3</span><span class="title"><a href="AHistoricalOverview.html#x4-60001.1.3">Reworking Fonts and the LaTeX Project</a></span></span><span class="sectionToc"><span class="number">1.2</span><span class="title"><a href="#x5-70001.2">Current State</a></span></span><span class="subsectionToc"><span class="number">1.2.1</span><span class="title"><a href="#x5-80001.2.1">Files
+During Compilation</a></span></span><span class="subsectionToc"><span class="number">1.2.2</span><span class="title"><a href="#x5-90001.2.2">A Hello, World!</a></span></span><span class="sectionToc"><span class="number">1.3</span><span class="title"><a href="Installation.html#x6-100001.3">Installation</a></span></span><span class="chapterToc"><span class="number">2</span><span class="title"><a href="LookingattheBasics.html#x7-110002">Looking at the Basics</a></span></span><span class="sectionToc"><span class="number">2.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-120002.1">The
+Process of LaTeX</a></span></span><span class="subsectionToc"><span class="number">2.1.1</span><span class="title"><a href="TheProcessofLaTeX.html#x8-130002.1.1">A Small Example</a></span></span><span class="subsectionToc"><span class="number">2.1.2</span><span class="title"><a href="TheProcessofLaTeX.html#x8-140002.1.2">What is the Point of LaTeX</a></span></span><span class="sectionToc"><span class="number">2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-150002.2">Basics of
+Typesetting</a></span></span><span class="subsectionToc"><span class="number">2.2.1</span><span class="title"><a href="BasicsofTypesetting.html#x9-160002.2.1">The Use of Spaces</a></span></span><span class="subsectionToc"><span class="number">2.2.2</span><span class="title"><a href="BasicsofTypesetting.html#x9-170002.2.2">Quotations</a></span></span><span class="subsectionToc"><span class="number">2.2.3</span><span class="title"><a href="BasicsofTypesetting.html#x9-180002.2.3">Dashes</a></span></span><span class="subsectionToc"><span class="number">2.2.4</span><span class="title"><a href="BasicsofTypesetting.html#x9-190002.2.4">Accents</a></span></span><span class="subsectionToc"><span class="number">2.2.5</span><span class="title"><a href="BasicsofTypesetting.html#x9-200002.2.5">Special
+Symbols</a></span></span><span class="subsectionToc"><span class="number">2.2.6</span><span class="title"><a href="BasicsofTypesetting.html#x9-210002.2.6">Position  of  Text</a></span></span><span class="sectionToc"><span class="number">2.3</span><span class="title"><a href="Fonts.html#x10-220002.3">Fonts</a></span></span><span class="subsectionToc"><span class="number">2.3.1</span><span class="title"><a href="Fonts.html#x10-230002.3.1">Type  Style</a></span></span><span class="sectionToc"><span class="number">2.4</span><span class="title"><a href="TypeSize.html#x11-240002.4">Type  Size</a></span></span><span class="chapterToc"><span class="number">3</span><span class="title"><a href="TheDocument.html#x12-250003">The
+Document</a></span></span><span class="sectionToc"><span class="number">3.1</span><span class="title"><a href="TheDocumentClass.html#x13-260003.1">The Document Class</a></span></span><span class="subsectionToc"><span class="number">3.1.1</span><span class="title"><a href="TheDocumentClass.html#x13-270003.1.1">Font Size</a></span></span><span class="subsectionToc"><span class="number">3.1.2</span><span class="title"><a href="TheDocumentClass.html#x13-280003.1.2">Paper Size</a></span></span><span class="subsectionToc"><span class="number">3.1.3</span><span class="title"><a href="TheDocumentClass.html#x13-290003.1.3">Page
+Formats</a></span></span><span class="sectionToc"><span class="number">3.2</span><span class="title"><a href="PageStyle.html#x14-300003.2">Page Style</a></span></span><span class="subsectionToc"><span class="number">3.2.1</span><span class="title"><a href="PageStyle.html#x14-310003.2.1">Heading Declarations</a></span></span><span class="sectionToc"><span class="number">3.3</span><span class="title"><a href="PageNumbering.html#x15-320003.3">Page Numbering</a></span></span><span class="sectionToc"><span class="number">3.4</span><span class="title"><a href="FormattingLengths.html#x16-330003.4">Formatting
+Lengths</a></span></span><span class="sectionToc"><span class="number">3.5</span><span class="title"><a href="PartsofaDocument.html#x17-340003.5">Parts of a Document</a></span></span><span class="subsectionToc"><span class="number">3.5.1</span><span class="title"><a href="PartsofaDocument.html#x17-350003.5.1">The Title</a></span></span><span class="subsectionToc"><span class="number">3.5.2</span><span class="title"><a href="PartsofaDocument.html#x17-360003.5.2">Abstract</a></span></span><span class="subsectionToc"><span class="number">3.5.3</span><span class="title"><a href="PartsofaDocument.html#x17-370003.5.3">Dividing the
+Document</a></span></span><span class="subsectionToc"><span class="number">3.5.4</span><span class="title"><a href="PartsofaDocument.html#x17-380003.5.4">Example</a></span></span><span class="subsectionToc"><span class="number">3.5.5</span><span class="title"><a href="PartsofaDocument.html#x17-420003.5.5">Additional Information</a></span></span><span class="chapterToc"><span class="number">4</span><span class="title"><a href="DisplayingContent.html#x18-430004">Displaying Content</a></span></span><span class="sectionToc"><span class="number">4.1</span><span class="title"><a href="BorrowingText.html#x19-440004.1">Borrowing
+Text</a></span></span><span class="sectionToc"><span class="number">4.2</span><span class="title"><a href="MakingLists.html#x20-450004.2">Making Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.1</span><span class="title"><a href="MakingLists.html#x20-460004.2.1">Using Bullet Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.2</span><span class="title"><a href="MakingLists.html#x20-470004.2.2">Ordered Lists</a></span></span><span class="subsectionToc"><span class="number">4.2.3</span><span class="title"><a href="MakingLists.html#x20-480004.2.3">Description
+Lists</a></span></span><span class="chapterToc"><span class="number">5</span><span class="title"><a href="TypesettingMathematics.html#x21-490005">Typesetting Mathematics</a></span></span><span class="sectionToc"><span class="number">5.1</span><span class="title"><a href="TruePurposeofTeX.html#x22-500005.1">True Purpose of TeX</a></span></span><span class="sectionToc"><span class="number">5.2</span><span class="title"><a href="Fundamentals.html#x23-510005.2">Fundamentals</a></span></span><span class="subsectionToc"><span class="number">5.2.1</span><span class="title"><a href="Fundamentals.html#x23-520005.2.1">Superscripts
+and Subscripts</a></span></span><span class="subsectionToc"><span class="number">5.2.2</span><span class="title"><a href="Fundamentals.html#x23-530005.2.2">Roots</a></span></span><span class="subsectionToc"><span class="number">5.2.3</span><span class="title"><a href="Fundamentals.html#x23-540005.2.3">Symbols in Mathematics</a></span></span><span class="sectionToc"><span class="number">5.3</span><span class="title"><a href="CustomCommands.html#x24-550005.3">Custom Commands</a></span></span><span class="sectionToc"><span class="number">5.4</span><span class="title"><a href="AdditionalMath.html#x25-560005.4">Additional
+Math</a></span></span><span class="subsectionToc"><span class="number">5.4.1</span><span class="title"><a href="AdditionalMath.html#x25-570005.4.1">Single Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.2</span><span class="title"><a href="AdditionalMath.html#x25-580005.4.2">Groups of Equations</a></span></span><span class="subsectionToc"><span class="number">5.4.3</span><span class="title"><a href="AdditionalMath.html#x25-590005.4.3">Numbered Equations</a></span></span><span class="sectionToc"><span class="number">5.5</span><span class="title"><a href="AdditionalCommands.html#x26-600005.5">Additional
+Commands</a></span></span><span class="subsectionToc"><span class="number">5.5.1</span><span class="title"><a href="AdditionalCommands.html#x26-610005.5.1">Matrices</a></span></span><span class="subsectionToc"><span class="number">5.5.2</span><span class="title"><a href="AdditionalCommands.html#x26-620005.5.2">Dots</a></span></span><span class="subsectionToc"><span class="number">5.5.3</span><span class="title"><a href="AdditionalCommands.html#x26-630005.5.3">Delimiters</a></span></span><span class="subsectionToc"><span class="number">5.5.4</span><span class="title"><a href="AdditionalCommands.html#x26-640005.5.4">Putting   One   Over
+Another</a></span></span><span class="subsectionToc"><span class="number">5.5.5</span><span class="title"><a href="AdditionalCommands.html#x26-650005.5.5">Putting Symbols Over or Under</a></span></span><span class="sectionToc"><span class="number">5.6</span><span class="title"><a href="NewOperators.html#x27-660005.6">New Operators</a></span></span><span class="sectionToc"><span class="number">5.7</span><span class="title"><a href="FontsforMathematics.html#x28-670005.7">Fonts for
+Mathematics</a></span></span><span class="chapterToc"><span class="number">6</span><span class="title"><a href="FloatEnvironments.html#x29-680006">Float Environments</a></span></span><span class="sectionToc"><span class="number">6.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-690006.1">The figure Environment</a></span></span><span class="subsectionToc"><span class="number">6.1.1</span><span class="title"><a href="ThefigureEnvironment.html#x30-700006.1.1">Creating
+floating     figures</a></span></span><span class="subsectionToc"><span class="number">6.1.2</span><span class="title"><a href="ThefigureEnvironment.html#x30-710006.1.2">Figure     Placement</a></span></span><span class="subsectionToc"><span class="number">6.1.3</span><span class="title"><a href="ThefigureEnvironment.html#x30-720006.1.3">Customising     the     float
+placement</a></span></span><span class="subsectionToc"><span class="number">6.1.4</span><span class="title"><a href="ThefigureEnvironment.html#x30-740006.1.4">Using Graphics in LaTeX</a></span></span><span class="sectionToc"><span class="number">6.2</span><span class="title"><a href="TheTableEnvironment.html#x31-780006.2">The Table Environment</a></span></span><span class="subsectionToc"><span class="number">6.2.1</span><span class="title"><a href="TheTableEnvironment.html#x31-790006.2.1">tabularray
+Package</a></span></span><span class="chapterToc"><span class="number">7</span><span class="title"><a href="Glossaries.html#x32-840007">Glossaries</a></span></span><span class="sectionToc"><span class="number">7.1</span><span class="title"><a href="Introduction1.html#x33-850007.1">Introduction</a></span></span><span class="sectionToc"><span class="number">7.2</span><span class="title"><a href="UsingGlossaries.html#x34-860007.2">Using Glossaries</a></span></span><span class="subsectionToc"><span class="number">7.2.1</span><span class="title"><a href="UsingGlossaries.html#x34-870007.2.1">Defining a Glossary
+Entry</a></span></span><span class="subsectionToc"><span class="number">7.2.2</span><span class="title"><a href="UsingGlossaries.html#x34-900007.2.2">Using in the Text</a></span></span><span class="subsectionToc"><span class="number">7.2.3</span><span class="title"><a href="UsingGlossaries.html#x34-930007.2.3">Displaying the Glossary</a></span></span><span class="chapterToc"><span class="number">8</span><span class="title"><a href="AcademicWritingLectureBookch9.html#x35-940008">*</a></span></span><span class="chapterToc"><span class="number"></span><span class="title"><a href="AcademicWritingLectureBookch9.html#Q1-35-112">Index</a></span></span>
+<div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+<article class="chapter">
+<div class="crosslinks-wrapper"><div class="color-partial"></div><div class="color-half"></div><div class="color-full"></div><nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="Installation.html">Installation</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="AHistoricalOverview.html">A Historical Overview</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="Introduction.html#CurrentState.html">Chapter: Introduction</a></span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Entry Point">
+<i class="fa-solid fa-table-list"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-solid fa-table-list"></i>
+<a class="nav-link">Visit Entry Point</a>
+</span>
+</span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Material GitHub Repo">
+<i class="fa-brands fa-git-alt"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-brands fa-git-alt"></i>
+<a class="nav-link">Visit GitHub Repo</a>
+</span>
+</span></nav></div>
+<div class="section-header"><h3 id="header-section-1.2"><span class="number">1.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#section.1.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x5-70001.2"></a>Current State</span></h3></div>
+<p class="noindent">Before diving into how to program and type wonderful documents, let’s have an overview of the vast
+array of files used by a typical LaTeX system with its many components. This overview will also
+involve some descriptions of how the various components interact with each other and of course with
+the LaTeX compiler. Most <span class="margin-block">users <span class="margin-comment"><a class="ellipsis" href="#m-ref-10">[10]</a>
+<span class="sidenote">For anyone who wants to learn on how to make good documents, it is
+worth understanding the internal cogs and gears of the software.</span></span></span> will never need to know
+anything of this software environment which supports their work, but this section will be a
+useful general reference and an aid to understanding some of the more technical parts of the
+lecture book <span class="cite"><a class="cite-show" href="#w3-20001">[†-1]</a><span class="cite-detail" id="mittelbach2004latex"> <span class="bib-entry bib-author"><a id="x5-7001"></a>Mittelbach et al.</span>, <a class="bib-entry bib-title" href="url">"The LATEX companion"</a>, <span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>,
+<span class="bib-entry bib-year">(2004)</span>.</span></span>.
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">The following description assumes familiarity with a standard computer file system in which a <span class="alert">file extension</span> is used
+to denote the file <span class="margin-block">type. <span class="margin-comment"><a class="ellipsis" href="#m-ref-11">[11]</a>
+<span class="sidenote">i.e., a <code class="verb">.doc</code>  extension would tell it is a Word file, or <code class="verb">.txt</code>  file would imply it is a text file.</span></span></span>
+</p></div></div>
+<p class="noindent">When processing a document, LaTeX reads and writes <span class="alert">several files</span>, some of which are further processed by other
+smaller <span class="margin-block">applications. <span class="margin-comment"><a class="ellipsis" href="#m-ref-12">[12]</a>
+<span class="sidenote">For example, if you were to have a glossary of acronyms in your document, an
+additional <code class="verb">.glo</code>  would be generated during its compilation.</span></span></span> These files, in a non-exhaustive list, are listed in
+<b>Tbl.</b> <a href="#x5-8001r1">1.1</a>.
+</p><p class="noindent">The most obviously important files in any LaTeX documentation project are the <span class="alert">input source</span> files. Typically, there
+will be a master file that uses other subsidiary files. These files most often have the extension <code class="verb">.tex</code> , which
+are known as <span class="alert">plain text files</span> as they can be edited with a basic text editor.
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">Often, several graphical images are included in the typeset document utilising the <code class="verb">graphicx</code>  which we will talk
+later. </p></div></div>
+<p class="noindent">For LaTeX to operate, it also needs several files containing structure and layout definitions:
+</p>
+<ul class="itemize1">
+<li class="itemize">
+<p class="noindent"><i>class</i> files with the extension <code class="verb">.cls</code> ;
+</p>
+</li>
+<li class="itemize">
+<p class="noindent"><i>package</i> files with the extension <code class="verb">.sty</code> </p></li></ul>
+<p class="noindent">Many of these aforementioned files are provided by the basic system set-up, but others may be supplied
+by individual users as customisation. LaTeX is distributed with five (<span class="alert">5</span>) standard document classes
+out-of-the-box: </p>
+<div class="center">
+<p class="noindent">
+</p><p class="noindent"><code class="verb">article</code> , <code class="verb">report</code> , <code class="verb">book</code> , <code class="verb">slides</code> , and <code class="verb">letter</code> .</p></div>
+<p class="noindent">These document classes can further be customised by the contents of other files specified either by class
+options (<code class="verb">.cls</code> ) or by loading additional packages (<code class="verb">.sty</code> ). In addition, many LaTeX documents will implicitly
+input language definition files of the <code class="verb">babel</code>  system with the extension <code class="verb">.ldf</code>  and <span class="alert">encoding definition files</span> of the <code class="verb">inputenc/fontent</code>  packages with the
+extension <code class="verb">.def</code> .
+</p><p class="noindent">The information LaTeX needs about the <span class="margin-block">glyphs <span class="margin-comment"><a class="ellipsis" href="#m-ref-13">[13]</a>
+<span class="sidenote">a glyph is “<i>the specific shape, design, or representation
+of a character</i>”.</span></span></span> is found in TeX font metric files (<code class="verb">.tfm</code> ).
+</p>
+<div class="block-minor warning"><div class="body">
+<p class="noindent">This does <b>NOT</b> include information about the shapes of glyphs, only about their dimensions.
+</p></div></div>
+<p class="noindent">Information about which font files are needed by LaTeX is stored in <span class="alert">font definition</span> files (<span class="alert">.fd</span><span class="margin-block">). <span class="margin-comment"><a class="ellipsis" href="#m-ref-14">[14]</a>
+<span class="sidenote">Both types are loaded
+automatically when necessary.</span></span></span>
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">The output from LaTeX itself is a collection of <span class="alert">internal</span> files mentioned previously, plus one (<span class="alert">1</span>) very important
+file that contains all the information produced by TeX about the typeset form of the document.
+</p></div></div>
+<div class="subsection-header"><h4 id="header-subsection-1.2.1"><span class="number">1.2.1</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.1.2.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x5-80001.2.1"></a>Files During Compilation</span></h4></div>
+<p class="noindent">TeX’s own particular representation of the formatted document is that of
+a <span class="alert">device-independent file</span> (<code class="verb">.dvi</code> ). TeX positions glyphs and rules with a precision far better than
+<math display="inline"><mn>0</mn><mi>,</mi><mn>0</mn><mn>1</mn></math> <math display="inline"><mstyle mathvariant="normal"><mi>μ</mi></mstyle><mspace class="thinspace" width="0.17em"></mspace><mstyle mathvariant="normal"><mi>m</mi></mstyle></math><span class="margin-block">.
+<span class="margin-comment"><a class="ellipsis" href="#m-ref-15">[15]</a>
+<span class="sidenote">This is one of the reasons why the document generated by TeX is considered <span class="alert">device independent</span> as no device can
+accurately produce a document better that what TeX describes internally.</span></span></span>
+</p><p class="noindent">Some variants of the TeX program, such as pdfTeX, can produce device-independent file formats
+including the <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:pdf">PDF</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:pdf">Portable Document Format</a></span><span class="acronym-desc"><a class="glossary" href="#glo:pdf">Portable Document Format</a></span></span></span> (<code class="verb">.pdf</code> ), which is the native file
+format of Adobe Acrobat.
+</p>
+<div class="block-minor warning"><div class="body">
+<p class="noindent"><code class="verb">.dvi</code> specifies <b>ONLY</b> the names/locations of fonts and their glyphs. It does <b>NOT</b> contain any rendering
+information for those glyphs whereas <code class="verb">.pdf</code>  file format can contain such rendering information.
+</p></div></div>
+<p class="noindent"></p><figure class="float">
+<table class="tabularray tblr" id="tbl-1"> <tr id="row-1-1-"><td id="1-1" style=""></td><td id="1-2" style=""> <b>File 
+Type</b> </td><td colspan="11" id="1-3" style=""> <b>Common File Extension(s)</b></td></tr>
+<tr id="row-1-2-"><td id="2-1" style=""> <b>Document 
+Input</b> </td><td id="2-2" style="">  text                                </td><td colspan="11" id="2-3" style=""> <code class="verb">.tex</code> <code class="verb">.dtx</code> <code class="verb">.ltx</code> </td></tr>
+<tr id="row-1-3-"><td id="3-1" style=""></td><td id="3-2" style="">  Bibliography                     </td><td colspan="11" id="3-3" style=""> <code class="verb">.bbl</code> </td></tr>
+<tr id="row-1-4-"><td id="4-1" style=""></td><td id="4-2" style="">  Index/Glossary                  </td><td colspan="11" id="4-3" style=""> <code class="verb">.ind</code> <code class="verb">.glo</code> </td></tr>
+<tr id="row-1-5-"><td id="5-1" style=""> <b>Graphics</b></td><td id="5-2" style="">  Internal                           </td><td colspan="11" id="5-3" style=""> <code class="verb">.tex</code> </td></tr>
+<tr id="row-1-6-"><td id="6-1" style=""></td><td id="6-2" style="">  External                          </td><td colspan="11" id="6-3" style=""> <code class="verb">.ps</code> <code class="verb">.eps</code> <code class="verb">.tif</code> <code class="verb">.png</code> <code class="verb">.jpg</code> <code class="verb">.gif</code> <code class="verb">.pdf</code> </td></tr>
+<tr id="row-1-7-"><td id="7-1" style=""> <b>Other 
+Input</b> </td><td id="7-2" style="">  Layout 
+and 
+Structure                         </td><td colspan="11" id="7-3" style=""> <code class="verb">.cls</code> <code class="verb">.sty</code> </td></tr>
+<tr id="row-1-8-"><td id="8-1" style=""> <b>Internal</b></td><td id="8-2" style="">  Auxiliary                          </td><td colspan="11" id="8-3" style=""> <code class="verb">.aux</code> </td></tr>
+<tr id="row-1-9-"><td id="9-1" style=""></td><td id="9-2" style="">  Tables 
+of 
+Content                           </td><td colspan="11" id="9-3" style=""> <code class="verb">.toc</code> </td></tr>
+<tr id="row-1-10-"><td id="10-1" style=""></td><td id="10-2" style="">  List 
+of 
+figures/tables                    </td><td colspan="11" id="10-3" style=""> <code class="verb">.lof</code> <code class="verb">.lot</code> </td></tr>
+<tr id="row-1-11-"><td id="11-1" style=""> <b>Output</b></td><td id="11-2" style="">  Results                            </td><td colspan="11" id="11-3" style=""> <code class="verb">.pdf</code> <code class="verb">.dvi</code> </td></tr>
+<tr id="row-1-12-"><td id="12-1" style=""></td><td id="12-2" style="">  Transcript                        </td><td colspan="11" id="12-3" style=""> <code class="verb">.log</code> </td></tr>
+<tr id="row-1-13-"><td id="13-1" style=""> <b>Bibliography</b></td><td id="13-2" style="">  Input 
+and 
+Ouput                             </td><td colspan="11" id="13-3" style=""> <code class="verb">.aux</code> <code class="verb">.bib</code> </td></tr>
+<tr id="row-1-14-"><td id="14-1" style=""></td><td id="14-2" style="">  Database, 
+Style, 
+Transcript                        </td><td colspan="11" id="14-3" style=""> <code class="verb">.bib</code> <code class="verb">.bst</code> <code class="verb">.blg</code> </td></tr>
+</table>
+<a id="x5-8001r1"></a>
+<figcaption class="caption"><span class="id">Table 1.1: 
+         </span><span class="content">An overview of all important files being generated during a LaTeX compilation process (Adapted from <span class="cite"><a class="cite-show" href="#w3-20001">[†-2]</a><span class="cite-detail" id="mittelbach2004latex">
+<span class="bib-entry bib-author">Mittelbach et al.</span>, <a class="bib-entry bib-title" href="url">"The LATEX companion"</a>, <span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>, <span class="bib-entry bib-year">(2004)</span>.</span></span>).
+</span></figcaption>
+</figure>
+<p class="noindent">Some of the <i>internal</i> files contain code needed to pass information from one LaTeX run to the next,
+such as for <span class="margin-block">cross-references. <span class="margin-comment"><a class="ellipsis" href="#m-ref-16">[16]</a>
+<span class="sidenote">the <i>auxiliary</i> file extension.</span></span></span> and for typesetting particular elements
+of the document such as the table of contents (<code class="verb">.toc</code> ), the lists of figures (<code class="verb">.lof</code> ), and of tables (<code class="verb">.lot</code>
+).
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">There can be others which can be specific to particular packages or to other parts of the system.
+</p></div></div>
+<p class="noindent">Finally, LaTeX generates a transcript file of its activities with the extension <code class="verb">.log</code> . This file contains a lot of
+information, such as: </p>
+<ul class="itemize1">
+<li class="itemize">
+<p class="noindent">the names of the files read,
+</p>
+</li>
+<li class="itemize">
+<p class="noindent">numbers of the pages processed,
+</p>
+</li>
+<li class="itemize">
+<p class="noindent"><code class="verb">warning</code>  and <code class="verb">error</code>  messages,</p></li></ul>
+<p class="noindent">and other pertinent data that is especially useful when debugging <span class="margin-block">errors. <span class="margin-comment"><a class="ellipsis" href="#m-ref-17">[17]</a>
+<span class="sidenote">It is an infamous joke among
+programmers, that the error messages of LaTeX can be cryptic. I personally disagree. While the errors
+may <b>NOT</b> give exact information, it does give you enough information.</span></span></span>
+</p><p class="noindent">Information about citations in document is written by LaTeX to a <code class="verb">.aux</code>  file. This information is
+used first to extract the information from a <span class="alert">database</span> (i.e., <code class="verb">.bib</code> ) and then sort it which is then written
+to a <span class="alert">bibliography</span> file (<code class="verb">.bbl</code> ) <span class="cite"><a class="cite-show" href="#w3-20001">[†-3]</a><span class="cite-detail" id="mittelbach2004latex"> <span class="bib-entry bib-author"><a id="x5-8003"></a>Mittelbach et al.</span>, <a class="bib-entry bib-title" href="url">"The LATEX companion"</a>, <span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>,
+<span class="bib-entry bib-year">(2004)</span>.</span></span>.
+</p><p class="noindent">Because of the limitations of TeX, especially its failure to handle graphics, it is often necessary to
+complete the formatting of some elements of the typeset document <span class="alert">after</span> TeX has positioned everything and
+written this information to the <code class="verb">.dvi</code>  file. This is normally done by TeX’s <code class="verb">special</code>  primitive which simply puts this
+information at the correct place in the <code class="verb">.dvi</code>  file.
+</p>
+<div class="block-minor knowledge"><div class="body">
+<p class="noindent">This information may be simply the name of a graphs file to be input; or it may be instructions in a
+graphics language. </p></div></div>
+<div class="sidenote"> <span class="figure">
+<a id="x5-8004r3"></a>
+<figcaption class="caption"><span class="id">Figure 1.3: </span><span class="content">Once your document is compiled, it is always a good practice to see the generated file and look if everything
+is fine. Here Lamport (author of LaTeX is running Emacs with a Latex and message buffer open. Along with a PDF
+viewer <span class="cite"><a class="cite-show" href="#w3-20001">[†-4]</a><span class="cite-detail" id="ACMLamport2022"> <span class="bib-entry bib-author">QuantaMagazine</span>, <a class="bib-entry bib-title" href="https://www.youtube.com/watch?v=-v9uvhJe7_4">"Deconstructing the Bakery to Build a
+Distributed  State  Machine,"</a>,  <span class="bib-entry bib-journal">journaltitle</span>,  <span class="bib-entry bib-book">booktitle</span>,  <span class="bib-entry bib-year">(2022)</span>.</span></span>.  It  is  worth  mentioning,  the  preferred  editor  of  this
+document’s author is also Emacs.                                                         </span></figcaption>
+<img alt="PIC" src="figures/Introduction/raster/looking-at-the-pdf.png" style=""/>
+</span>
+<p class="noindent"></p></div>
+<p class="noindent">Once the document has been successfully processed by TeX, we will probably want to take a look at the
+format. This is commonly done on screen, but detailed inspection of printed output should always be
+performed via printing on paper at the highest available resolution. A current favourite
+approach is to use a <code class="verb">.pdf</code>  file, especially when electronic distribution of the formatted document
+is required <span class="cite"><a class="cite-show" href="#w3-20001">[†-5]</a><span class="cite-detail" id="mittelbach2004latex"> <span class="bib-entry bib-author"><a id="x5-8006"></a>Mittelbach et al.</span>, <a class="bib-entry bib-title" href="url">"The LATEX companion"</a>, <span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>,
+<span class="bib-entry bib-year">(2004)</span>.</span></span>.
+</p><p class="noindent">Occasionally you will find that some applications will produce much better quality screen output than
+others; this is due to limitations of the different technologies and the availability of suitable font
+resources.
+</p>
+<div class="subsection-header"><h4 id="header-subsection-1.2.2"><span class="number">1.2.2</span><a class="pdf-icon" href="AcademicWritingLectureBook.pdf#subsection.1.2.2"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x5-90001.2.2"></a>A Hello, World!</span></h4></div>
+<p class="noindent">LaTeX is a <span class="alert">programming language</span>. It is a full fledged language, <span class="margin-block">technically <span class="margin-comment"><a class="ellipsis" href="#m-ref-18">[18]</a>
+<span class="sidenote">When I say technically, I mean given enough
+time and perseverance it is possible to do any kind of computation like other languages.
+However, this doesn’t mean it is easy.</span></span></span> with similar capabilities to C, C++, Python. To
+start it is always good to write the simplest programme possible and that is generally a <code class="verb">Hello, World!</code>
+programme.
+</p><p class="noindent">Below you can see the LaTeX version of it.
+</p>
+<div class="code-header"><span class="code-language">latex</span></div><div class="code-wrapper"><pre><code class="language-latex"><a id="x5-9002r22"></a><span style="color:#9E0005;">\documentclass</span><span style="color:#B57514;">[a4paper,12pt]</span><span style="color:#B03B03;">{</span>article<span style="color:#B03B03;">}</span> 
+<a id="x5-9004r23"></a> 
+<a id="x5-9006r24"></a><span style="color:#9E0005;">\begin</span><span style="color:#B03B03;">{</span>document<span style="color:#B03B03;">}</span> 
+<a id="x5-9008r25"></a> 
+<a id="x5-9010r26"></a>If one merely wishes to type in ordinary text, without complicated 
+<a id="x5-9012r27"></a>mathematical formulae or special effects such as font changes, then one merely 
+<a id="x5-9014r28"></a>has to type it in as it is, leaving a completely blank line between successive 
+<a id="x5-9016r29"></a>paragraphs. 
+<a id="x5-9018r30"></a> 
+<a id="x5-9020r31"></a>You do not have to worry about paragraph indentation: all paragraphs will be 
+<a id="x5-9022r32"></a>indented with the exception of the first paragraph of a new section. 
+<a id="x5-9024r33"></a> 
+<a id="x5-9026r34"></a>One must take care to distinguish between the `left quote' and the `right quote' 
+<a id="x5-9028r35"></a>on the computer terminal.  Also, one should use two `single quote' characters 
+<a id="x5-9030r36"></a>in succession if one requires ``double quotes''.  One should never use the 
+<a id="x5-9032r37"></a>(undirected) `double quote' character on the computer terminal, since the 
+<a id="x5-9034r38"></a>computer is unable to tell whether it is a `left quote' or a `right quote'. 
+<a id="x5-9036r39"></a>One also has to take care with dashes: a single dash is used for hyphenation, 
+<a id="x5-9038r40"></a>whereas three dashes in succession are required to produce a dash of the sort 
+<a id="x5-9040r41"></a>used for punctuation---such as the one used in this sentence. 
+<a id="x5-9042r42"></a> 
+<a id="x5-9044r43"></a><span style="color:#9E0005;">\end</span><span style="color:#B03B03;">{</span>document<span style="color:#B03B03;">}</span></code></pre></div>
+<p class="noindent">For anyone curious, this is a passage from a semi-famous document about LaTeX <span class="cite"><a class="cite-show" href="#w3-20001">[†-6]</a><span class="cite-detail" id="wilkins1995getting"> <span class="bib-entry bib-author"><a id="x5-9045"></a>Wilkins</span>,
+<a class="bib-entry bib-title" href="url">"Getting started with LaTeX"</a>, <span class="bib-entry bib-journal">Copyright David R. Wilkins</span>, <span class="bib-entry bib-book">booktitle</span>, <span class="bib-entry bib-year">(1995)</span>.</span></span>. While the language
+may look unwieldy, please don’t worry as by the end of this course you will learn how to craft well
+typed and designed documents.
+<div class="section-header">
+<h3 id="header-section-glossary">
+<span class="number">
+<i class="fa-regular fa-bookmark"></i>
+</span>
+<span class="title">
+<a id="page-glossary"></a>
+        Page Glossary Terms</span>
+</h3>
+</div>
+<div class="acronym-block">
+<dl class="acr-list">
+<a class="copiable-link" href="#glo:pdf">¶</a>
+<dt class="acr-bottom" id="glo:pdf"><span class="acr-short">PDF</span><span class="acr-long">Portable Document Format</span></dt>
+<dd class="acr-desc"><p>Portable Document Format</p></dd>
+</dl>
+</div>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-solid fa-magnifying-glass"></i>
+</span>
+<span class="title">
+<a id="page-reference"></a>
+            Page References</span>
+</h3>
+</div>
+<div class="cite-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">1.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"><span class="cite-detail" id="mittelbach2004latex"><a id="w3-20001"></a> <span class="bib-entry bib-author"><a id="x5-7001"></a>Mittelbach et al.</span>, <a class="bib-entry bib-title" href="url">"The LATEX companion"</a>, <span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>,
+<span class="bib-entry bib-year">(2004)</span>.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">2.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"><span class="cite-detail" id="mittelbach2004latex"><a id="w3-20001"></a>
+<span class="bib-entry bib-author">Mittelbach et al.</span>, <a class="bib-entry bib-title" href="url">"The LATEX companion"</a>, <span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>, <span class="bib-entry bib-year">(2004)</span>.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">3.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"><span class="cite-detail" id="mittelbach2004latex"><a id="w3-20001"></a> <span class="bib-entry bib-author"><a id="x5-8003"></a>Mittelbach et al.</span>, <a class="bib-entry bib-title" href="url">"The LATEX companion"</a>, <span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>,
+<span class="bib-entry bib-year">(2004)</span>.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">4.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"><span class="cite-detail" id="ACMLamport2022"><a id="w3-20001"></a> <span class="bib-entry bib-author">QuantaMagazine</span>, <a class="bib-entry bib-title" href="https://www.youtube.com/watch?v=-v9uvhJe7_4">"Deconstructing the Bakery to Build a
+Distributed State Machine,"</a>, <span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>, <span class="bib-entry bib-year">(2022)</span>.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">5.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"><span class="cite-detail" id="mittelbach2004latex"><a id="w3-20001"></a> <span class="bib-entry bib-author"><a id="x5-8006"></a>Mittelbach et al.</span>, <a class="bib-entry bib-title" href="url">"The LATEX companion"</a>, <span class="bib-entry bib-journal">journaltitle</span>, <span class="bib-entry bib-book">booktitle</span>,
+<span class="bib-entry bib-year">(2004)</span>.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="w3-20001"><span class="acr-short">6.</span><span class="acr-long"></span></dt>
+<dd class="enumerate-enumitem"><span class="cite-detail" id="wilkins1995getting"><a id="w3-20001"></a> <span class="bib-entry bib-author"><a id="x5-9045"></a>Wilkins</span>,
+<a class="bib-entry bib-title" href="url">"Getting started with LaTeX"</a>, <span class="bib-entry bib-journal">Copyright David R. Wilkins</span>, <span class="bib-entry bib-book">booktitle</span>, <span class="bib-entry bib-year">(1995)</span>.</span></dd>
+</dl></div>
+<div class="section-header">
+<h3 id="header-section-references">
+<span class="number">
+<i class="fa-regular fa-note-sticky"></i>
+</span>
+<span class="title">
+<a id="page-margin"></a>
+                    Page Footnotes</span>
+</h3>
+</div>
+<div class="footnote-block">
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-10"><span class="acr-short">[10].</span></dt>
+<dd class="enumerate-enumitem"><span class="">For anyone who wants to learn on how to make good documents, it is
+worth understanding the internal cogs and gears of the software.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-11"><span class="acr-short">[11].</span></dt>
+<dd class="enumerate-enumitem"><span class="">i.e., a <code class="verb">.doc</code>  extension would tell it is a Word file, or <code class="verb">.txt</code>  file would imply it is a text file.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-12"><span class="acr-short">[12].</span></dt>
+<dd class="enumerate-enumitem"><span class="">For example, if you were to have a glossary of acronyms in your document, an
+additional <code class="verb">.glo</code>  would be generated during its compilation.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-13"><span class="acr-short">[13].</span></dt>
+<dd class="enumerate-enumitem"><span class="">a glyph is “<i>the specific shape, design, or representation
+of a character</i>”.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-14"><span class="acr-short">[14].</span></dt>
+<dd class="enumerate-enumitem"><span class="">Both types are loaded
+automatically when necessary.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-15"><span class="acr-short">[15].</span></dt>
+<dd class="enumerate-enumitem"><span class="">This is one of the reasons why the document generated by TeX is considered <span class="alert">device independent</span> as no device can
+accurately produce a document better that what TeX describes internally.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-16"><span class="acr-short">[16].</span></dt>
+<dd class="enumerate-enumitem"><span class="">the <i>auxiliary</i> file extension.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-17"><span class="acr-short">[17].</span></dt>
+<dd class="enumerate-enumitem"><span class="">It is an infamous joke among
+programmers, that the error messages of LaTeX can be cryptic. I personally disagree. While the errors
+may <b>NOT</b> give exact information, it does give you enough information.</span></dd>
+</dl>
+<dl class="enumerate-enumitem">
+<dt class="enumerate-enumitem" id="m-ref-18"><span class="acr-short">[18].</span></dt>
+<dd class="enumerate-enumitem"><span class="">When I say technically, I mean given enough
+time and perseverance it is possible to do any kind of computation like other languages.
+However, this doesn’t mean it is easy.</span></dd>
+</dl></div><nav class="crosslinks-bottom"><div class="navigation"><span class="nav-button"><a href="Installation.html"><i class="fa-solid fa-caret-right"></i></a></span><span class="nav-button"><a href="AHistoricalOverview.html"><i class="fa-solid fa-caret-left"></i></a></span><span class="nav-button"><a href="Introduction.html#CurrentState.html"><i class="fa-solid fa-caret-up"></i></a></span><span class="nav-button">
+<a href="index.html" rel="index" title="Index">
+<i class="fa-solid fa-table-list">
+</i>
+</a></span><span class="nav-button">
+<a href="Index.html" rel="index" title="Index">
+<i class="fa-brands fa-git-alt"></i>
+</a></span></div></nav> </p><div class="footer-wrapper"> <div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
+<span class="footer-webBook"><b>Last Updated:</b> 3.12.2026, at 7:35.</span></div></div><div class="author-notes">
+<span class="note">Authors Note </span>
+<span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
+</div>
+</div>
+</article>
+<div class="mode-line">
+<div class="core-line"><div class="core-line-image"><img class="webbook-logo" src="logo/webbook-logo.svg"/></div>
+<div class="current-header">
+<span class="header-pretext">Viewing | </span>
+<span class="header-text">1.2: Current State</span>
+</div>
+<div class="button-group">
+</div>
+</div>
+<div class="supp-line"></div>
+</div>
+</page>
+</body>
+</html>
