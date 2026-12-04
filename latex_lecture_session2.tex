@@ -1,0 +1,96 @@
+
+\documentclass{article}
+
+\title{This is a document}
+\author{Daniel \\
+David}
+\date{\today}
+
+
+\usepackage{enumitem}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+  This is my sales-pitch for you to read my document. Because of pre-formatting, the margins
+  of the abstract will differ from the actual document.
+\end{abstract}
+
+\section{Working with LaTeX}
+
+Sometimes you want to quote people or reference them for that we have \texttt{quote}
+environment.
+
+\begin{quote}
+  Sometimes it is good to quote stuff so it looks like you did research. Sometimes it is good
+  to quote stuff so it looks like you did research. Sometimes it is good to quote stuff so it
+  looks like you did research.
+\end{quote}
+
+There is also a \texttt{quotation} environment but the only difference is that after the first
+line there is no indentation.
+
+\begin{quotation}
+  Sometimes it is good to quote stuff so it looks like you did research. Sometimes it is good
+  to quote stuff so it looks like you did research. Sometimes it is good to quote stuff so it
+  looks like you did research.
+\end{quotation}
+
+\subsection{Making lists}
+
+There are three (3) lists by default
+
+\begin{itemize}
+\item \texttt{itemize}, a list that is \textbf{unordered},
+\item \texttt{enumerate}, a list where \textbf{order} is important,
+\item \texttt{description}, a list where each item has a text preceding it.
+\end{itemize}
+
+By default, \texttt{enumerate} labels each item with \textit{arabic} numbers.
+
+\begin{enumerate}
+\item Learn LateX,
+\item ?
+\item Profit
+\end{enumerate}
+
+If you want to change the labels of \texttt{enumerate}, we can use the \texttt{enumitem}
+package. 
+
+\subsubsection{Working with enumitem}
+
+Let's write a list
+
+\begin{itemize}
+\item  For roman we use \texttt{roman*},
+\item For capital roman we use \texttt{Roman*},
+\item For alphabetical we sue \texttt{alph*},
+\item For capital alphabetical we use \texttt{Alph*},
+\item For arabic numerals we use \texttt{arabic*}
+\end{itemize}
+
+\begin{enumerate}[label=\roman*.]
+\item Element 1,
+\item Element 2,
+
+  \begin{enumerate}[label= Goal (\roman*.)]
+  \item Get work done,
+  \item I will do it later
+  \end{enumerate}
+  
+\item Element 3.
+\end{enumerate}
+
+\subsubsection{Description Lists}
+
+A description list is a list where each item can have its own title.
+
+\begin{description}[style=nextline]
+\item[LaTeX] A highly functional typesetting language,
+\item[Python] A good programming language,
+\item[C] A really good system language
+\end{description}
+
+\end{document}
